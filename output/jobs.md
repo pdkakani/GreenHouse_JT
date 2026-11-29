@@ -1,3 +1,502 @@
+## 📅 Run: 2026-11-29 09:42 UTC
+
+### Greenhouse
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-11-29T03:34:03-05:00 | ID: 8395112
+
+#### 🔄 Software Engineer (Infrastructure)
+**Greenhouse** · databricks · Infrastructure
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002)
+🕐 Updated: 2026-11-29T01:16:19-05:00 | ID: 8829029002
+
+#### 🔄 Account Executive, Mid Market (TOLA)
+**Greenhouse** · samsara · US Mid Market AE2
+📍 Remote - TX; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7608969?gh_jid=7608969)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 7608969
+
+#### 🔄 Enterprise Account Executive
+**Greenhouse** · samsara · US Enterprise Sales
+📍 Remote - TX; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8170578?gh_jid=8170578)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 8170578
+
+#### 🔄 Mid-Market Account Executive - Public Sector (Northwest)
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - CO; Remote - ID; Remote - MT; Remote - OR; Remote - WA | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7612559?gh_jid=7612559)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 7612559
+
+#### 🔄 Sales Engineer - Mid Market - West
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - AZ; Remote - CO; Remote - NM; Remote - NV; Remote - OR; Remote - UT | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8148328?gh_jid=8148328)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 8148328
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - TX | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7961459?gh_jid=7961459)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 7961459
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - Chicago | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7961462?gh_jid=7961462)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 7961462
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - SF Bay Area | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7961464?gh_jid=7961464)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 7961464
+
+#### 🔄 Specialist Seller, Enterprise Core (Tracking Label)
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8202872?gh_jid=8202872)
+🕐 Updated: 2026-11-29T01:00:07-05:00 | ID: 8202872
+
+#### 🔄 Account Executive, Commercial
+**Greenhouse** · samsara · US Commercial AE1
+📍 Atlanta, Georgia, United States; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8162034?gh_jid=8162034)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8162034
+
+#### 🔄 Account Executive, Commercial ( West)
+**Greenhouse** · samsara · US Commercial AE1
+📍 Remote - AZ; Remote - CA | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8162024?gh_jid=8162024)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8162024
+
+#### 🔄 Account Executive, Commercial ( West)
+**Greenhouse** · samsara · US Commercial AE1
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8162025?gh_jid=8162025)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8162025
+
+#### 🔄 Account Executive, Mid Market (Midwest)
+**Greenhouse** · samsara · US Mid Market AE2
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7609126?gh_jid=7609126)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7609126
+
+#### 🔄 Account Executive, Mid Market (Northeast)
+**Greenhouse** · samsara · US Mid Market AE2
+📍 Remote - NY; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7609147?gh_jid=7609147)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7609147
+
+#### 🔄 Account Executive, Mid Market (Southeast)
+**Greenhouse** · samsara · US Mid Market AE2
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7609156?gh_jid=7609156)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7609156
+
+#### 🔄 Account Executive, Mid Market (West)
+**Greenhouse** · samsara · US Mid Market AE2
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7609057?gh_jid=7609057)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7609057
+
+#### 🔄 Core Enterprise Account Executive TOLA
+**Greenhouse** · samsara · US Core
+📍 Remote - LA; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7679053?gh_jid=7679053)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7679053
+
+#### 🔄 Enterprise Account Executive
+**Greenhouse** · samsara · US Enterprise Sales
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8042135?gh_jid=8042135)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8042135
+
+#### 🔄 Enterprise Account Executive - Public Sector, West
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - AZ; Remote - CA; Remote - CO | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7954575?gh_jid=7954575)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7954575
+
+#### 🔄 Enterprise Core Account Executive - Public Sector
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7423809?gh_jid=7423809)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7423809
+
+#### 🔄 Enterprise Core Account Executive - Public Sector
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - AZ | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8186048?gh_jid=8186048)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8186048
+
+#### 🔄 Mid-Market Account Executive - Public Sector  (Midwest)
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - Chicago; Remote - MO | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8198243?gh_jid=8198243)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8198243
+
+#### 🔄 Mid-Market Account Executive - Public Sector  (Northeast)
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - CT; Remote - NY; Remote - PA; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8205132?gh_jid=8205132)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8205132
+
+#### 🔄 Mid-Market Account Executive - Public Sector  (Southeast)
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - DC; Remote - FL; Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8205120?gh_jid=8205120)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8205120
+
+#### 🔄 Public Sector Major Account Executive
+**Greenhouse** · samsara · US Public Sector
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7612978?gh_jid=7612978)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7612978
+
+#### 🔄 Sales Engineer, Mid Market - Midwest
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - MI; Remote - MN; Remote - MO; Remote - OH; Remote - WI | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8148303?gh_jid=8148303)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8148303
+
+#### 🔄 Sales Engineer, Mid Market - Northeast
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - MA; Remote - NJ; Remote - NY; Remote - PA | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7848428?gh_jid=7848428)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7848428
+
+#### 🔄 Sales Engineer - Mid Market - Southeast
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - FL; Remote - GA; Remote - NC | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8148274?gh_jid=8148274)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8148274
+
+#### 🔄 Sales Engineer, Mid Market - TOLA
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - OK; Remote - TX | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7848459?gh_jid=7848459)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7848459
+
+#### 🔄 Select Major Account Executive (CST)
+**Greenhouse** · samsara · US Enterprise Sales
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8095469?gh_jid=8095469)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8095469
+
+#### 🔄 Select Major Account Executive (CST)
+**Greenhouse** · samsara · US Enterprise Sales
+📍 Remote - Chicago; Remote - IA; Remote - MI | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7818248?gh_jid=7818248)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7818248
+
+#### 🔄 Select Major Account Executive (EST)
+**Greenhouse** · samsara · US Enterprise Sales
+📍 Remote - CT; Remote - MA; Remote - NH; Remote - NJ; Remote - NY; Remote - PA; Remote - PA Metro; Remote - RI | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7663706?gh_jid=7663706)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7663706
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - NY | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7961186?gh_jid=7961186)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7961186
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - MA | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7961449?gh_jid=7961449)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7961449
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Atlanta, Georgia, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7961458?gh_jid=7961458)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7961458
+
+#### 🔄 Specialist Seller - Connected Maintenance - Public Sector
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7922805?gh_jid=7922805)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 7922805
+
+#### 🔄 Specialist Seller - Tracking Label - Select Enterprise
+**Greenhouse** · samsara · Product Specialists
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8202839?gh_jid=8202839)
+🕐 Updated: 2026-11-29T01:00:06-05:00 | ID: 8202839
+
+#### 🔄 Sr Software Engineer - Agentic Applications (Full Stack)
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002)
+🕐 Updated: 2026-11-29T00:56:11-05:00 | ID: 8679982002
+
+#### 🔄 Lead Client Partner, Large Customer Sales (Tech / AI)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8396679)
+🕐 Updated: 2026-11-28T23:14:43-05:00 | ID: 8396679
+
+#### 🔄 Client Account Manager, Large Customer Sales (Big Box Retail)
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8337440)
+🕐 Updated: 2026-11-28T23:14:31-05:00 | ID: 8337440
+
+#### 🔄 Client Account Manager, Large Customer Sales (Tech)
+**Greenhouse** · reddit · Sales
+📍 Los Angeles, CA; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8049518)
+🕐 Updated: 2026-11-28T23:14:31-05:00 | ID: 8049518
+
+#### 🔄 Senior Client Account Manager, Large Customer Sales (Financial Services)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8411910)
+🕐 Updated: 2026-11-28T23:14:31-05:00 | ID: 8411910
+
+#### 🔄 Senior Client Partner, Large Customer Sales (Big Box Retail)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8140121)
+🕐 Updated: 2026-11-28T23:14:31-05:00 | ID: 8140121
+
+#### 🔄 Senior Client Partner, Large Customer Sales (Retail)
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8407605)
+🕐 Updated: 2026-11-28T23:14:31-05:00 | ID: 8407605
+
+#### 🔄 Analytics Engineer
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8282760)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8282760
+
+#### 🔄 Principal Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7330347)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 7330347
+
+#### 🔄 Senior Client Partner, Mid-Market Sales (Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8293700)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8293700
+
+#### 🔄 Senior Client Partner, Mid-Market Sales (Goods)
+**Greenhouse** · reddit · Sales
+📍 Los Angeles, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8360267)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8360267
+
+#### 🔄 Senior Staff Applied Scientist, Science Platform
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8282748)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8282748
+
+#### 🔄 Staff Machine Learning Engineer, Retrieval & Targeting
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8316086)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8316086
+
+#### 🔄 Staff Product Manager, Agentic Ads Buying
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8407162)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8407162
+
+#### 🔄 Staff Product Manager, Agentic Ads Buying
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8400056)
+🕐 Updated: 2026-11-28T23:14:26-05:00 | ID: 8400056
+
+#### 🔄 Associate General Counsel, Ads Product
+**Greenhouse** · reddit · Legal
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8148089)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8148089
+
+#### 🔄 Director, Intellectual Property
+**Greenhouse** · reddit · Legal
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8142128)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8142128
+
+#### 🔄 Group Product Manager, Finance Technology
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8075185)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8075185
+
+#### 🔄 International Payroll Analyst
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8234154)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8234154
+
+#### 🔄 International Payroll Analyst
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8192369)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8192369
+
+#### 🔄 Lead Forward Deployed Engineer (AI Enablement)
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8301736)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8301736
+
+#### 🔄 Lead Product Adoption Strategist, SMB
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL; New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8263435)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8263435
+
+#### 🔄 Principal Data Scientist, User Ecosystem
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8289345)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8289345
+
+#### 🔄 Revenue Strategy & Operations Partner
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8289304)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8289304
+
+#### 🔄 Senior Forward Deployed Engineer (AI Enablement)
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8301784)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8301784
+
+#### 🔄 Senior Frontend Engineer, Ads Creative
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8175520)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8175520
+
+#### 🔄 Senior Frontend Engineer, Ads Formats
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8287466)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8287466
+
+#### 🔄 Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8359289)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8359289
+
+#### 🔄 Senior Staff Machine Learning Engineer, Ads Ranking
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8368600)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8368600
+
+#### 🔄 Staff Machine Learning Engineer, Ads Forecasting & Scenarios
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8334138)
+🕐 Updated: 2026-11-28T23:14:25-05:00 | ID: 8334138
+
+#### 🔄 Engineering Manager, Knowledge Graph Platform
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8256326)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8256326
+
+#### 🔄 Manager, Business Risk and AI Automation
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8395504)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8395504
+
+#### 🔄 Senior Machine Learning Engineer, Ads Forecasting & Scenarios
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8029120)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8029120
+
+#### 🔄 Senior Program Manager, Business Process Transformation
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8010425)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8010425
+
+#### 🔄 Senior Software Engineer, Agentic Ads Experience
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7980795)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 7980795
+
+#### 🔄 Senior Software Engineer, AI & Science Platform
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8411613)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8411613
+
+#### 🔄 Senior Staff Data Scientist, Consumer Relevance
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7974605)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 7974605
+
+#### 🔄 Staff Data Scientist - Ads Measurement, Signals, Privacy
+**Greenhouse** · reddit · Data Science
+📍 Remote - British Columbia, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8103609)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8103609
+
+#### 🔄 Staff Data Scientist - Ads Measurement, Signals, Privacy
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8072076)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8072076
+
+#### 🔄 Staff Data Scientist, Marketing
+**Greenhouse** · reddit · Data Science
+📍 Remote - Ontario, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7931000)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 7931000
+
+#### 🔄 Staff Data Scientist, Marketing
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7445240)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 7445240
+
+#### 🔄 Staff Machine Learning Engineer, Ads Creative Effectiveness
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8250389)
+🕐 Updated: 2026-11-28T23:14:24-05:00 | ID: 8250389
+
+#### 🔄 Chief of Staff, Global Sales
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8187521)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8187521
+
+#### 🔄 Chief of Staff, Global Sales
+**Greenhouse** · reddit · Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8249259)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8249259
+
+#### 🔄 Creative Strategist (M&E/Retail)
+**Greenhouse** · reddit · Sales
+📍 Los Angeles, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8191664)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8191664
+
+#### 🔄 Frontend Engineer, Ads
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8194576)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8194576
+
+#### 🔄 Frontend Engineer, Ads Campaign Manager
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8240716)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8240716
+
+#### 🔄 Senior Client Account Manager, App Dev Enterprise
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8171546)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8171546
+
+#### 🔄 Senior Data Scientist - Consumer
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8126946)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8126946
+
+#### 🔄 Senior Product Manager, Go-To-Market Systems
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8212175)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8212175
+
+#### 🔄 Senior Staff Machine Learning Systems Engineer, Ads ML Platform
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8157275)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8157275
+
+#### 🔄 Staff Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - Ontario, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7721851)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 7721851
+
+#### 🔄 Staff Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7721787)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 7721787
+
+#### 🔄 Staff Machine Learning Engineer, Retrieval
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8178085)
+🕐 Updated: 2026-11-28T23:14:23-05:00 | ID: 8178085
+
+#### 🔄 Senior Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8104403)
+🕐 Updated: 2026-11-28T23:14:22-05:00 | ID: 8104403
+
+#### 🔄 Account Executive, Mid-Market (DACH)
+**Greenhouse** · reddit · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8153017)
+🕐 Updated: 2026-11-28T23:13:31-05:00 | ID: 8153017
+
+#### 🔄 Senior Account Executive, Mid-Market (DACH)
+**Greenhouse** · reddit · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8276095)
+🕐 Updated: 2026-11-28T23:13:31-05:00 | ID: 8276095
+
+#### 🔄 Senior Client Account Manager, Mid-Market (Goods - Shopping)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8351484)
+🕐 Updated: 2026-11-28T23:13:31-05:00 | ID: 8351484
+
+#### 🔄 Senior Manager, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8372525)
+🕐 Updated: 2026-11-28T23:13:31-05:00 | ID: 8372525
+
+## ATS Summary
+- **Greenhouse**: 0 new, 15804 fetched, 97 updated, 0 cap-skipped, 0 alerts
+- **Lever**: 0 new, 30 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 79 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 15913 fetched, 97 updated, 0 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-11-29 01:47 UTC
 
 ### Greenhouse
