@@ -384744,7 +384744,7 @@
     "alerted": false
   },
   "greenhouse:purestorage:8245996": {
-    "updated_at": "2026-11-11T04:28:23-05:00",
+    "updated_at": "2026-11-29T08:18:34-05:00",
     "title": "Workplace Investigator (EMEA)",
     "company": "purestorage",
     "ats": "greenhouse",
@@ -409928,7 +409928,7 @@
     "alerted": false
   },
   "greenhouse:databricks:8569526002": {
-    "updated_at": "2026-11-19T16:47:39-05:00",
+    "updated_at": "2026-11-29T11:35:46-05:00",
     "title": "Lakebase Sales Specialist, Nordics",
     "company": "databricks",
     "ats": "greenhouse",
@@ -414136,7 +414136,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8336436": {
-    "updated_at": "2026-11-14T06:15:00-05:00",
+    "updated_at": "2026-11-29T06:45:00-05:00",
     "title": "Sales Engineering Manager Select - UK&I",
     "company": "samsara",
     "ats": "greenhouse",
@@ -435496,8 +435496,8 @@
     "alerted": false
   },
   "greenhouse:rubrik:8359500": {
-    "updated_at": "2026-11-16T04:16:00-05:00",
-    "title": "Sales Specialist - Unstructured Data",
+    "updated_at": "2026-11-29T09:10:08-05:00",
+    "title": "Account Executive, Product Sales Specialist - Unstructured Data",
     "company": "rubrik",
     "ats": "greenhouse",
     "source_slug": "rubrik",
@@ -436000,7 +436000,7 @@
     "alerted": false
   },
   "greenhouse:waymo:8380173": {
-    "updated_at": "2026-11-28T09:52:41-05:00",
+    "updated_at": "2026-11-29T08:51:35-05:00",
     "title": "Senior Signal Integrity and Power Integrity Engineer",
     "company": "waymo",
     "ats": "greenhouse",
@@ -438192,8 +438192,8 @@
     "alerted": false
   },
   "greenhouse:rubrik:8385208": {
-    "updated_at": "2026-11-24T06:46:00-05:00",
-    "title": "Sales Specialist - Identity",
+    "updated_at": "2026-11-29T09:58:44-05:00",
+    "title": "Account Executive, Sales Specialist - Identity Resilience",
     "company": "rubrik",
     "ats": "greenhouse",
     "source_slug": "rubrik",
@@ -440232,7 +440232,7 @@
     "alerted": false
   },
   "greenhouse:rubrik:8371479": {
-    "updated_at": "2026-11-16T09:57:33-05:00",
+    "updated_at": "2026-11-29T08:55:28-05:00",
     "title": "Account Executive, Sales Specialist Unstructured Data - UK",
     "company": "rubrik",
     "ats": "greenhouse",
@@ -455704,24 +455704,24 @@
     "alerted": false
   },
   "greenhouse:rubrik:8395135": {
-    "updated_at": "2026-11-24T07:01:44-05:00",
-    "title": "Account Executive, Product Sales Specialist (Identity) - UKI",
+    "updated_at": "2026-11-29T10:16:47-05:00",
+    "title": "Account Executive, Product Sales Specialist - Identity Resilience",
     "company": "rubrik",
     "ats": "greenhouse",
     "source_slug": "rubrik",
     "alerted": false
   },
   "greenhouse:rubrik:8385531": {
-    "updated_at": "2026-11-24T06:47:51-05:00",
-    "title": "Account Executive, Product Sales Specialist (Identity) - Germany",
+    "updated_at": "2026-11-29T10:06:10-05:00",
+    "title": "Account Executive, Product Sales Specialist - Identity Resilience",
     "company": "rubrik",
     "ats": "greenhouse",
     "source_slug": "rubrik",
     "alerted": false
   },
   "greenhouse:rubrik:8393244": {
-    "updated_at": "2026-11-24T06:43:28-05:00",
-    "title": "AE Sales Specialist (Identity)",
+    "updated_at": "2026-11-29T10:08:56-05:00",
+    "title": "Account Executive, Product Sales Specialist - Identity Resilience",
     "company": "rubrik",
     "ats": "greenhouse",
     "source_slug": "rubrik",
@@ -455824,7 +455824,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8395112": {
-    "updated_at": "2026-11-29T03:34:03-05:00",
+    "updated_at": "2026-11-29T12:32:04-05:00",
     "title": "Core Account Executive - France",
     "company": "samsara",
     "ats": "greenhouse",
@@ -460169,6 +460169,38 @@
   },
   "greenhouse:elastic:8423009": {
     "updated_at": "2026-11-28T14:29:20-05:00",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company": "elastic",
+    "ats": "greenhouse",
+    "source_slug": "elastic",
+    "alerted": false
+  },
+  "greenhouse:payoneer:8416431": {
+    "updated_at": "2026-11-29T04:47:50-05:00",
+    "title": "Backend Engineer, Commercial Foundations",
+    "company": "payoneer",
+    "ats": "greenhouse",
+    "source_slug": "payoneer",
+    "alerted": false
+  },
+  "greenhouse:coinbase:8407169": {
+    "updated_at": "2026-11-28T18:52:19-05:00",
+    "title": "Senior Product Designer",
+    "company": "coinbase",
+    "ats": "greenhouse",
+    "source_slug": "coinbase",
+    "alerted": false
+  },
+  "greenhouse:elastic:8423011": {
+    "updated_at": "2026-11-28T14:29:25-05:00",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company": "elastic",
+    "ats": "greenhouse",
+    "source_slug": "elastic",
+    "alerted": false
+  },
+  "greenhouse:elastic:8423010": {
+    "updated_at": "2026-11-28T14:29:23-05:00",
     "title": "Senior Software Engineer - Serverless - Platform Control Plane",
     "company": "elastic",
     "ats": "greenhouse",

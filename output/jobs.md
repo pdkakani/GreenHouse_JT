@@ -1,3 +1,72 @@
+## 📅 Run: 2026-11-29 18:18 UTC
+
+### Greenhouse
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-11-29T12:32:04-05:00 | ID: 8395112
+
+#### 🔄 Lakebase Sales Specialist, Nordics
+**Greenhouse** · databricks · HQ Management
+📍 Remote - Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569526002)
+🕐 Updated: 2026-11-29T11:35:46-05:00 | ID: 8569526002
+
+#### 🔄 Account Executive, Product Sales Specialist - Identity Resilience
+**Greenhouse** · rubrik · Sales
+📍 London, United kingdon | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8395135?gh_jid=8395135)
+🕐 Updated: 2026-11-29T10:16:47-05:00 | ID: 8395135
+
+#### 🔄 Account Executive, Product Sales Specialist - Identity Resilience
+**Greenhouse** · rubrik · Sales
+📍 Amsterdam, North Holland, Netherlands | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8393244?gh_jid=8393244)
+🕐 Updated: 2026-11-29T10:08:56-05:00 | ID: 8393244
+
+#### 🔄 Account Executive, Product Sales Specialist - Identity Resilience
+**Greenhouse** · rubrik · Sales
+📍 Germany, Remote | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8385531?gh_jid=8385531)
+🕐 Updated: 2026-11-29T10:06:10-05:00 | ID: 8385531
+
+#### 🔄 Account Executive, Sales Specialist - Identity Resilience
+**Greenhouse** · rubrik · Sales
+📍 Paris, France | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8385208?gh_jid=8385208)
+🕐 Updated: 2026-11-29T09:58:44-05:00 | ID: 8385208
+
+#### 🔄 Account Executive, Product Sales Specialist - Unstructured Data
+**Greenhouse** · rubrik · Sales
+📍 Paris, France | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8359500?gh_jid=8359500)
+🕐 Updated: 2026-11-29T09:10:08-05:00 | ID: 8359500
+
+#### 🔄 Account Executive, Sales Specialist Unstructured Data - UK
+**Greenhouse** · rubrik · Sales
+📍 London | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8371479?gh_jid=8371479)
+🕐 Updated: 2026-11-29T08:55:28-05:00 | ID: 8371479
+
+#### 🔄 Senior Signal Integrity and Power Integrity Engineer
+**Greenhouse** · waymo · Signal (83K)
+📍 Mountain View, CA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8380173)
+🕐 Updated: 2026-11-29T08:51:35-05:00 | ID: 8380173
+
+#### 🔄 Workplace Investigator (EMEA)
+**Greenhouse** · purestorage · Legal
+📍 Staines, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8245996)
+🕐 Updated: 2026-11-29T08:18:34-05:00 | ID: 8245996
+
+#### 🔄 Sales Engineering Manager Select - UK&I
+**Greenhouse** · samsara · Sales Engineering
+📍 London, England, United Kingdom | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8336436?gh_jid=8336436)
+🕐 Updated: 2026-11-29T06:45:00-05:00 | ID: 8336436
+
+## ATS Summary
+- **Greenhouse**: 0 new, 15807 fetched, 11 updated, 4 cap-skipped, 0 alerts
+- **Lever**: 0 new, 30 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 79 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 15916 fetched, 11 updated, 4 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-11-29 09:42 UTC
 
 ### Greenhouse
