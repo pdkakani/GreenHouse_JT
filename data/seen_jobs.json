@@ -65472,7 +65472,7 @@
     "alerted": false
   },
   "greenhouse:samsara:7618041": {
-    "updated_at": "2026-11-13T15:30:00-05:00",
+    "updated_at": "2026-11-28T16:00:00-05:00",
     "title": "Mexico Major AE",
     "company": "samsara",
     "ats": "greenhouse",
@@ -65760,7 +65760,7 @@
     "alerted": false
   },
   "greenhouse:samsara:7547204": {
-    "updated_at": "2026-11-13T15:30:00-05:00",
+    "updated_at": "2026-11-28T16:00:00-05:00",
     "title": "Director, Mid-Market Sales - Canada",
     "company": "samsara",
     "ats": "greenhouse",
@@ -439120,7 +439120,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8366056": {
-    "updated_at": "2026-11-13T15:37:10-05:00",
+    "updated_at": "2026-11-28T16:00:01-05:00",
     "title": "Order Management Specialist",
     "company": "samsara",
     "ats": "greenhouse",
@@ -460165,6 +460165,14 @@
     "company": "gitlab",
     "ats": "greenhouse",
     "source_slug": "gitlab",
+    "alerted": false
+  },
+  "greenhouse:elastic:8423009": {
+    "updated_at": "2026-11-28T14:29:20-05:00",
+    "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+    "company": "elastic",
+    "ats": "greenhouse",
+    "source_slug": "elastic",
     "alerted": false
   }
 }

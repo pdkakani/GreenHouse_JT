@@ -1,3 +1,32 @@
+## 📅 Run: 2026-11-29 01:47 UTC
+
+### Greenhouse
+
+#### 🔄 Order Management Specialist
+**Greenhouse** · samsara · Deal Desk
+📍 Mexico; Remote - Mexico | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8366056?gh_jid=8366056)
+🕐 Updated: 2026-11-28T16:00:01-05:00 | ID: 8366056
+
+#### 🔄 Director, Mid-Market Sales - Canada
+**Greenhouse** · samsara · Canada
+📍 Remote - Canada | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7547204?gh_jid=7547204)
+🕐 Updated: 2026-11-28T16:00:00-05:00 | ID: 7547204
+
+#### 🔄 Mexico Major AE
+**Greenhouse** · samsara · Mexico
+📍 Remote - Mexico | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/7618041?gh_jid=7618041)
+🕐 Updated: 2026-11-28T16:00:00-05:00 | ID: 7618041
+
+## ATS Summary
+- **Greenhouse**: 0 new, 15793 fetched, 3 updated, 1 cap-skipped, 0 alerts
+- **Lever**: 0 new, 30 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 79 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 15902 fetched, 3 updated, 1 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-11-28 20:53 UTC
 
 ### Greenhouse
