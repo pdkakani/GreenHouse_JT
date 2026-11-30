@@ -1,3 +1,3469 @@
+## 📅 Run: 2026-11-30 22:13 UTC
+
+### Greenhouse
+
+#### 🆕 Manufacturing Engineer, PCBA (Starlink) - 2nd Shift
+**Greenhouse** · spacex · Starlink Prod Bastrop - V4/Ent. SMT · 🎯 35%
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8963192002?gh_jid=8963192002)
+🕐 Updated: 2026-11-30T17:11:06-05:00 | ID: 8963192002
+
+#### 🔄 Senior Legal Counsel
+**Greenhouse** · mongodb · Legal & Risk Mgmt
+📍 Singapore | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8403226)
+🕐 Updated: 2026-11-30T17:10:26-05:00 | ID: 8403226
+
+#### 🔄 Senior Software Engineer, Data Platform
+**Greenhouse** · okta · SW Eng - Applications-674
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8239380?gh_jid=8239380)
+🕐 Updated: 2026-11-30T17:05:20-05:00 | ID: 8239380
+
+#### 🔄 (New Grad) Account Development Representative II - Atlanta
+**Greenhouse** · samsara · Account Development Representative
+📍 Atlanta, Georgia, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8325055?gh_jid=8325055)
+🕐 Updated: 2026-11-30T17:04:02-05:00 | ID: 8325055
+
+#### 🔄 (New Grad) Account Development Representative II - Atlanta
+**Greenhouse** · samsara · Account Development Representative
+📍 Atlanta, Georgia, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8325360?gh_jid=8325360)
+🕐 Updated: 2026-11-30T17:04:02-05:00 | ID: 8325360
+
+#### 🔄 (New Grad) Account Development Representative II - Atlanta
+**Greenhouse** · samsara · Account Development Representative
+📍 Atlanta, Georgia, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8094373?gh_jid=8094373)
+🕐 Updated: 2026-11-30T17:04:02-05:00 | ID: 8094373
+
+#### 🔄 Principal Engineer, Cloud Security
+**Greenhouse** · twilio · Security
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405813)
+🕐 Updated: 2026-11-30T17:02:16-05:00 | ID: 8405813
+
+#### 🔄 Account Executive, M365 Product Specialist
+**Greenhouse** · rubrik · Sales
+📍 Central  US | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8350691?gh_jid=8350691)
+🕐 Updated: 2026-11-30T16:59:35-05:00 | ID: 8350691
+
+#### 🔄 Senior Customer Engineer - Saskatchewan / Manitoba
+**Greenhouse** · cloudflare · Solution Engineering
+📍 Distributed | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8327965?gh_jid=8327965)
+🕐 Updated: 2026-11-30T16:57:37-05:00 | ID: 8327965
+
+#### 🔄 Senior Customer Engineer - Toronto Canada
+**Greenhouse** · cloudflare · Solution Engineering
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8223359?gh_jid=8223359)
+🕐 Updated: 2026-11-30T16:56:45-05:00 | ID: 8223359
+
+#### 🔄 Principal Customer Engineer - Toronto Canada
+**Greenhouse** · cloudflare · Solution Engineering
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8223319?gh_jid=8223319)
+🕐 Updated: 2026-11-30T16:55:49-05:00 | ID: 8223319
+
+#### 🔄 Electromagnetic Effects Engineer (Starlink Aviation)
+**Greenhouse** · spacex · Starlink Aviation Engineering
+📍 Woodinville, WA | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8731514002?gh_jid=8731514002)
+🕐 Updated: 2026-11-30T16:49:57-05:00 | ID: 8731514002
+
+#### 🔄 Data Scientist
+**Greenhouse** · sofi · Member Service Delivery Strategy
+📍 Cottonwood Heights, Utah, Jacksonville - FL | 🔗 [Apply Here](https://sofi.com/careers/job/8197871003?gh_jid=8197871003)
+🕐 Updated: 2026-11-30T16:48:18-05:00 | ID: 8197871003
+
+#### 🔄 Senior Software Engineer - Perf and Benchmarking
+**Greenhouse** · coreweave · Technology
+📍 Sunnyvale, CA / Bellevue, WA | 🔗 [Apply Here](https://coreweave.com/careers/job?4681716006&board=coreweave&gh_jid=4681716006)
+🕐 Updated: 2026-11-30T16:47:31-05:00 | ID: 4681716006
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-11-30T16:47:20-05:00 | ID: 8395112
+
+#### 🔄 Senior People Business Partner, Engineering
+**Greenhouse** · gitlab · People Business Partners
+📍 Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8882519002)
+🕐 Updated: 2026-11-30T16:45:07-05:00 | ID: 8882519002
+
+#### 🔄 Manager, Sales Recruiting (APJ)
+**Greenhouse** · gitlab · Talent Acquisition
+📍 Remote, Australia; Remote, Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8922872002)
+🕐 Updated: 2026-11-30T16:44:31-05:00 | ID: 8922872002
+
+#### 🔄 Principal Executive Recruiter, GTM
+**Greenhouse** · gitlab · Talent Acquisition
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8924789002)
+🕐 Updated: 2026-11-30T16:44:13-05:00 | ID: 8924789002
+
+#### 🔄 Manager, Sales Recruiting (AMER)
+**Greenhouse** · gitlab · Talent Acquisition
+📍 Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8922862002)
+🕐 Updated: 2026-11-30T16:43:46-05:00 | ID: 8922862002
+
+#### 🔄 Executive Assistant
+**Greenhouse** · flex · People
+📍 New York, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/flex/jobs/4755060005)
+🕐 Updated: 2026-11-30T16:36:18-05:00 | ID: 4755060005
+
+#### 🔄 Internal Audit Senior Associate
+**Greenhouse** · robinhood · Internal Audit
+📍 Ljubljana, Slovenia | 🔗 [Apply Here](https://boards.greenhouse.io/robinhood/jobs/8202146?t=gh_src=&gh_jid=8202146)
+🕐 Updated: 2026-11-30T16:26:59-05:00 | ID: 8202146
+
+#### 🔄 Inbound Growth Specialist
+**Greenhouse** · klaviyo · Marketing
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7685123003?gh_jid=7685123003)
+🕐 Updated: 2026-11-30T16:24:22-05:00 | ID: 7685123003
+
+#### 🔄 Finance Systems Analyst, Tax
+**Greenhouse** · anthropic · Finance
+📍 San Francisco, CA | Seattle, WA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5357947008)
+🕐 Updated: 2026-11-30T16:23:19-05:00 | ID: 5357947008
+
+#### 🔄 Senior AI Enablement Lead
+**Greenhouse** · airbnb · Operations
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8401203?gh_jid=8401203)
+🕐 Updated: 2026-11-30T16:21:35-05:00 | ID: 8401203
+
+#### 🔄 VP, Product Engineering
+**Greenhouse** · braze · Engineering
+📍 New York City | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8186643)
+🕐 Updated: 2026-11-30T16:16:34-05:00 | ID: 8186643
+
+#### 🔄 Corporate FP&A Manager
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8936978002)
+🕐 Updated: 2026-11-30T16:08:10-05:00 | ID: 8936978002
+
+#### 🔄 Security Engineer, RF and Technical Surveillance Countermeasures
+**Greenhouse** · anthropic · Security
+📍 Remote-Friendly (Travel Required) | San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5476579008)
+🕐 Updated: 2026-11-30T16:07:13-05:00 | ID: 5476579008
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-11-30T16:04:01-05:00 | ID: 8382746
+
+#### 🔄 Senior Software Engineer I
+**Greenhouse** · braze · Engineering
+📍 New York City | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8207903)
+🕐 Updated: 2026-11-30T16:01:56-05:00 | ID: 8207903
+
+#### 🔄 Senior Platform Software Engineer II
+**Greenhouse** · braze · Engineering
+📍 New York City | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8039381)
+🕐 Updated: 2026-11-30T16:01:45-05:00 | ID: 8039381
+
+#### 🔄 Senior Partner Solutions Manager, Strategic Partnerships
+**Greenhouse** · gitlab · Corporate Affairs
+📍 Remote, Canada; Remote, India; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8863314002)
+🕐 Updated: 2026-11-30T15:59:38-05:00 | ID: 8863314002
+
+#### 🔄 Staff Product Manager, Infrastructure
+**Greenhouse** · stripe · 8915 Core Tech Product Management
+📍 US-Seattle, US-Remote | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8165265)
+🕐 Updated: 2026-11-30T15:57:41-05:00 | ID: 8165265
+
+#### 🔄 Product Manager
+**Greenhouse** · automox · Product
+📍 Remote - Austin, TX - Denver, CO - Tampa, FL | 🔗 [Apply Here](https://job-boards.greenhouse.io/automox/jobs/4932783008)
+🕐 Updated: 2026-11-30T15:54:46-05:00 | ID: 4932783008
+
+#### 🔄 Senior Software Engineer II, BrazeAI Operator
+**Greenhouse** · braze · Engineering
+📍 New York City | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/7947577)
+🕐 Updated: 2026-11-30T15:53:06-05:00 | ID: 7947577
+
+#### 🔄 Production Development Technician (Starlink Aviation)
+**Greenhouse** · spacex · Starlink Satellite Machining
+📍 Woodinville, WA | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8950782002?gh_jid=8950782002)
+🕐 Updated: 2026-11-30T15:52:53-05:00 | ID: 8950782002
+
+#### 🔄 Senior Recruiter, GTM
+**Greenhouse** · everlaw · People
+📍 Oakland, California, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/everlaw/jobs/4731331006)
+🕐 Updated: 2026-11-30T15:52:22-05:00 | ID: 4731331006
+
+#### 🔄 Enterprise Development Representative, LATAM
+**Greenhouse** · verkada · Sales Development
+📍 Mexico City, Mexico | 🔗 [Apply Here](https://job-boards.greenhouse.io/verkada/jobs/4431168007)
+🕐 Updated: 2026-11-30T15:45:47-05:00 | ID: 4431168007
+
+#### 🔄 Senior Back End Engineer, Platform
+**Greenhouse** · altruist · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://altruist.com/join-altruist/6183619004?gh_jid=6183619004)
+🕐 Updated: 2026-11-30T15:34:46-05:00 | ID: 6183619004
+
+#### 🔄 Senior Back End Engineer, Platform
+**Greenhouse** · altruist · Engineering
+📍 Los Angeles, CA | 🔗 [Apply Here](https://altruist.com/join-altruist/6183618004?gh_jid=6183618004)
+🕐 Updated: 2026-11-30T15:34:44-05:00 | ID: 6183618004
+
+#### 🔄 Senior Back End Engineer
+**Greenhouse** · altruist · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://altruist.com/join-altruist/6188548004?gh_jid=6188548004)
+🕐 Updated: 2026-11-30T15:30:29-05:00 | ID: 6188548004
+
+#### 🔄 Senior Back End Engineer
+**Greenhouse** · altruist · Engineering
+📍 Los Angeles, CA | 🔗 [Apply Here](https://altruist.com/join-altruist/6188547004?gh_jid=6188547004)
+🕐 Updated: 2026-11-30T15:30:27-05:00 | ID: 6188547004
+
+#### 🔄 Solutions Engineer, Perth
+**Greenhouse** · verkada · Solutions Engineering
+📍 Perth, Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/verkada/jobs/5208734007)
+🕐 Updated: 2026-11-30T15:30:06-05:00 | ID: 5208734007
+
+#### 🔄 Sr Software Engineer, Core Platform
+**Greenhouse** · cribl · Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://cribl.io/job-detail/?gh_jid=6143413004)
+🕐 Updated: 2026-11-30T15:24:13-05:00 | ID: 6143413004
+
+#### 🔄 Staff Mechanical Engineer
+**Greenhouse** · coreweave · Data Center - G&A
+📍 San Francisco, CA/Bellevue, WA/Manhattan, NY/Livingston, NJ/Richmond, VA | 🔗 [Apply Here](https://coreweave.com/careers/job?4732168006&board=coreweave&gh_jid=4732168006)
+🕐 Updated: 2026-11-30T15:23:29-05:00 | ID: 4732168006
+
+#### 🔄 Account Executive, SaaS Product Line Specialist
+**Greenhouse** · rubrik · Sales
+📍 Western US | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8202834?gh_jid=8202834)
+🕐 Updated: 2026-11-30T15:22:10-05:00 | ID: 8202834
+
+#### 🔄 Senior Back End Engineer, Data
+**Greenhouse** · altruist · Engineering
+📍 Los Angeles, CA | 🔗 [Apply Here](https://altruist.com/join-altruist/6220944004?gh_jid=6220944004)
+🕐 Updated: 2026-11-30T15:22:01-05:00 | ID: 6220944004
+
+#### 🔄 Senior Back End Engineer, Data
+**Greenhouse** · altruist · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://altruist.com/join-altruist/6206027004?gh_jid=6206027004)
+🕐 Updated: 2026-11-30T15:21:59-05:00 | ID: 6206027004
+
+#### 🔄 Principal Product Designer
+**Greenhouse** · chime · Product Design
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8950849002?gh_jid=8950849002)
+🕐 Updated: 2026-11-30T15:17:37-05:00 | ID: 8950849002
+
+#### 🔄 Field Engineer (Grok Bot), Healthcare
+**Greenhouse** · spacex · SI Enterprise Sales
+📍 New York City, NY | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8946127002?gh_jid=8946127002)
+🕐 Updated: 2026-11-30T15:17:08-05:00 | ID: 8946127002
+
+#### 🔄 Frontend Engineer, Link
+**Greenhouse** · stripe · 8570 Consumer Network - Eng
+📍 N/A | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8353949)
+🕐 Updated: 2026-11-30T15:16:48-05:00 | ID: 8353949
+
+#### 🔄 Backend / API Engineer, Radar
+**Greenhouse** · stripe · 8525 Radar - Eng
+📍 San Francisco, Seattle | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8301253)
+🕐 Updated: 2026-11-30T15:16:02-05:00 | ID: 8301253
+
+#### 🔄 GRC Staff Engineer
+**Greenhouse** · fivetran · IT & Sec Department
+📍 Denver, Colorado, United States, AMER | 🔗 [Apply Here](https://www.fivetran.com/careers/job?gh_jid=8201086003)
+🕐 Updated: 2026-11-30T15:15:56-05:00 | ID: 8201086003
+
+#### 🔄 GRC Staff Engineer
+**Greenhouse** · fivetran · IT & Sec Department
+📍 Oakland, California, United States | 🔗 [Apply Here](https://www.fivetran.com/careers/job?gh_jid=8075800003)
+🕐 Updated: 2026-11-30T15:15:56-05:00 | ID: 8075800003
+
+#### 🔄 Field Engineer (Grok Bot), Public Sector
+**Greenhouse** · spacex · SI Enterprise Sales
+📍 Washington, DC | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8946131002?gh_jid=8946131002)
+🕐 Updated: 2026-11-30T15:13:50-05:00 | ID: 8946131002
+
+#### 🔄 Senior Solutions Architect, Cloudflare Developer Platform - Hebrew Speaker
+**Greenhouse** · cloudflare · Developer Relations
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8201957?gh_jid=8201957)
+🕐 Updated: 2026-11-30T15:13:29-05:00 | ID: 8201957
+
+#### 🔄 Senior Production Engineer
+**Greenhouse** · coreweave · Technology
+📍 Sunnyvale, CA / Bellevue, WA | 🔗 [Apply Here](https://coreweave.com/careers/job?4728670006&board=coreweave&gh_jid=4728670006)
+🕐 Updated: 2026-11-30T15:12:04-05:00 | ID: 4728670006
+
+#### 🔄 Principal Technical Program Manager
+**Greenhouse** · gitlab · Office of the CTO
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8693068002)
+🕐 Updated: 2026-11-30T15:04:46-05:00 | ID: 8693068002
+
+#### 🔄 Technical Program Manager, LLM Infrastructure
+**Greenhouse** · gleanwork · 304 Product
+📍 Mountain View, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4757997005)
+🕐 Updated: 2026-11-30T15:04:38-05:00 | ID: 4757997005
+
+#### 🔄 Principal Engineer, Monetization Engineering
+**Greenhouse** · gitlab · Monetization Engineering
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8895468002)
+🕐 Updated: 2026-11-30T15:04:25-05:00 | ID: 8895468002
+
+#### 🔄 Associate, Assurance & Testing
+**Greenhouse** · chime · Corporate Compliance
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8904561002?gh_jid=8904561002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8904561002
+
+#### 🔄 Director, Incident & Availability Engineering
+**Greenhouse** · chime · Platform Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8932546002?gh_jid=8932546002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8932546002
+
+#### 🔄 Director of Communications & Content, Chime Enterprise
+**Greenhouse** · chime · Enterprise GTM
+📍 New York, NY, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8879740002
+
+#### 🔄 Director, Strategic Forecasting
+**Greenhouse** · chime · Finance
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8929303002?gh_jid=8929303002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8929303002
+
+#### 🔄 Incident Operations Manager
+**Greenhouse** · chime · Platform Engineering
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8868950002?gh_jid=8868950002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8868950002
+
+#### 🔄 Lead Product Counsel
+**Greenhouse** · chime · Legal
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8929305002?gh_jid=8929305002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8929305002
+
+#### 🔄 Lead Technical Recruiter
+**Greenhouse** · chime · Talent
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8958885002?gh_jid=8958885002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8958885002
+
+#### 🔄 Lead Technical Recruiter
+**Greenhouse** · chime · Talent
+📍 New York, NY, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8958888002?gh_jid=8958888002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8958888002
+
+#### 🔄 Lead Technical Recruiter
+**Greenhouse** · chime · Talent
+📍 Chicago, IL, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8958893002?gh_jid=8958893002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8958893002
+
+#### 🔄 Manager, Corporate Communications
+**Greenhouse** · chime · External Communications
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8881989002?gh_jid=8881989002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8881989002
+
+#### 🔄 People Programs Lead, People Operations
+**Greenhouse** · chime · People
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8933682002?gh_jid=8933682002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8933682002
+
+#### 🔄 Program Manager, OMX SOTO
+**Greenhouse** · chime · Operations
+📍 New York, NY, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8958817002?gh_jid=8958817002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8958817002
+
+#### 🔄 Program Manager, OMX SOTO
+**Greenhouse** · chime · Operations
+📍 Chicago, IL, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8958818002?gh_jid=8958818002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8958818002
+
+#### 🔄 Program Manager, OMX SOTO
+**Greenhouse** · chime · Operations
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8948694002?gh_jid=8948694002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8948694002
+
+#### 🔄 Senior Associate, Strategic Finance (Growth)
+**Greenhouse** · chime · Finance
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8895833002?gh_jid=8895833002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8895833002
+
+#### 🔄 Senior Director, Product and Brand Communications
+**Greenhouse** · chime · External Communications
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8866651002?gh_jid=8866651002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8866651002
+
+#### 🔄 Senior Infrastructure Security Engineer
+**Greenhouse** · chime · Security
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8950917002?gh_jid=8950917002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8950917002
+
+#### 🔄 Senior Software Engineer, Trust & Safety
+**Greenhouse** · chime · Trust and Safety Engineering
+📍 Chicago, IL, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8875820002?gh_jid=8875820002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8875820002
+
+#### 🔄 Senior Staff / Staff Software Engineer, Trust & Safety
+**Greenhouse** · chime · Trust and Safety Engineering
+📍 Chicago, IL, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8875914002?gh_jid=8875914002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8875914002
+
+#### 🔄 Senior Training Lead
+**Greenhouse** · chime · Operations
+📍 Remote, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8928783002?gh_jid=8928783002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8928783002
+
+#### 🔄 Software Engineer, Infrastructure Platform
+**Greenhouse** · chime · Platform Engineering
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8859182002
+
+#### 🔄 Software Engineer, Jade Awareness - AI Financial Partner
+**Greenhouse** · chime · Member Experience Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8922481002
+
+#### 🔄 Software Engineer, Jade Foundation - AI Financial Partner
+**Greenhouse** · chime · Member Experience Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8868948002
+
+#### 🔄 Software Engineer, Trust & Safety
+**Greenhouse** · chime · Trust and Safety Engineering
+📍 Chicago, IL, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8875663002
+
+#### 🔄 Sr. Analyst, Identity & KYC
+**Greenhouse** · chime · Risk
+📍 Chicago, IL, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8917560002?gh_jid=8917560002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8917560002
+
+#### 🔄 Sr. Brand Manager
+**Greenhouse** · chime · Brand Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8922004002?gh_jid=8922004002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8922004002
+
+#### 🔄 Sr. CRM Operations Manager
+**Greenhouse** · chime · Growth Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8945757002?gh_jid=8945757002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8945757002
+
+#### 🔄 Sr. Growth Product Marketing Manager
+**Greenhouse** · chime · Growth Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8943054002?gh_jid=8943054002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8943054002
+
+#### 🔄 Staff Data Scientist, Marketing Analytics
+**Greenhouse** · chime · Data Analytics
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8882465002?gh_jid=8882465002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8882465002
+
+#### 🔄 Staff Data Scientist, Product Marketing
+**Greenhouse** · chime · Data Analytics
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8941673002?gh_jid=8941673002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8941673002
+
+#### 🔄 Strategic Finance Manager
+**Greenhouse** · chime · Finance
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8939592002?gh_jid=8939592002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8939592002
+
+#### 🔄 Tech Lead Manager, Human Agent Tooling
+**Greenhouse** · chime · Trust and Safety Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8932327002?gh_jid=8932327002)
+🕐 Updated: 2026-11-30T15:04:20-05:00 | ID: 8932327002
+
+#### 🔄 AI/ML Engineer
+**Greenhouse** · chime · Data Science & Machine Learning
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8569366002
+
+#### 🔄 Director, Data Engineering
+**Greenhouse** · chime · Data Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8765690002?gh_jid=8765690002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8765690002
+
+#### 🔄 Director, Machine Learning Engineering
+**Greenhouse** · chime · Data Science & Machine Learning
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8765680002?gh_jid=8765680002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8765680002
+
+#### 🔄 Director of Growth and Acquisition Marketing
+**Greenhouse** · chime · Growth Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8869139002?gh_jid=8869139002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8869139002
+
+#### 🔄 Lead Analyst, Financial Crimes
+**Greenhouse** · chime · Risk
+📍 Chicago, IL, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8779819002?gh_jid=8779819002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8779819002
+
+#### 🔄 Lead Data Scientist, Credit Risk
+**Greenhouse** · chime · Risk
+📍 Chicago, IL, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8788322002?gh_jid=8788322002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8788322002
+
+#### 🔄 Lifecycle Marketing Manager
+**Greenhouse** · chime · Growth Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8892857002?gh_jid=8892857002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8892857002
+
+#### 🔄 Product Manager, Growth - MarTech
+**Greenhouse** · chime · Growth Product
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8724243002?gh_jid=8724243002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8724243002
+
+#### 🔄 Senior Application Security Engineer
+**Greenhouse** · chime · Security
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8575541002?gh_jid=8575541002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8575541002
+
+#### 🔄 Senior Associate, Compliance Advisory
+**Greenhouse** · chime · Corporate Compliance
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8786182002?gh_jid=8786182002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8786182002
+
+#### 🔄 Senior Associate, Strategic Finance
+**Greenhouse** · chime · Finance
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8801438002?gh_jid=8801438002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8801438002
+
+#### 🔄 Senior Litigation Paralegal
+**Greenhouse** · chime · Legal
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8792103002?gh_jid=8792103002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8792103002
+
+#### 🔄 Senior Manager, Investor Relations
+**Greenhouse** · chime · Finance
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8609153002?gh_jid=8609153002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8609153002
+
+#### 🔄 Senior Mobile Cross Platform Engineer
+**Greenhouse** · chime · Spending, Saving, & Investing Engineering
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8604565002?gh_jid=8604565002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8604565002
+
+#### 🔄 Senior Software Engineer, AI Enablement
+**Greenhouse** · chime · Platform Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8788272002?gh_jid=8788272002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8788272002
+
+#### 🔄 Senior Software Engineer, Data Platform
+**Greenhouse** · chime · Data Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8840193002?gh_jid=8840193002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8840193002
+
+#### 🔄 Senior Software Engineer, Growth
+**Greenhouse** · chime · Growth Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8627466002?gh_jid=8627466002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8627466002
+
+#### 🔄 Senior Software Engineer, Jade Awareness - AI Financial Partner
+**Greenhouse** · chime · Member Experience Engineering
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8625622002?gh_jid=8625622002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8625622002
+
+#### 🔄 Senior Software Engineer, Lending
+**Greenhouse** · chime · Lending Engineering
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8656937002?gh_jid=8656937002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8656937002
+
+#### 🔄 Senior Software Engineer, Machine Learning Platform
+**Greenhouse** · chime · Data Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8765684002?gh_jid=8765684002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8765684002
+
+#### 🔄 Software Engineer, Financial Platform
+**Greenhouse** · chime · Platform Engineering
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8594959002
+
+#### 🔄 Software Engineer, Growth
+**Greenhouse** · chime · Growth Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8782503002
+
+#### 🔄 Software Engineer, Infrastructure
+**Greenhouse** · chime · Platform Engineering
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8616359002
+
+#### 🔄 Software Engineer, Lending
+**Greenhouse** · chime · Lending Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8657011002
+
+#### 🔄 Software Engineer, Membership Experience
+**Greenhouse** · chime · Member Experience Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8614188002?gh_jid=8614188002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8614188002
+
+#### 🔄 Sr. Director, Product Management
+**Greenhouse** · chime · Spending, Saving, & Investing Product
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8569267002?gh_jid=8569267002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8569267002
+
+#### 🔄 Sr. Growth Product Marketing Manager, Chime Enterprise
+**Greenhouse** · chime · Growth Marketing
+📍 New York, NY, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8929507002?gh_jid=8929507002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8929507002
+
+#### 🔄 Sr. MarTech Manager, Communications
+**Greenhouse** · chime · Growth Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8838389002?gh_jid=8838389002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8838389002
+
+#### 🔄 Sr. Product Marketing Manager, Lending
+**Greenhouse** · chime · Product Marketing
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8940707002?gh_jid=8940707002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8940707002
+
+#### 🔄 Staff AI/ML Engineer
+**Greenhouse** · chime · Data Science & Machine Learning
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8840205002?gh_jid=8840205002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8840205002
+
+#### 🔄 Tech Lead Manager, Cards
+**Greenhouse** · chime · Spending, Saving, & Investing Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8609159002?gh_jid=8609159002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8609159002
+
+#### 🔄 Tech Lead Manager, Data Integration Platform
+**Greenhouse** · chime · Data Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8733757002?gh_jid=8733757002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8733757002
+
+#### 🔄 Tech Lead Manager, Lending
+**Greenhouse** · chime · Lending Engineering
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8795524002?gh_jid=8795524002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8795524002
+
+#### 🔄 Tech Lead Manager, Platform
+**Greenhouse** · chime · Platform Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8692366002?gh_jid=8692366002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8692366002
+
+#### 🔄 Tech Lead Manager, Spending, Savings, & Investing
+**Greenhouse** · chime · Spending, Saving, & Investing Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8535340002?gh_jid=8535340002)
+🕐 Updated: 2026-11-30T15:04:19-05:00 | ID: 8535340002
+
+#### 🔄 Manager, Product Security
+**Greenhouse** · chime · Security
+📍 Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8526680002?gh_jid=8526680002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8526680002
+
+#### 🔄 Product Designer, Growth
+**Greenhouse** · chime · Product Design
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8342899002?gh_jid=8342899002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8342899002
+
+#### 🔄 Product Manager, App Experience and Platform
+**Greenhouse** · chime · Lending Product
+📍 New York, NY, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8802615002?gh_jid=8802615002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8802615002
+
+#### 🔄 Product Manager, Trust and Safety
+**Greenhouse** · chime · Trust and Safety Product
+📍 Chicago, IL, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8831472002?gh_jid=8831472002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8831472002
+
+#### 🔄 Senior Data Scientist, Lending
+**Greenhouse** · chime · Data Analytics
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8612037002?gh_jid=8612037002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8612037002
+
+#### 🔄 Senior Data Scientist, Membership
+**Greenhouse** · chime · Data Analytics
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8612045002?gh_jid=8612045002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8612045002
+
+#### 🔄 Senior Software Engineer, Data Engineering
+**Greenhouse** · chime · Data Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8505462002?gh_jid=8505462002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8505462002
+
+#### 🔄 Tech Lead Manager, Disputes Automation
+**Greenhouse** · chime · Trust and Safety Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8525743002?gh_jid=8525743002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8525743002
+
+#### 🔄 Tech Lead Manager, Machine Learning, Growth and Marketing
+**Greenhouse** · chime · Data Engineering
+📍 San Francisco, CA, USA | 🔗 [Apply Here](https://boards.greenhouse.io/chime/jobs/8864214002?gh_jid=8864214002)
+🕐 Updated: 2026-11-30T15:04:18-05:00 | ID: 8864214002
+
+#### 🔄 Director of Engineering, Dedicated Infrastructure & Platforms
+**Greenhouse** · gitlab · Platforms Engineering
+📍 Remote, Canada; Remote, United Kingdom; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8883597002)
+🕐 Updated: 2026-11-30T15:04:05-05:00 | ID: 8883597002
+
+#### 🔄 Senior Contracts Manager, Commercial (EMEA)
+**Greenhouse** · gitlab · Legal
+📍 Remote Ireland; Remote, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8811842002)
+🕐 Updated: 2026-11-30T15:03:41-05:00 | ID: 8811842002
+
+#### 🔄 Manager, SOX PMO - Business Process
+**Greenhouse** · gitlab · Accounting
+📍 Remote, Canada; Remote, India; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8928325002)
+🕐 Updated: 2026-11-30T15:03:30-05:00 | ID: 8928325002
+
+#### 🔄 Executive Assistant, Office of the CFO
+**Greenhouse** · gitlab · Office of CFO
+📍 Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8928552002)
+🕐 Updated: 2026-11-30T15:03:17-05:00 | ID: 8928552002
+
+#### 🔄 Executive Assistant, Marketing
+**Greenhouse** · gitlab · Digital Marketing
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8937764002)
+🕐 Updated: 2026-11-30T15:03:07-05:00 | ID: 8937764002
+
+#### 🔄 Executive Assistant, Office of the CTO
+**Greenhouse** · gitlab · Office of the CTO
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8940703002)
+🕐 Updated: 2026-11-30T15:02:54-05:00 | ID: 8940703002
+
+#### 🔄 Executive Assistant, Product and Marketing
+**Greenhouse** · gitlab · Office of CPMO
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8948559002)
+🕐 Updated: 2026-11-30T15:02:33-05:00 | ID: 8948559002
+
+#### 🔄 Senior Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8411651)
+🕐 Updated: 2026-11-30T14:58:32-05:00 | ID: 8411651
+
+#### 🔄 Senior Enablement Program Manager, Sales Engineering
+**Greenhouse** · datadog · GTM Enablement
+📍 New York, New York, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8148092/?gh_jid=8148092)
+🕐 Updated: 2026-11-30T14:57:37-05:00 | ID: 8148092
+
+#### 🔄 Senior Software Engineer, Privacy
+**Greenhouse** · upstart · Engineering Department
+📍 United States | Remote | 🔗 [Apply Here](https://careers.upstart.com/jobs?gh_jid=8047637)
+🕐 Updated: 2026-11-30T14:52:09-05:00 | ID: 8047637
+
+#### 🔄 Staff Product Manager I, Base Pricing
+**Greenhouse** · lyft · Pricing
+📍 New York, NY | 🔗 [Apply Here](https://app.careerpuck.com/job-board/lyft/job/8922068002?gh_jid=8922068002)
+🕐 Updated: 2026-11-30T14:46:11-05:00 | ID: 8922068002
+
+#### 🔄 Staff Product Manager I, Base Pricing
+**Greenhouse** · lyft · Pricing
+📍 San Francisco, CA | 🔗 [Apply Here](https://app.careerpuck.com/job-board/lyft/job/8917426002?gh_jid=8917426002)
+🕐 Updated: 2026-11-30T14:44:47-05:00 | ID: 8917426002
+
+#### 🔄 Lead Security Engineer, Cloud Infrastructure
+**Greenhouse** · klaviyo · IT & Security
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003)
+🕐 Updated: 2026-11-30T14:43:29-05:00 | ID: 8210535003
+
+#### 🔄 Staff Product Manager I, Base Pricing
+**Greenhouse** · lyft · Pricing
+📍 Toronto, Canada | 🔗 [Apply Here](https://app.careerpuck.com/job-board/lyft/job/8927146002?gh_jid=8927146002)
+🕐 Updated: 2026-11-30T14:42:28-05:00 | ID: 8927146002
+
+#### 🔄 Regional Vice President, Startups – AI & Digital Natives (East)
+**Greenhouse** · cloudflare · Mid Market
+📍 Distributed; Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8372387?gh_jid=8372387)
+🕐 Updated: 2026-11-30T14:41:18-05:00 | ID: 8372387
+
+#### 🔄 Staff Product Manager, Core Rider
+**Greenhouse** · lyft · Rider Loyalty & Partnerships
+📍 San Francisco, CA | 🔗 [Apply Here](https://app.careerpuck.com/job-board/lyft/job/8614717002?gh_jid=8614717002)
+🕐 Updated: 2026-11-30T14:41:15-05:00 | ID: 8614717002
+
+#### 🔄 Strategic Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Northeast - United States; Remote - Massachusetts; Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8920452002)
+🕐 Updated: 2026-11-30T14:39:44-05:00 | ID: 8920452002
+
+#### 🔄 Senior Benefits Manager
+**Greenhouse** · coursera · People
+📍 United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/coursera/jobs/6266909004)
+🕐 Updated: 2026-11-30T14:34:33-05:00 | ID: 6266909004
+
+#### 🔄 Account Manager (Oakland)
+**Greenhouse** · fivetran · Sales Department
+📍 Oakland, California, United States; Oakland, California, United States, AMER | 🔗 [Apply Here](https://www.fivetran.com/careers/job?gh_jid=8213990003)
+🕐 Updated: 2026-11-30T14:32:55-05:00 | ID: 8213990003
+
+#### 🔄 Account Manager (Denver)
+**Greenhouse** · fivetran · Sales Department
+📍 Denver, Colorado, United States, AMER | 🔗 [Apply Here](https://www.fivetran.com/careers/job?gh_jid=8213989003)
+🕐 Updated: 2026-11-30T14:32:17-05:00 | ID: 8213989003
+
+#### 🔄 Account Manager (Austin)
+**Greenhouse** · fivetran · Sales Department
+📍 USA - Austin (dbt) | 🔗 [Apply Here](https://www.fivetran.com/careers/job?gh_jid=7796453003)
+🕐 Updated: 2026-11-30T14:31:46-05:00 | ID: 7796453003
+
+#### 🔄 Alliance Marketing Manager, Artificial Intelligence
+**Greenhouse** · purestorage · Marketing
+📍 Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8214921)
+🕐 Updated: 2026-11-30T14:26:57-05:00 | ID: 8214921
+
+#### 🔄 Intel Regional lead, APAC
+**Greenhouse** · waymo · GPS Offices/Labs/Mfg (69Z)
+📍 Singapore, Singapore | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8360529)
+🕐 Updated: 2026-11-30T14:25:47-05:00 | ID: 8360529
+
+#### 🔄 Partner Solutions Engineer
+**Greenhouse** · gleanwork · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/gleanwork/jobs/4729343005)
+🕐 Updated: 2026-11-30T14:23:24-05:00 | ID: 4729343005
+
+#### 🔄 Associate Solutions Architect
+**Greenhouse** · stripe · 1152 Solutions Architecture (EMEA)
+📍 Dublin | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8144264)
+🕐 Updated: 2026-11-30T14:16:45-05:00 | ID: 8144264
+
+#### 🔄 AMEA Implementations Intern
+**Greenhouse** · carta · Customer Implementations
+📍 Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/8213839003)
+🕐 Updated: 2026-11-30T14:15:21-05:00 | ID: 8213839003
+
+#### 🔄 Engineering Manager, Verifications
+**Greenhouse** · checkr · Engineering
+📍 Denver, Colorado, United States; San Francisco, California, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/checkr/jobs/8396603)
+🕐 Updated: 2026-11-30T14:14:28-05:00 | ID: 8396603
+
+#### 🔄 Staff Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8960967002)
+🕐 Updated: 2026-11-30T14:11:54-05:00 | ID: 8960967002
+
+#### 🔄 Staff+ Software Engineer, Capacity Engineering
+**Greenhouse** · anthropic · Software Engineering - Infrastructure
+📍 San Francisco, CA | New York City, NY | Seattle, WA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5310731008)
+🕐 Updated: 2026-11-30T14:07:54-05:00 | ID: 5310731008
+
+#### 🔄 Security Investigations Lead -  Europe
+**Greenhouse** · waymo · GPS Offices/Labs/Mfg (69Z)
+📍 London, United Kingdom, UK | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8347682)
+🕐 Updated: 2026-11-30T14:06:37-05:00 | ID: 8347682
+
+#### 🔄 Data Center Specialist (Starlink)
+**Greenhouse** · spacex · Starlink Ground Network Engineering
+📍 Remote - WA | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8465286002?gh_jid=8465286002)
+🕐 Updated: 2026-11-30T13:58:18-05:00 | ID: 8465286002
+
+#### 🔄 Solutions Architect - SLED (West)
+**Greenhouse** · gitlab · Solutions Architecture - PubSec
+📍 Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8907130002)
+🕐 Updated: 2026-11-30T13:57:22-05:00 | ID: 8907130002
+
+#### 🔄 Lakebase Sales Specialist, Nordics
+**Greenhouse** · databricks · HQ Management
+📍 Remote - Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569526002)
+🕐 Updated: 2026-11-30T13:53:48-05:00 | ID: 8569526002
+
+#### 🔄 Global Operations Associate
+**Greenhouse** · flexport · Global Operations
+📍 Los Angeles, California, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/7450543)
+🕐 Updated: 2026-11-30T13:53:27-05:00 | ID: 7450543
+
+#### 🔄 Infrastructure Capacity Planner, Demand Planning
+**Greenhouse** · anthropic · Software Engineering - Infrastructure
+📍 San Francisco, CA | New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5382744008)
+🕐 Updated: 2026-11-30T13:53:16-05:00 | ID: 5382744008
+
+#### 🔄 Software Engineer, Cloudflare for SaaS
+**Greenhouse** · cloudflare · Engineering
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8250155?gh_jid=8250155)
+🕐 Updated: 2026-11-30T13:53:07-05:00 | ID: 8250155
+
+#### 🔄 Commercial Counsel
+**Greenhouse** · flex · Legal
+📍 New York, NY; Salt Lake City, UT; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/flex/jobs/4754816005)
+🕐 Updated: 2026-11-30T13:50:45-05:00 | ID: 4754816005
+
+#### 🔄 Engineering Manager, AI Conversation Platform
+**Greenhouse** · stripe · 4145 Support Products - Eng
+📍 Toronto, Canada | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=7943804)
+🕐 Updated: 2026-11-30T13:48:27-05:00 | ID: 7943804
+
+#### 🔄 Senior Data Scientist - Credit and Lending ML
+**Greenhouse** · mercury · Data
+📍 San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/mercury/jobs/6248613004)
+🕐 Updated: 2026-11-30T13:48:13-05:00 | ID: 6248613004
+
+#### 🔄 Recruiting Scheduler
+**Greenhouse** · stripe · 6523 Recruiting Enablement
+📍 Singapore | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8301264)
+🕐 Updated: 2026-11-30T13:47:43-05:00 | ID: 8301264
+
+#### 🔄 Global Operations Associate
+**Greenhouse** · flexport · Global Operations
+📍 San Francisco, California, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/7450540)
+🕐 Updated: 2026-11-30T13:47:43-05:00 | ID: 7450540
+
+#### 🔄 Global Operations Associate
+**Greenhouse** · flexport · Global Operations
+📍 Bellevue, Washington, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/7438763)
+🕐 Updated: 2026-11-30T13:47:43-05:00 | ID: 7438763
+
+#### 🔄 Global Operations Associate
+**Greenhouse** · flexport · Global Operations
+📍 Atlanta, Georgia, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/7450530)
+🕐 Updated: 2026-11-30T13:47:43-05:00 | ID: 7450530
+
+#### 🔄 Global Operations Associate
+**Greenhouse** · flexport · Global Operations
+📍 Chicago, Illinois, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/7450532)
+🕐 Updated: 2026-11-30T13:47:43-05:00 | ID: 7450532
+
+#### 🔄 GTM Strategy & Operations Business Partner
+**Greenhouse** · anthropic · Sales
+📍 San Francisco, CA | New York City, NY | Washington, DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5485591008)
+🕐 Updated: 2026-11-30T13:45:25-05:00 | ID: 5485591008
+
+#### 🔄 Staff Data Scientist - Credit and Lending ML
+**Greenhouse** · mercury · Data
+📍 San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/mercury/jobs/6248646004)
+🕐 Updated: 2026-11-30T13:44:07-05:00 | ID: 6248646004
+
+#### 🔄 Mixologist
+**Greenhouse** · spacex · Food Services - Starbase
+📍 Starbase, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8684276002?gh_jid=8684276002)
+🕐 Updated: 2026-11-30T13:42:18-05:00 | ID: 8684276002
+
+#### 🔄 Sales Manager, Strategic Accounts
+**Greenhouse** · airtable · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/airtable/jobs/8368711002)
+🕐 Updated: 2026-11-30T13:37:20-05:00 | ID: 8368711002
+
+#### 🔄 Field Engineer (Grok Bot), Life Sciences
+**Greenhouse** · spacex · SI Enterprise Sales
+📍 New York City, NY | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8946129002?gh_jid=8946129002)
+🕐 Updated: 2026-11-30T13:36:52-05:00 | ID: 8946129002
+
+#### 🔄 Experience Researcher
+**Greenhouse** · asana · UXR
+📍 Warsaw | 🔗 [Apply Here](https://www.asana.com/jobs/apply/8350054?gh_jid=8350054)
+🕐 Updated: 2026-11-30T13:36:21-05:00 | ID: 8350054
+
+#### 🔄 Customer Engineer, Enterprise - Austin/Dallas,TX or Raleigh, NC
+**Greenhouse** · cloudflare · Sales
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8329370?gh_jid=8329370)
+🕐 Updated: 2026-11-30T13:35:18-05:00 | ID: 8329370
+
+#### 🔄 Senior Pre-Sales Solutions Architect
+**Greenhouse** · mongodb · Solutions Architecture
+📍 Boston | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=7409331)
+🕐 Updated: 2026-11-30T13:30:37-05:00 | ID: 7409331
+
+#### 🔄 Risk Partnerships Manager, Banking
+**Greenhouse** · stripe · 6483 Risk Partnerships
+📍 London, Dublin, UK-Remote | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8178563)
+🕐 Updated: 2026-11-30T13:26:36-05:00 | ID: 8178563
+
+#### 🔄 Starlink Aviation Integration Technician - 2nd Shift
+**Greenhouse** · spacex · Starlink Aviation Production - Redmond
+📍 Woodinville, WA | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8686209002?gh_jid=8686209002)
+🕐 Updated: 2026-11-30T13:24:36-05:00 | ID: 8686209002
+
+#### 🔄 Sr Product Marketing Manager
+**Greenhouse** · ivalua · Marketing & Communications
+📍 Paris - France | 🔗 [Apply Here](https://boards.greenhouse.io/ivalua/jobs/8398770?gh_jid=8398770)
+🕐 Updated: 2026-11-30T13:23:52-05:00 | ID: 8398770
+
+#### 🔄 Senior SMB Customer Account Executive (West)
+**Greenhouse** · okta · Emerging Sales-350
+📍 California Remote; Chicago, Illinois, United States; Colorado Remote; San Francisco, CA, United States; Texas Remote; Utah Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385852?gh_jid=8385852)
+🕐 Updated: 2026-11-30T13:19:16-05:00 | ID: 8385852
+
+#### 🔄 International Tax Manager
+**Greenhouse** · applovin · Accounting
+📍 Palo Alto, CA | 🔗 [Apply Here](https://boards.greenhouse.io/applovin/jobs/4716248006?gh_jid=4716248006)
+🕐 Updated: 2026-11-30T13:16:11-05:00 | ID: 4716248006
+
+#### 🔄 Senior Solutions Architect
+**Greenhouse** · fivetran · Sales Department
+📍 Remote, Massachusetts, United States, AMER; Remote, New York, United States, AMER | 🔗 [Apply Here](https://www.fivetran.com/careers/job?gh_jid=8042380003)
+🕐 Updated: 2026-11-30T13:13:31-05:00 | ID: 8042380003
+
+#### 🔄 AI Outcomes Manager, Financial Services
+**Greenhouse** · anthropic · Sales
+📍 Austin, TX | Remote-Friendly, United States; Chicago, IL; San Francisco, CA | Seattle, WA | New York City, NY | Washington, DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5391062008)
+🕐 Updated: 2026-11-30T13:02:11-05:00 | ID: 5391062008
+
+#### 🔄 Senior Software Engineer - Machine Learning Platform
+**Greenhouse** · upstart · Engineering Department
+📍 United States | Remote | 🔗 [Apply Here](https://careers.upstart.com/jobs?gh_jid=8161883)
+🕐 Updated: 2026-11-30T12:53:39-05:00 | ID: 8161883
+
+#### 🔄 Jr. Sous Chef - Temporary
+**Greenhouse** · spacex · Food Services - Bastrop
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8629111002?gh_jid=8629111002)
+🕐 Updated: 2026-11-30T12:53:34-05:00 | ID: 8629111002
+
+#### 🔄 Commercial Account Executive (Middle East)
+**Greenhouse** · datadog · Commercial Sales
+📍 Riyadh, Saudi Arabia | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8411119/?gh_jid=8411119)
+🕐 Updated: 2026-11-30T12:51:48-05:00 | ID: 8411119
+
+#### 🔄 Senior Strategic Account Manager
+**Greenhouse** · flex · Revenue
+📍 USA | 🔗 [Apply Here](https://job-boards.greenhouse.io/flex/jobs/4758115005)
+🕐 Updated: 2026-11-30T12:51:04-05:00 | ID: 4758115005
+
+#### 🔄 Director, New Vertical Sales - Auto Loans (Remote)
+**Greenhouse** · flex · Revenue
+📍 USA | 🔗 [Apply Here](https://job-boards.greenhouse.io/flex/jobs/4742649005)
+🕐 Updated: 2026-11-30T12:49:25-05:00 | ID: 4742649005
+
+#### 🔄 Senior Director, New Vertical Sales- Mortgage (Remote)
+**Greenhouse** · flex · Revenue
+📍 New York, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/flex/jobs/4743455005)
+🕐 Updated: 2026-11-30T12:49:00-05:00 | ID: 4743455005
+
+#### 🔄 Product Marketing Manager, Prime & Markets
+**Greenhouse** · coinbase · Marketing & Communications
+📍 Remote - USA | 🔗 [Apply Here](https://www.coinbase.com/careers/positions/7572514?gh_jid=7572514)
+🕐 Updated: 2026-11-30T12:45:27-05:00 | ID: 7572514
+
+#### 🔄 Principal, Strategic Finance, Go-To-Market
+**Greenhouse** · toast · G & A : Strategic Finance
+📍 San Francisco | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=7931720)
+🕐 Updated: 2026-11-30T12:44:58-05:00 | ID: 7931720
+
+#### 🔄 Principal, Strategic Finance, Go-To-Market
+**Greenhouse** · toast · G & A : Strategic Finance
+📍 New York City | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=7931717)
+🕐 Updated: 2026-11-30T12:44:55-05:00 | ID: 7931717
+
+#### 🔄 Principal, Strategic Finance, Go-To-Market
+**Greenhouse** · toast · G & A : Strategic Finance
+📍 Boston | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=7917362)
+🕐 Updated: 2026-11-30T12:44:52-05:00 | ID: 7917362
+
+#### 🔄 Sales Operations Systems and Data Lead
+**Greenhouse** · braze · GTM Operations
+📍 New York City | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8267729)
+🕐 Updated: 2026-11-30T12:37:18-05:00 | ID: 8267729
+
+#### 🔄 Sales Operations Systems and Data Lead
+**Greenhouse** · braze · GTM Operations
+📍 Chicago | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8249906)
+🕐 Updated: 2026-11-30T12:35:24-05:00 | ID: 8249906
+
+#### 🔄 Command Center Systems Engineer
+**Greenhouse** · coreweave · Data Center - COR
+📍 Kenilworth, NJ | 🔗 [Apply Here](https://coreweave.com/careers/job?4711001006&board=coreweave&gh_jid=4711001006)
+🕐 Updated: 2026-11-30T12:35:03-05:00 | ID: 4711001006
+
+#### 🔄 Senior Growth Marketing Manager
+**Greenhouse** · flexport · Marketing
+📍 San Francisco, California, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8386745)
+🕐 Updated: 2026-11-30T12:34:53-05:00 | ID: 8386745
+
+#### 🔄 Field Engineer (Developer Platform), Enterprise
+**Greenhouse** · spacex · SI Enterprise Sales
+📍 New York City, NY | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8961512002?gh_jid=8961512002)
+🕐 Updated: 2026-11-30T12:34:09-05:00 | ID: 8961512002
+
+#### 🔄 Manager, Support Engagement Lead
+**Greenhouse** · braze · Customer Experience
+📍 San Francisco | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8354056)
+🕐 Updated: 2026-11-30T12:33:50-05:00 | ID: 8354056
+
+#### 🔄 Manager, Support Engagement Lead
+**Greenhouse** · braze · Customer Experience
+📍 New York City | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8354053)
+🕐 Updated: 2026-11-30T12:33:48-05:00 | ID: 8354053
+
+#### 🔄 Manager, Support Engagement Lead
+**Greenhouse** · braze · Customer Experience
+📍 Austin | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8354050)
+🕐 Updated: 2026-11-30T12:33:46-05:00 | ID: 8354050
+
+#### 🔄 Manager, Support Engagement Lead
+**Greenhouse** · braze · Customer Experience
+📍 Chicago | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8337947)
+🕐 Updated: 2026-11-30T12:33:45-05:00 | ID: 8337947
+
+#### 🔄 Field Engineer (Grok Bot), Enterprise
+**Greenhouse** · spacex · SI Enterprise Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8961510002?gh_jid=8961510002)
+🕐 Updated: 2026-11-30T12:30:59-05:00 | ID: 8961510002
+
+#### 🔄 VP, Total Rewards
+**Greenhouse** · smartsheet · People & Culture
+📍 Bellevue, WA, USA | 🔗 [Apply Here](https://job-boards.greenhouse.io/smartsheet/jobs/8418055)
+🕐 Updated: 2026-11-30T12:25:36-05:00 | ID: 8418055
+
+#### 🔄 Solution Configurator Specialist
+**Greenhouse** · ivalua · Pre-Sales & Solution Consulting
+📍 Montreal, Quebec - Canada | 🔗 [Apply Here](https://boards.greenhouse.io/ivalua/jobs/8384562?gh_jid=8384562)
+🕐 Updated: 2026-11-30T12:24:32-05:00 | ID: 8384562
+
+#### 🔄 Senior Presales and Solution Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016333003?gh_jid=8016333003)
+🕐 Updated: 2026-11-30T12:21:17-05:00 | ID: 8016333003
+
+#### 🔄 Senior Forward Deployed Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8200166003?gh_jid=8200166003)
+🕐 Updated: 2026-11-30T12:21:16-05:00 | ID: 8200166003
+
+#### 🔄 Enterprise Account Executive, AI Natives
+**Greenhouse** · mongodb · Sales Growth EMEA
+📍 Stockholm | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8148004)
+🕐 Updated: 2026-11-30T12:20:14-05:00 | ID: 8148004
+
+#### 🔄 People Safety & Resilience Manager
+**Greenhouse** · gitlab · Engagement
+📍 Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8936715002)
+🕐 Updated: 2026-11-30T12:19:11-05:00 | ID: 8936715002
+
+#### 🔄 Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002)
+🕐 Updated: 2026-11-30T12:15:58-05:00 | ID: 8903962002
+
+#### 🔄 Principal Product Manager, Internal AI Products
+**Greenhouse** · adyen · Product Management
+📍 San Francisco | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8359357)
+🕐 Updated: 2026-11-30T12:15:11-05:00 | ID: 8359357
+
+#### 🔄 Staff Software Engineer, Field Response
+**Greenhouse** · waymo · Simulation (7XW)
+📍 Mountain View, CA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8396989)
+🕐 Updated: 2026-11-30T12:08:31-05:00 | ID: 8396989
+
+#### 🔄 Avionics Integration & Test Technician (Starship) - Night Shift
+**Greenhouse** · spacex · Starbase Electronics Integration and Test
+📍 Starbase, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8559225002?gh_jid=8559225002)
+🕐 Updated: 2026-11-30T12:07:30-05:00 | ID: 8559225002
+
+#### 🔄 Applications Engineer 2
+**Greenhouse** · twilio · Sales Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/7781659)
+🕐 Updated: 2026-11-30T12:03:15-05:00 | ID: 7781659
+
+#### 🔄 Strategic Account Executive (German Speaking)
+**Greenhouse** · twilio · Sales
+📍 Remote - Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/7865849)
+🕐 Updated: 2026-11-30T12:02:59-05:00 | ID: 7865849
+
+#### 🔄 Technical Account Manager 3
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8028958)
+🕐 Updated: 2026-11-30T12:02:53-05:00 | ID: 8028958
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8028473)
+🕐 Updated: 2026-11-30T12:02:46-05:00 | ID: 8028473
+
+#### 🔄 Security Engineer, Incident Response
+**Greenhouse** · twilio · Security
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8055481)
+🕐 Updated: 2026-11-30T12:02:41-05:00 | ID: 8055481
+
+#### 🔄 New Business Account Executive
+**Greenhouse** · twilio · Sales Development
+📍 Remote - Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8125581)
+🕐 Updated: 2026-11-30T12:02:24-05:00 | ID: 8125581
+
+#### 🔄 Solution Engineer
+**Greenhouse** · twilio · Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8114393)
+🕐 Updated: 2026-11-30T12:02:01-05:00 | ID: 8114393
+
+#### 🔄 Strategic Account Excecutive
+**Greenhouse** · twilio · Sales
+📍 Remote - Mexico | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8076981)
+🕐 Updated: 2026-11-30T12:01:14-05:00 | ID: 8076981
+
+#### 🔄 Senior Manager, Software Engineering, Infrastructure
+**Greenhouse** · samsara · Platform
+📍 Remote - Canada | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852)
+🕐 Updated: 2026-11-30T12:00:45-05:00 | ID: 8221852
+
+#### 🔄 Sales Development Representative 2
+**Greenhouse** · twilio · Sales
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8112239)
+🕐 Updated: 2026-11-30T12:00:44-05:00 | ID: 8112239
+
+#### 🔄 Presales Engineer
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8157509)
+🕐 Updated: 2026-11-30T12:00:28-05:00 | ID: 8157509
+
+#### 🔄 DevOps Engineer (Observability)
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8108771)
+🕐 Updated: 2026-11-30T12:00:24-05:00 | ID: 8108771
+
+#### 🔄 Senior Strategic Account Executive (French Speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8157507)
+🕐 Updated: 2026-11-30T12:00:15-05:00 | ID: 8157507
+
+#### 🔄 Senior Manager, Software Engineering, Infrastructure
+**Greenhouse** · samsara · Platform
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638)
+🕐 Updated: 2026-11-30T12:00:13-05:00 | ID: 8148638
+
+#### 🔄 Staff Machine Learning Engineer (L4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258593)
+🕐 Updated: 2026-11-30T12:00:07-05:00 | ID: 8258593
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ontario, Canada (DNU) | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258589)
+🕐 Updated: 2026-11-30T11:59:57-05:00 | ID: 8258589
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8160532)
+🕐 Updated: 2026-11-30T11:59:50-05:00 | ID: 8160532
+
+#### 🔄 Machine Learning Engineer (L3)
+**Greenhouse** · twilio · Engineering
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258587)
+🕐 Updated: 2026-11-30T11:59:46-05:00 | ID: 8258587
+
+#### 🔄 New Business Account Executive (German speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8143768)
+🕐 Updated: 2026-11-30T11:59:42-05:00 | ID: 8143768
+
+#### 🔄 Presales Engineer
+**Greenhouse** · twilio · Solutions Engineering
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8243073)
+🕐 Updated: 2026-11-30T11:59:30-05:00 | ID: 8243073
+
+#### 🔄 Staff Software Engineer (L4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8240288)
+🕐 Updated: 2026-11-30T11:59:27-05:00 | ID: 8240288
+
+#### 🔄 Senior Internal Auditor
+**Greenhouse** · twilio · Finance
+📍 Remote - Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8256912)
+🕐 Updated: 2026-11-30T11:58:42-05:00 | ID: 8256912
+
+#### 🔄 Payroll Tax and Compliance Analyst
+**Greenhouse** · twilio · Accounting
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8265268)
+🕐 Updated: 2026-11-30T11:58:27-05:00 | ID: 8265268
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ontario, Canada (DNU) | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258581)
+🕐 Updated: 2026-11-30T11:58:21-05:00 | ID: 8258581
+
+#### 🔄 Billing Operations Analyst 1
+**Greenhouse** · twilio · Accounting
+📍 Remote - Mexico | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8261245)
+🕐 Updated: 2026-11-30T11:58:09-05:00 | ID: 8261245
+
+#### 🔄 Software Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258573)
+🕐 Updated: 2026-11-30T11:58:05-05:00 | ID: 8258573
+
+#### 🔄 Onboarding Operations Specialist 1
+**Greenhouse** · twilio · Service Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8261279)
+🕐 Updated: 2026-11-30T11:58:02-05:00 | ID: 8261279
+
+#### 🔄 Senior International Payroll Analyst
+**Greenhouse** · twilio · Accounting
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8249285)
+🕐 Updated: 2026-11-30T11:57:42-05:00 | ID: 8249285
+
+#### 🔄 Principal Presales Engineer, Product Specialist
+**Greenhouse** · twilio · Sales
+📍 Remote - Brazil | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8267928)
+🕐 Updated: 2026-11-30T11:57:32-05:00 | ID: 8267928
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8350289)
+🕐 Updated: 2026-11-30T11:57:26-05:00 | ID: 8350289
+
+#### 🔄 Senior Field Marketing Manager - DACH
+**Greenhouse** · twilio · Marketing
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8306461)
+🕐 Updated: 2026-11-30T11:57:17-05:00 | ID: 8306461
+
+#### 🔄 Senior Field Marketing Manager - North
+**Greenhouse** · twilio · Marketing
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8306459)
+🕐 Updated: 2026-11-30T11:57:09-05:00 | ID: 8306459
+
+#### 🔄 Executive Assistant 3
+**Greenhouse** · twilio · Administration
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8281950)
+🕐 Updated: 2026-11-30T11:56:36-05:00 | ID: 8281950
+
+#### 🔄 Technical Support Expert 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8280711)
+🕐 Updated: 2026-11-30T11:56:28-05:00 | ID: 8280711
+
+#### 🔄 Personalized Support Engineer
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8213730)
+🕐 Updated: 2026-11-30T11:56:03-05:00 | ID: 8213730
+
+#### 🔄 Phone Number specialist 1
+**Greenhouse** · twilio · Business Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8334053)
+🕐 Updated: 2026-11-30T11:55:56-05:00 | ID: 8334053
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8330326)
+🕐 Updated: 2026-11-30T11:55:49-05:00 | ID: 8330326
+
+#### 🔄 Phone Number specialist 1
+**Greenhouse** · twilio · Service Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8346263)
+🕐 Updated: 2026-11-30T11:55:33-05:00 | ID: 8346263
+
+#### 🔄 Presales Architect
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405829)
+🕐 Updated: 2026-11-30T11:55:30-05:00 | ID: 8405829
+
+#### 🔄 Strategic Account Executive 3 (Central EMEA)
+**Greenhouse** · twilio · Sales
+📍 Remote - UK, Spain, Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405815)
+🕐 Updated: 2026-11-30T11:55:20-05:00 | ID: 8405815
+
+#### 🔄 Software Engineer (L2) Supernetwork
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405809)
+🕐 Updated: 2026-11-30T11:54:56-05:00 | ID: 8405809
+
+#### 🔄 Software Engineer (L2) SuperNetwork
+**Greenhouse** · twilio · Engineering
+📍 Remote - Estonia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405807)
+🕐 Updated: 2026-11-30T11:54:53-05:00 | ID: 8405807
+
+#### 🔄 Presales Architect
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405801)
+🕐 Updated: 2026-11-30T11:54:49-05:00 | ID: 8405801
+
+#### 🔄 Senior HR Partner
+**Greenhouse** · twilio · People Team
+📍 Remote - Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393935)
+🕐 Updated: 2026-11-30T11:54:42-05:00 | ID: 8393935
+
+#### 🔄 New Business Account Executive (Hebrew speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8394776)
+🕐 Updated: 2026-11-30T11:54:35-05:00 | ID: 8394776
+
+#### 🔄 Personalized Support Engineer 2
+**Greenhouse** · twilio · Services
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8406763)
+🕐 Updated: 2026-11-30T11:54:23-05:00 | ID: 8406763
+
+#### 🔄 Personalized Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8406761)
+🕐 Updated: 2026-11-30T11:54:21-05:00 | ID: 8406761
+
+#### 🔄 Technical Account Manager 3
+**Greenhouse** · twilio · Services
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8406753)
+🕐 Updated: 2026-11-30T11:53:59-05:00 | ID: 8406753
+
+#### 🔄 Phone Numbers Operations Specialist 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8355801)
+🕐 Updated: 2026-11-30T11:53:41-05:00 | ID: 8355801
+
+#### 🔄 Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8379039)
+🕐 Updated: 2026-11-30T11:53:37-05:00 | ID: 8379039
+
+#### 🔄 Personalized Support Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8366792)
+🕐 Updated: 2026-11-30T11:53:33-05:00 | ID: 8366792
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8383319)
+🕐 Updated: 2026-11-30T11:53:20-05:00 | ID: 8383319
+
+#### 🔄 Staff Data Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393933)
+🕐 Updated: 2026-11-30T11:53:12-05:00 | ID: 8393933
+
+#### 🔄 New Business Account Executive (French speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8394774)
+🕐 Updated: 2026-11-30T11:53:08-05:00 | ID: 8394774
+
+#### 🔄 New Business Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8385420)
+🕐 Updated: 2026-11-30T11:52:58-05:00 | ID: 8385420
+
+#### 🔄 Staff, Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8385881)
+🕐 Updated: 2026-11-30T11:52:54-05:00 | ID: 8385881
+
+#### 🔄 New Business Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8383015)
+🕐 Updated: 2026-11-30T11:52:43-05:00 | ID: 8383015
+
+#### 🔄 Software Engineer, Experimental Projects
+**Greenhouse** · stripe · 5113 Experimental Bets - Core Tech
+📍 New York City | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=7600792)
+🕐 Updated: 2026-11-30T11:51:17-05:00 | ID: 7600792
+
+#### 🔄 Revenue Operations Leader, Strategy & Planning
+**Greenhouse** · contentstack · GTM Strategy Organization
+📍 Remote - US | 🔗 [Apply Here](https://www.contentstack.com/company/careers/8198896003?gh_jid=8198896003)
+🕐 Updated: 2026-11-30T11:47:14-05:00 | ID: 8198896003
+
+#### 🔄 Sales Development Representative (Polish Speaker)
+**Greenhouse** · convera · Sales - GTM Excellence
+📍 Madrid | 🔗 [Apply Here](https://job-boards.eu.greenhouse.io/convera/jobs/4971050101)
+🕐 Updated: 2026-11-30T11:47:07-05:00 | ID: 4971050101
+
+#### 🔄 Site Reliability Engineer - Platform Reliability
+**Greenhouse** · elastic · Platform - SRE
+📍 Poland | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
+🕐 Updated: 2026-11-30T11:44:53-05:00 | ID: 8232131
+
+#### 🔄 Site Reliability Engineer - Platform Reliability
+**Greenhouse** · elastic · Platform - SRE
+📍 United Kingdom | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+🕐 Updated: 2026-11-30T11:44:28-05:00 | ID: 8232039
+
+#### 🔄 Senior Acquisition Consultant
+**Greenhouse** · purestorage · Sales
+📍 Chicago, Illinois; New York, New York; Raleigh, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8397807)
+🕐 Updated: 2026-11-30T11:44:27-05:00 | ID: 8397807
+
+#### 🔄 Site Reliability Engineer - Platform Reliability
+**Greenhouse** · elastic · Platform - SRE
+📍 Ireland | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
+🕐 Updated: 2026-11-30T11:44:18-05:00 | ID: 8232037
+
+#### 🔄 Site Reliability Engineer - Platform Reliability
+**Greenhouse** · elastic · Platform - SRE
+📍 Greece | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+🕐 Updated: 2026-11-30T11:43:58-05:00 | ID: 8232033
+
+#### 🔄 Site Reliability Engineer - Platform Reliability
+**Greenhouse** · elastic · Platform - SRE
+📍 Portugal | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+🕐 Updated: 2026-11-30T11:43:16-05:00 | ID: 8232032
+
+#### 🔄 Site Reliability Engineer - Platform Reliability
+**Greenhouse** · elastic · Platform - SRE
+📍 Spain | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+🕐 Updated: 2026-11-30T11:42:39-05:00 | ID: 8176967
+
+#### 🔄 Fraud and Disputes Member Treatment & Operations Lead
+**Greenhouse** · sofi · Fraud Ops Strategy
+📍 FL - Jacksonville; UT - Cottonwood Heights | 🔗 [Apply Here](https://sofi.com/careers/job/8215767003?gh_jid=8215767003)
+🕐 Updated: 2026-11-30T11:40:58-05:00 | ID: 8215767003
+
+#### 🔄 Fraud Operations Support Lead - ATO, Identity & Scams
+**Greenhouse** · sofi · Fraud Ops Strategy
+📍 FL - Jacksonville; UT - Cottonwood Heights | 🔗 [Apply Here](https://sofi.com/careers/job/8215753003?gh_jid=8215753003)
+🕐 Updated: 2026-11-30T11:40:41-05:00 | ID: 8215753003
+
+#### 🔄 Build Team Intern (Summer 2027)
+**Greenhouse** · formlabs · Hardware Engineering
+📍 Somerville, MA | 🔗 [Apply Here](https://careers.formlabs.com/job/8212703/apply/?gh_jid=8212703)
+🕐 Updated: 2026-11-30T11:40:32-05:00 | ID: 8212703
+
+#### 🔄 Loan Funding Specialist
+**Greenhouse** · sofi · Loans Ops - Production/Other
+📍 Frisco, TX | 🔗 [Apply Here](https://sofi.com/careers/job/8207825003?gh_jid=8207825003)
+🕐 Updated: 2026-11-30T11:39:56-05:00 | ID: 8207825003
+
+#### 🔄 Staff Program Manager, Quote-to-Invoice (Q2I)
+**Greenhouse** · rubrik · Operations
+📍 United states | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8386772?gh_jid=8386772)
+🕐 Updated: 2026-11-30T11:39:19-05:00 | ID: 8386772
+
+#### 🔄 Compliance Specialist
+**Greenhouse** · sofi · Compliance
+📍 United States | 🔗 [Apply Here](https://sofi.com/careers/job/8200863003?gh_jid=8200863003)
+🕐 Updated: 2026-11-30T11:39:10-05:00 | ID: 8200863003
+
+#### 🔄 EWS Credit Disputes Governance Analyst
+**Greenhouse** · sofi · Disputes
+📍 UT - Cottonwood Heights | 🔗 [Apply Here](https://sofi.com/careers/job/8195920003?gh_jid=8195920003)
+🕐 Updated: 2026-11-30T11:38:57-05:00 | ID: 8195920003
+
+#### 🔄 Strategic Core Account Executive - Telco
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8931264002)
+🕐 Updated: 2026-11-30T11:38:46-05:00 | ID: 8931264002
+
+#### 🔄 Investment Specialist II
+**Greenhouse** · sofi · Invest Advisors
+📍 Jacksonville, Florida, United States | 🔗 [Apply Here](https://sofi.com/careers/job/8046555003?gh_jid=8046555003)
+🕐 Updated: 2026-11-30T11:38:33-05:00 | ID: 8046555003
+
+#### 🔄 Insurance Agent, Protect
+**Greenhouse** · sofi · Protect Insurance Sales
+📍 United States | 🔗 [Apply Here](https://sofi.com/careers/job/8046039003?gh_jid=8046039003)
+🕐 Updated: 2026-11-30T11:38:24-05:00 | ID: 8046039003
+
+#### 🔄 EWS Credit Dispute Specialist
+**Greenhouse** · sofi · Disputes
+📍 UT - Cottonwood Heights | 🔗 [Apply Here](https://sofi.com/careers/job/8040839003?gh_jid=8040839003)
+🕐 Updated: 2026-11-30T11:38:18-05:00 | ID: 8040839003
+
+#### 🔄 Manager, Invest Operations
+**Greenhouse** · sofi · Invest Advisors
+📍 UT - Cottonwood Heights - FL Jacksonville | 🔗 [Apply Here](https://sofi.com/careers/job/8031736003?gh_jid=8031736003)
+🕐 Updated: 2026-11-30T11:38:07-05:00 | ID: 8031736003
+
+#### 🔄 Sanctions Advisor
+**Greenhouse** · sofi · Compliance
+📍 United States | 🔗 [Apply Here](https://sofi.com/careers/job/8030930003?gh_jid=8030930003)
+🕐 Updated: 2026-11-30T11:38:03-05:00 | ID: 8030930003
+
+#### 🔄 Home Equity Loan Closer
+**Greenhouse** · sofi · Loans Ops - Production/Other
+📍 Charlotte, NC or Frisco, TX | 🔗 [Apply Here](https://sofi.com/careers/job/7982625003?gh_jid=7982625003)
+🕐 Updated: 2026-11-30T11:37:39-05:00 | ID: 7982625003
+
+#### 🔄 Home Equity Underwriter
+**Greenhouse** · sofi · Loans Ops - Underwriting
+📍 Frisco, TX | 🔗 [Apply Here](https://sofi.com/careers/job/7982603003?gh_jid=7982603003)
+🕐 Updated: 2026-11-30T11:37:35-05:00 | ID: 7982603003
+
+#### 🔄 Senior Manager Credit Operations
+**Greenhouse** · sofi · 1LOD Credit Portfolio Risk
+📍 TX - Frisco | 🔗 [Apply Here](https://sofi.com/careers/job/7800206003?gh_jid=7800206003)
+🕐 Updated: 2026-11-30T11:37:27-05:00 | ID: 7800206003
+
+#### 🔄 Retail Loan Originator
+**Greenhouse** · sofi · HL Sales
+📍 Frisco, TX | 🔗 [Apply Here](https://sofi.com/careers/job/7573978003?gh_jid=7573978003)
+🕐 Updated: 2026-11-30T11:36:20-05:00 | ID: 7573978003
+
+#### 🔄 Project Operations Manager
+**Greenhouse** · adyen · Professional Services
+📍 São Paulo | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8414654)
+🕐 Updated: 2026-11-30T11:33:45-05:00 | ID: 8414654
+
+#### 🔄 Software Engineer-1, Money Movement
+**Greenhouse** · coinbase · Engineering
+📍 Remote - USA | 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8278991?gh_jid=8278991)
+🕐 Updated: 2026-11-30T11:32:01-05:00 | ID: 8278991
+
+#### 🔄 Account Manager, SMB
+**Greenhouse** · braze · Sales
+📍 London | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8414639)
+🕐 Updated: 2026-11-30T11:31:32-05:00 | ID: 8414639
+
+#### 🔄 Senior Value Engineer - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016659003?gh_jid=8016659003)
+🕐 Updated: 2026-11-30T11:31:07-05:00 | ID: 8016659003
+
+#### 🔄 Senior Process Intelligence & Supply Chain Transformation Consultant - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016658003?gh_jid=8016658003)
+🕐 Updated: 2026-11-30T11:31:06-05:00 | ID: 8016658003
+
+#### 🔄 Senior Presales and Solution Engineer - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198853003?gh_jid=8198853003)
+🕐 Updated: 2026-11-30T11:31:04-05:00 | ID: 8198853003
+
+#### 🔄 Senior Management & Technology Consultant - CPG/Retail - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016657003?gh_jid=8016657003)
+🕐 Updated: 2026-11-30T11:31:03-05:00 | ID: 8016657003
+
+#### 🔄 Senior Digital Transformation & Process Optimisation Consultant - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016417003?gh_jid=8016417003)
+🕐 Updated: 2026-11-30T11:31:01-05:00 | ID: 8016417003
+
+#### 🔄 Forward Deployed Engineer - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198943003?gh_jid=8198943003)
+🕐 Updated: 2026-11-30T11:31:00-05:00 | ID: 8198943003
+
+#### 🔄 Associate Technical Services Engineer
+**Greenhouse** · mongodb · Technical Support Partners & Migrations
+📍 Mexico City | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8381861)
+🕐 Updated: 2026-11-30T11:30:55-05:00 | ID: 8381861
+
+#### 🔄 Strategic Client Account Executive
+**Greenhouse** · circleci · Sales
+📍 San Francisco | 🔗 [Apply Here](http://www.circleci.com/careers/jobs/8882199002/?gh_jid=8882199002)
+🕐 Updated: 2026-11-30T11:29:08-05:00 | ID: 8882199002
+
+#### 🔄 Director UX Research
+**Greenhouse** · godaddy · User Experience
+📍 United States | 🔗 [Apply Here](https://careers.godaddy/jobs?gh_jid=8204463003)
+🕐 Updated: 2026-11-30T11:24:21-05:00 | ID: 8204463003
+
+#### 🔄 Supply Chain Planning Manager (SpaceXSI)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Memphis, TN | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8842009002?gh_jid=8842009002)
+🕐 Updated: 2026-11-30T11:15:11-05:00 | ID: 8842009002
+
+#### 🔄 Supply Chain Planning Manager (SpaceXSI)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8769734002?gh_jid=8769734002)
+🕐 Updated: 2026-11-30T11:14:51-05:00 | ID: 8769734002
+
+#### 🔄 Supply Chain Planner (SpaceXSI)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8696459002?gh_jid=8696459002)
+🕐 Updated: 2026-11-30T11:10:31-05:00 | ID: 8696459002
+
+#### 🔄 Program Manager, Public Sector Compliance
+**Greenhouse** · mongodb · Assurance, Risk & Compliance
+📍 United States | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8397251)
+🕐 Updated: 2026-11-30T11:08:46-05:00 | ID: 8397251
+
+#### 🔄 (New Grad) Account Development Representative II - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8325054?gh_jid=8325054)
+🕐 Updated: 2026-11-30T11:04:11-05:00 | ID: 8325054
+
+#### 🔄 (New Grad) Account Development Representative II - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8094371?gh_jid=8094371)
+🕐 Updated: 2026-11-30T11:04:11-05:00 | ID: 8094371
+
+#### 🔄 (New Grad) Account Development Representative II - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8325356?gh_jid=8325356)
+🕐 Updated: 2026-11-30T11:04:11-05:00 | ID: 8325356
+
+#### 🔄 Senior Administrative Assistant
+**Greenhouse** · carta · Executive Assistant
+📍 London, England | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/8203818003)
+🕐 Updated: 2026-11-30T11:03:19-05:00 | ID: 8203818003
+
+#### 🔄 Senior Finance Systems Developer
+**Greenhouse** · carta · Business Systems
+📍 London, England | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/8046187003)
+🕐 Updated: 2026-11-30T11:03:16-05:00 | ID: 8046187003
+
+#### 🔄 Customer Success Manager
+**Greenhouse** · carta · Carta Law
+📍 London | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/8080421003)
+🕐 Updated: 2026-11-30T11:03:14-05:00 | ID: 8080421003
+
+#### 🔄 Integrated Marketing Manager
+**Greenhouse** · carta · Demand Generation
+📍 London, England | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/8033844003)
+🕐 Updated: 2026-11-30T11:03:07-05:00 | ID: 8033844003
+
+#### 🔄 Strategic Account Executive - Private Markets, Europe
+**Greenhouse** · carta · Account Executive
+📍 London, England | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/7989780003)
+🕐 Updated: 2026-11-30T11:02:53-05:00 | ID: 7989780003
+
+#### 🔄 Compliance Paralegal
+**Greenhouse** · carta · Carta Law
+📍 London | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/7980732003)
+🕐 Updated: 2026-11-30T11:02:47-05:00 | ID: 7980732003
+
+#### 🔄 Account Executive, Legal Services
+**Greenhouse** · carta · Carta Law
+📍 London | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/7822002003)
+🕐 Updated: 2026-11-30T11:02:44-05:00 | ID: 7822002003
+
+#### 🔄 Product Marketing Manager, Checking & Savings
+**Greenhouse** · sofi · Product Marketing
+📍 New York, New York | 🔗 [Apply Here](https://sofi.com/careers/job/8004751003?gh_jid=8004751003)
+🕐 Updated: 2026-11-30T11:01:39-05:00 | ID: 8004751003
+
+#### 🔄 Senior Software Engineer - Security Platform
+**Greenhouse** · cloudflare · Engineering
+📍 Distributed | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8243201?gh_jid=8243201)
+🕐 Updated: 2026-11-30T11:01:37-05:00 | ID: 8243201
+
+#### 🔄 Sales Manager, Enterprise Platforms, France
+**Greenhouse** · stripe · 1180 GEO Sales HQ (EMEA)
+📍 Paris | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8334554)
+🕐 Updated: 2026-11-30T10:57:28-05:00 | ID: 8334554
+
+#### 🔄 Account Executive, SMB
+**Greenhouse** · flexport · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8406328)
+🕐 Updated: 2026-11-30T10:57:05-05:00 | ID: 8406328
+
+#### 🔄 Senior Manager, Application Engineering
+**Greenhouse** · adyen · Infrastructure
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8329027)
+🕐 Updated: 2026-11-30T10:56:43-05:00 | ID: 8329027
+
+#### 🔄 People Business Partner- Data Center Operations
+**Greenhouse** · coreweave · People
+📍 Bellevue, WA / Sunnyvale, CA / Dallas, TX | 🔗 [Apply Here](https://coreweave.com/careers/job?4717418006&board=coreweave&gh_jid=4717418006)
+🕐 Updated: 2026-11-30T10:54:31-05:00 | ID: 4717418006
+
+#### 🔄 Director, Revenue Accounting
+**Greenhouse** · anthropic · Finance
+📍 San Francisco, CA | Seattle, WA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5076754008)
+🕐 Updated: 2026-11-30T10:54:09-05:00 | ID: 5076754008
+
+#### 🔄 Senior Software Engineer - Kubernetes Platform
+**Greenhouse** · cloudflare · Engineering
+📍 Distributed; Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8263016?gh_jid=8263016)
+🕐 Updated: 2026-11-30T10:52:43-05:00 | ID: 8263016
+
+#### 🔄 Senior Value Engineer - Manufacturing/Production
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7825970003?gh_jid=7825970003)
+🕐 Updated: 2026-11-30T10:52:39-05:00 | ID: 7825970003
+
+#### 🔄 Senior Process Intelligence & Supply Chain Transformation Consultant - Manufacturing/Production
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7825969003?gh_jid=7825969003)
+🕐 Updated: 2026-11-30T10:52:37-05:00 | ID: 7825969003
+
+#### 🔄 Senior Presales and Solution Consultant - Manufacturing/Production
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198857003?gh_jid=8198857003)
+🕐 Updated: 2026-11-30T10:52:36-05:00 | ID: 8198857003
+
+#### 🔄 Senior Management & Technology Consultant - Manufacturing/Production
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8196239003?gh_jid=8196239003)
+🕐 Updated: 2026-11-30T10:52:35-05:00 | ID: 8196239003
+
+#### 🔄 Senior Digital Transformation & Process Optimisation Consultant - Manufacturing/Production
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8196236003?gh_jid=8196236003)
+🕐 Updated: 2026-11-30T10:52:33-05:00 | ID: 8196236003
+
+#### 🔄 Recruiting Coordinator
+**Greenhouse** · datadog · People
+📍 Boston, Massachusetts, USA; New York, New York, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8247346/?gh_jid=8247346)
+🕐 Updated: 2026-11-30T10:51:55-05:00 | ID: 8247346
+
+#### 🔄 Brand Partnership Associate - esports, Gaming & Internet Culture
+**Greenhouse** · coinbase · Marketing & Communications
+📍 Remote - USA | 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8411576?gh_jid=8411576)
+🕐 Updated: 2026-11-30T10:49:35-05:00 | ID: 8411576
+
+#### 🔄 Senior Value Engineer - Growth & Scale Accounts
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7817387003?gh_jid=7817387003)
+🕐 Updated: 2026-11-30T10:41:20-05:00 | ID: 7817387003
+
+#### 🔄 Senior Process Optimisation Consultant - Growth & Scale Accounts
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8026747003?gh_jid=8026747003)
+🕐 Updated: 2026-11-30T10:41:19-05:00 | ID: 8026747003
+
+#### 🔄 Senior Management & Technology Consultant - Growth & Scale Accounts
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8026730003?gh_jid=8026730003)
+🕐 Updated: 2026-11-30T10:41:17-05:00 | ID: 8026730003
+
+#### 🔄 Senior Digital Transformation & Process Optimisation Consultant - Growth and Scale Accounts
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7826212003?gh_jid=7826212003)
+🕐 Updated: 2026-11-30T10:41:15-05:00 | ID: 7826212003
+
+#### 🔄 Deal Pricing
+**Greenhouse** · stripe · 1510 Global Business Services
+📍 US-Remote | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8387820)
+🕐 Updated: 2026-11-30T10:37:37-05:00 | ID: 8387820
+
+#### 🔄 Senior Director, Care Operational Excellence
+**Greenhouse** · toast · Customer Success : Customer Success Operations
+📍 Remote, United States | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=8284956)
+🕐 Updated: 2026-11-30T10:37:19-05:00 | ID: 8284956
+
+#### 🔄 Founding Account Executive
+**Greenhouse** · flexport · Sales
+📍 Warsaw, Poland | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8147315)
+🕐 Updated: 2026-11-30T10:35:54-05:00 | ID: 8147315
+
+#### 🔄 Senior Product Manager, Time Global
+**Greenhouse** · justworks · Product
+📍 New York, New York | 🔗 [Apply Here](https://boards.greenhouse.io/justworks/jobs/8112394?gh_jid=8112394)
+🕐 Updated: 2026-11-30T10:33:24-05:00 | ID: 8112394
+
+#### 🔄 Salesforce Developer
+**Greenhouse** · adyen · Development
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8355381)
+🕐 Updated: 2026-11-30T10:32:36-05:00 | ID: 8355381
+
+#### 🔄 Senior Value Engineer - Supply Chain
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016429003?gh_jid=8016429003)
+🕐 Updated: 2026-11-30T10:31:29-05:00 | ID: 8016429003
+
+#### 🔄 Senior Process Intelligence and Supply Chain Transformation Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8200164003?gh_jid=8200164003)
+🕐 Updated: 2026-11-30T10:31:28-05:00 | ID: 8200164003
+
+#### 🔄 Senior Management & Technology Consultant - Supply Chain
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8200163003?gh_jid=8200163003)
+🕐 Updated: 2026-11-30T10:31:26-05:00 | ID: 8200163003
+
+#### 🔄 Senior Digital Transformation & Process Optimisation Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8200162003?gh_jid=8200162003)
+🕐 Updated: 2026-11-30T10:31:25-05:00 | ID: 8200162003
+
+#### 🔄 Applied AI Value Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Toronto, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016645003?gh_jid=8016645003)
+🕐 Updated: 2026-11-30T10:30:33-05:00 | ID: 8016645003
+
+#### 🔄 Senior AI Applied Value Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Toronto, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016588003?gh_jid=8016588003)
+🕐 Updated: 2026-11-30T10:30:09-05:00 | ID: 8016588003
+
+#### 🔄 Manager, Field Process & Systems
+**Greenhouse** · okta · Business Operations-150
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8350336?gh_jid=8350336)
+🕐 Updated: 2026-11-30T10:29:16-05:00 | ID: 8350336
+
+#### 🔄 Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002)
+🕐 Updated: 2026-11-30T10:26:19-05:00 | ID: 8893767002
+
+#### 🔄 Compliance Operations Assistant
+**Greenhouse** · convera · Back Office Operations
+📍 Santa Ana | 🔗 [Apply Here](https://job-boards.eu.greenhouse.io/convera/jobs/5043756101)
+🕐 Updated: 2026-11-30T10:24:44-05:00 | ID: 5043756101
+
+#### 🔄 Account Development Representative Intern - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8099799?gh_jid=8099799)
+🕐 Updated: 2026-11-30T10:19:09-05:00 | ID: 8099799
+
+#### 🔄 Account Development Representative Intern - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8325371?gh_jid=8325371)
+🕐 Updated: 2026-11-30T10:19:09-05:00 | ID: 8325371
+
+#### 🔄 Account Development Representative Intern - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8319784?gh_jid=8319784)
+🕐 Updated: 2026-11-30T10:19:09-05:00 | ID: 8319784
+
+#### 🔄 Account Development Representative Intern - Phoenix
+**Greenhouse** · samsara · Account Development Representative
+📍 Phoenix, Arizona, United States | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8325056?gh_jid=8325056)
+🕐 Updated: 2026-11-30T10:19:09-05:00 | ID: 8325056
+
+#### 🔄 Strategy & Revenue Operations Working Student
+**Greenhouse** · celonis · Corporate
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8046316003?gh_jid=8046316003)
+🕐 Updated: 2026-11-30T10:01:08-05:00 | ID: 8046316003
+
+#### 🔄 Senior Commercial Account Executive (New York City)
+**Greenhouse** · cloudflare · Mid Market
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8406156?gh_jid=8406156)
+🕐 Updated: 2026-11-30T10:01:06-05:00 | ID: 8406156
+
+#### 🔄 Director, Partner Services Product Management
+**Greenhouse** · purestorage · Services & Support
+📍 Lehi, Utah; Raleigh, North Carolina; Santa Clara, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8357148)
+🕐 Updated: 2026-11-30T09:56:38-05:00 | ID: 8357148
+
+#### 🔄 Mid Market Account Executive  - Dutch Speaking (f/m/d)
+**Greenhouse** · contentful · Sales
+📍 London, England, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/contentful/jobs/8301112)
+🕐 Updated: 2026-11-30T09:55:58-05:00 | ID: 8301112
+
+#### 🔄 Mid Market Account Executive - Benelux(f/m/d)
+**Greenhouse** · contentful · Sales
+📍 London, England, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/contentful/jobs/8301092)
+🕐 Updated: 2026-11-30T09:55:44-05:00 | ID: 8301092
+
+#### 🔄 Federal Enterprise Account Executive  (Veteran Affairs)
+**Greenhouse** · verkada · Enterprise FED
+📍 Southeast, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/verkada/jobs/5259963007)
+🕐 Updated: 2026-11-30T09:55:27-05:00 | ID: 5259963007
+
+#### 🔄 Lead Project Manager - Supply Chain
+**Greenhouse** · celonis · Services
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8209122003?gh_jid=8209122003)
+🕐 Updated: 2026-11-30T09:54:39-05:00 | ID: 8209122003
+
+#### 🔄 Senior Software Engineer, Agentic Test Systems
+**Greenhouse** · waymo · Systems (78I)
+📍 Mountain View, CA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8386398)
+🕐 Updated: 2026-11-30T09:38:17-05:00 | ID: 8386398
+
+#### 🔄 Quality Assurance & Standards Manager
+**Greenhouse** · airbnb · Trust and Safety
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8259224?gh_jid=8259224)
+🕐 Updated: 2026-11-30T09:33:21-05:00 | ID: 8259224
+
+#### 🔄 AI Security Engineer
+**Greenhouse** · fireblocks · Security
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4713012006)
+🕐 Updated: 2026-11-30T09:20:13-05:00 | ID: 4713012006
+
+#### 🔄 Senior Machine Learning Engineer, Assistance Foundations
+**Greenhouse** · airbnb · Software Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8411254?gh_jid=8411254)
+🕐 Updated: 2026-11-30T09:13:19-05:00 | ID: 8411254
+
+#### 🔄 System Safety Engineer, Strategic Programs & Integration
+**Greenhouse** · waymo · Safety (7GB)
+📍 Mountain View, CA, USA, Kirkland, WA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8213774)
+🕐 Updated: 2026-11-30T09:05:52-05:00 | ID: 8213774
+
+#### 🔄 Facilities Market Lead, Los Angeles
+**Greenhouse** · waymo · GPS Offices/Labs/Mfg (69Z)
+📍 Los Angeles, CA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8188973)
+🕐 Updated: 2026-11-30T09:05:42-05:00 | ID: 8188973
+
+#### 🔄 Enterprise Account Executive, Middle-East and Africa
+**Greenhouse** · databricks · Enterprise Sales
+📍 United Arab Emirates | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8452487002)
+🕐 Updated: 2026-11-30T08:59:47-05:00 | ID: 8452487002
+
+#### 🔄 Staff Software Engineer, Backend (Communications Platform)
+**Greenhouse** · squarespace · Engineering
+📍 New York City | 🔗 [Apply Here](http://www.squarespace.com/about/careers?gh_jid=8392750)
+🕐 Updated: 2026-11-30T08:41:11-05:00 | ID: 8392750
+
+#### 🔄 Staff Software Engineer, Revenue Systems
+**Greenhouse** · squarespace · Domains & Applications
+📍 New York City; Remote | 🔗 [Apply Here](http://www.squarespace.com/about/careers?gh_jid=8392753)
+🕐 Updated: 2026-11-30T08:40:47-05:00 | ID: 8392753
+
+#### 🔄 Enterprise Transformation, Senior Lead
+**Greenhouse** · squarespace · Operations
+📍 New York City | 🔗 [Apply Here](http://www.squarespace.com/about/careers?gh_jid=8286760)
+🕐 Updated: 2026-11-30T08:39:57-05:00 | ID: 8286760
+
+#### 🔄 Principal Partner Manager - Channels (UKI)
+**Greenhouse** · datadog · Channels & Alliances
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8082007/?gh_jid=8082007)
+🕐 Updated: 2026-11-30T08:31:08-05:00 | ID: 8082007
+
+#### 🔄 Senior Learning Experience Designer - Global L&D
+**Greenhouse** · adyen · People
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8302822)
+🕐 Updated: 2026-11-30T08:16:55-05:00 | ID: 8302822
+
+#### 🔄 Manager, Salesforce Revenue Cloud
+**Greenhouse** · elastic · IT
+📍 India | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8414808&gh_jid=8414808)
+🕐 Updated: 2026-11-30T08:14:27-05:00 | ID: 8414808
+
+#### 🔄 Engineering Manager, Dynamic Pricing
+**Greenhouse** · lyft · Pricing
+📍 Toronto, Canada | 🔗 [Apply Here](https://app.careerpuck.com/job-board/lyft/job/8894912002?gh_jid=8894912002)
+🕐 Updated: 2026-11-30T07:57:37-05:00 | ID: 8894912002
+
+#### 🔄 Candidate Experience Specialist, Contractor (EMEA)
+**Greenhouse** · gitlab · Talent Acquisition
+📍 Remote Ireland; Remote, Poland; Remote, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8948050002)
+🕐 Updated: 2026-11-30T07:47:26-05:00 | ID: 8948050002
+
+#### 🔄 Strategic Account Executive (DACH)
+**Greenhouse** · datadog · Enterprise Sales
+📍 Austria, Remote ; Germany, Remote; Poland, Remote | 🔗 [Apply Here](https://careers.datadoghq.com/detail/5511968/?gh_jid=5511968)
+🕐 Updated: 2026-11-30T07:28:02-05:00 | ID: 5511968
+
+#### 🔄 Customer Application Engineer (.NET, SQL, C#)
+**Greenhouse** · ivalua · Customer Support (Run)
+📍 Pune, Maharashtra - India | 🔗 [Apply Here](https://boards.greenhouse.io/ivalua/jobs/8410825?gh_jid=8410825)
+🕐 Updated: 2026-11-30T07:09:42-05:00 | ID: 8410825
+
+#### 🔄 Account Executive - Cross Industries
+**Greenhouse** · celonis · Sales
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8042632003?gh_jid=8042632003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8042632003
+
+#### 🔄 Account Executive - Cross Industries
+**Greenhouse** · celonis · Sales
+📍 Remote, Switzerland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8208041003?gh_jid=8208041003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8208041003
+
+#### 🔄 Account Executive - Energy
+**Greenhouse** · celonis · Sales
+📍 Remote, US, Texas | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7778127003?gh_jid=7778127003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7778127003
+
+#### 🔄 Account Executive - Federal
+**Greenhouse** · celonis · Sales
+📍 Remote, US, Washington DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7799840003?gh_jid=7799840003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7799840003
+
+#### 🔄 Account Executive - Public Sector Germany - Defense (Bundeswehr)
+**Greenhouse** · celonis · Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8040046003?gh_jid=8040046003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8040046003
+
+#### 🔄 Account Executive - Public Sector Germany - Defense (Bundeswehr)
+**Greenhouse** · celonis · Sales
+📍 Remote, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8039943003?gh_jid=8039943003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8039943003
+
+#### 🔄 Account Executive - Public Sector Germany - Police (Polizei)
+**Greenhouse** · celonis · Sales
+📍 Remote, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8015242003?gh_jid=8015242003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8015242003
+
+#### 🔄 Account Executive - Public Sector Germany - Police (Polizei)
+**Greenhouse** · celonis · Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8040049003?gh_jid=8040049003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8040049003
+
+#### 🔄 Account Executive - Retail
+**Greenhouse** · celonis · Sales
+📍 Remote, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7778135003?gh_jid=7778135003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7778135003
+
+#### 🔄 AI and Value Transformation Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7742474003?gh_jid=7742474003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7742474003
+
+#### 🔄 AI and Value Transformation Consultant - Defence & Government - SC cleared
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7742457003?gh_jid=7742457003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7742457003
+
+#### 🔄 AI & Management Consulting Intern (Value Engineering - DACH Market)
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7925721003
+
+#### 🔄 AI & Value Transformation Consultant (Supply Chain & Manufacturing)
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7742453003?gh_jid=7742453003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7742453003
+
+#### 🔄 Analytics Engineer_IC2
+**Greenhouse** · celonis · Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198070003?gh_jid=8198070003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8198070003
+
+#### 🔄 Applied AI Engineer - Technology Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7765659003?gh_jid=7765659003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7765659003
+
+#### 🔄 Applied Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7958952003?gh_jid=7958952003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7958952003
+
+#### 🔄 Applied Value Engineer - AI and Pre-Sales Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8067893003?gh_jid=8067893003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8067893003
+
+#### 🔄 Associate Account Executive (Top Talent Sales Program - Lunar) BENELUX
+**Greenhouse** · celonis · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037780003?gh_jid=8037780003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037780003
+
+#### 🔄 Associate Account Executive (Top Talent Sales Program - Lunar) NORDICS
+**Greenhouse** · celonis · Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037736003?gh_jid=8037736003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037736003
+
+#### 🔄 Associate Account Executive (Top Talent Sales Program - Lunar) NORDICS
+**Greenhouse** · celonis · Sales
+📍 Copenhagen, Denmark | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037768003?gh_jid=8037768003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037768003
+
+#### 🔄 Associate Account Executive (Top Talent Sales Program - Lunar) UK
+**Greenhouse** · celonis · Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037803003?gh_jid=8037803003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037803003
+
+#### 🔄 Associate AI and Data Consultant - Galaxy Graduate Program
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8209081003?gh_jid=8209081003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8209081003
+
+#### 🔄 Associate (AI) Solution Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7784391003?gh_jid=7784391003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7784391003
+
+#### 🔄 Associate (AI) Solution Consultant - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8216843003?gh_jid=8216843003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8216843003
+
+#### 🔄 Associate (AI) Solution Consultant - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8199108003?gh_jid=8199108003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8199108003
+
+#### 🔄 Associate Applied (AI) Value Engineer (APAC) - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7995509003?gh_jid=7995509003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7995509003
+
+#### 🔄 Associate Applied (AI) Value Engineer (DACH) - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7986218003?gh_jid=7986218003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7986218003
+
+#### 🔄 Associate Applied (AI) Value Engineer (DACH) - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8199112003?gh_jid=8199112003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8199112003
+
+#### 🔄 Associate Applied (AI) Value Engineer (Japan) - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7786762003?gh_jid=7786762003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7786762003
+
+#### 🔄 Associate Deployment Engineer - Galaxy Graduate Program
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7627719003?gh_jid=7627719003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7627719003
+
+#### 🔄 Associate Deployment Engineer - Galaxy Graduate Program (German/French/Italian/Portuguese Speaking)
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7627711003?gh_jid=7627711003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7627711003
+
+#### 🔄 Associate Technology Consultant - Galaxy Graduate Program
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8209080003?gh_jid=8209080003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8209080003
+
+#### 🔄 Associate Technology Consultant - Galaxy Graduate Program
+**Greenhouse** · celonis · Services
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8203121003?gh_jid=8203121003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8203121003
+
+#### 🔄 Associate Technology Consultant - Galaxy Graduate Program (German/French Speaking)
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8209085003?gh_jid=8209085003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8209085003
+
+#### 🔄 Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7885881003?gh_jid=7885881003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7885881003
+
+#### 🔄 Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7885816003?gh_jid=7885816003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7885816003
+
+#### 🔄 Business Development Representative (SaaS Sales)
+**Greenhouse** · celonis · Business Development
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7627752003?gh_jid=7627752003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7627752003
+
+#### 🔄 Business Development Representative (SaaS Sales)
+**Greenhouse** · celonis · Business Development
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7627728003?gh_jid=7627728003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7627728003
+
+#### 🔄 Chief Of Staff
+**Greenhouse** · celonis · Corporate
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8000413003?gh_jid=8000413003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8000413003
+
+#### 🔄 Client Director - Financial Services
+**Greenhouse** · celonis · Sales
+📍 Remote, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7812863003?gh_jid=7812863003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7812863003
+
+#### 🔄 Client Director - Strategic Life Sciences Account
+**Greenhouse** · celonis · Sales
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8002804003?gh_jid=8002804003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8002804003
+
+#### 🔄 Client Value Partner
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, US, Texas | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7886119003?gh_jid=7886119003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7886119003
+
+#### 🔄 Client Value Partner
+**Greenhouse** · celonis · Value Engineering
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7539067003?gh_jid=7539067003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7539067003
+
+#### 🔄 Client Value Partner (CVP) - Utilities & Energy Industry
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, US, Ohio | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7539033003?gh_jid=7539033003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7539033003
+
+#### 🔄 Client Value Partner - Digital Technology
+**Greenhouse** · celonis · Value Engineering
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7995493003?gh_jid=7995493003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7995493003
+
+#### 🔄 Client Value Partner - (Insurance / Service Industries)
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7775171003?gh_jid=7775171003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7775171003
+
+#### 🔄 Client Value Partner - Pharmaceuticals
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7725740003?gh_jid=7725740003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7725740003
+
+#### 🔄 Client Value Partner  - Utilities & Energy
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7545451003?gh_jid=7545451003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7545451003
+
+#### 🔄 Corporate Counsel
+**Greenhouse** · celonis · Legal
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198121003?gh_jid=8198121003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8198121003
+
+#### 🔄 Customer Support Engineer - Level 2
+**Greenhouse** · celonis · Services
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/6647315003?gh_jid=6647315003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 6647315003
+
+#### 🔄 Deployment Engineer - London
+**Greenhouse** · celonis · Services
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037503003?gh_jid=8037503003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037503003
+
+#### 🔄 Director, Business Transformation and Value Consulting (DACH) - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8014940003?gh_jid=8014940003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8014940003
+
+#### 🔄 Director, Management & Technology (DACH) - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8015588003?gh_jid=8015588003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8015588003
+
+#### 🔄 Director, Value Engineering (DACH) - CPG/Retail
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8003211003?gh_jid=8003211003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8003211003
+
+#### 🔄 Engineering Leader
+**Greenhouse** · celonis · Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7791383003?gh_jid=7791383003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7791383003
+
+#### 🔄 Enterprise Account Executive Benelux - High Tech/Manufacturing
+**Greenhouse** · celonis · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7714633003?gh_jid=7714633003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7714633003
+
+#### 🔄 Enterprise Account Executive CPG / Retail / Manufacturing
+**Greenhouse** · celonis · Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8032218003?gh_jid=8032218003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8032218003
+
+#### 🔄 Enterprise Account Executive FSI Benelux
+**Greenhouse** · celonis · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8203338003?gh_jid=8203338003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8203338003
+
+#### 🔄 Enterprise Account Executive MEA Oil & Energy
+**Greenhouse** · celonis · Sales
+📍 Dubai, United Arab Emirates | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8197525003?gh_jid=8197525003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8197525003
+
+#### 🔄 Enterprise Account Executive Public Sector
+**Greenhouse** · celonis · Sales
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8042640003?gh_jid=8042640003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8042640003
+
+#### 🔄 Enterprise AI Consultant
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7972958003?gh_jid=7972958003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7972958003
+
+#### 🔄 Executive Assistant
+**Greenhouse** · celonis · Corporate
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8005089003?gh_jid=8005089003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8005089003
+
+#### 🔄 Executive Assistant
+**Greenhouse** · celonis · Corporate
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8005086003?gh_jid=8005086003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8005086003
+
+#### 🔄 Field CTO
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7817279003?gh_jid=7817279003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7817279003
+
+#### 🔄 Field Marketing Intern
+**Greenhouse** · celonis · Marketing
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7977884003?gh_jid=7977884003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7977884003
+
+#### 🔄 Finance Business Partner
+**Greenhouse** · celonis · Finance
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8015447003?gh_jid=8015447003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8015447003
+
+#### 🔄 Finance Business Partner
+**Greenhouse** · celonis · Finance
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016849003?gh_jid=8016849003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8016849003
+
+#### 🔄 Full stack AI Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7885808003
+
+#### 🔄 Galaxy Manager NAM
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8215145003?gh_jid=8215145003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8215145003
+
+#### 🔄 Head of IT Platform & Infrastructure
+**Greenhouse** · celonis · Corporate
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8007052003?gh_jid=8007052003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8007052003
+
+#### 🔄 Intern AI & Management Consulting (Value Engineering)
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7767090003?gh_jid=7767090003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7767090003
+
+#### 🔄 Intern AI Solutions & Value Engineering (Agentic Customer Journey)
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8213877003
+
+#### 🔄 Intern CCO Enablement & Programs
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8078124003?gh_jid=8078124003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8078124003
+
+#### 🔄 Intern Demo Experience & Applied AI
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8208057003
+
+#### 🔄 Intern Strategic Program Management
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8156989003?gh_jid=8156989003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8156989003
+
+#### 🔄 Intern Strategic Program Management
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8156996003?gh_jid=8156996003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8156996003
+
+#### 🔄 Intern Technology & Management Consulting (Value Engineering)
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7962340003?gh_jid=7962340003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7962340003
+
+#### 🔄 IT Service Engineer
+**Greenhouse** · celonis · Corporate
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7828623003?gh_jid=7828623003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7828623003
+
+#### 🔄 Lead AI Deployment Architect
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/6672115003?gh_jid=6672115003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 6672115003
+
+#### 🔄 Lead AI & Value Transformation Consultant - CPG
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201989003?gh_jid=8201989003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201989003
+
+#### 🔄 Lead Applied Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7725802003?gh_jid=7725802003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7725802003
+
+#### 🔄 Lead Applied Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, United Arab Emirates | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7800552003?gh_jid=7800552003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7800552003
+
+#### 🔄 Lead Applied Value Engineer - AI & Process Intelligence Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, United Arab Emirates | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8068099003?gh_jid=8068099003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8068099003
+
+#### 🔄 Lead Applied Value Engineer - CPGR /CMT -NAM
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7635174003?gh_jid=7635174003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7635174003
+
+#### 🔄 Lead Applied Value Engineer | Healthcare & Lifesciences
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7650598003?gh_jid=7650598003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7650598003
+
+#### 🔄 Lead Applied Value Engineer (Hi-tech)
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7852906003?gh_jid=7852906003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7852906003
+
+#### 🔄 Lead - Cloud & AI Partnerships Business Development
+**Greenhouse** · celonis · Corporate
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7822051003?gh_jid=7822051003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7822051003
+
+#### 🔄 Lead Cloud Economics Specialist
+**Greenhouse** · celonis · Finance
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7802410003?gh_jid=7802410003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7802410003
+
+#### 🔄 Lead - Data Partnerships Business Development
+**Greenhouse** · celonis · Corporate
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7790947003?gh_jid=7790947003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7790947003
+
+#### 🔄 Lead Deployment Architect
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7727306003?gh_jid=7727306003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7727306003
+
+#### 🔄 Lead Deployment Architect - AI
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7928952003?gh_jid=7928952003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7928952003
+
+#### 🔄 Lead Deployment Architect - AI
+**Greenhouse** · celonis · Services
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173249003?gh_jid=8173249003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173249003
+
+#### 🔄 Lead Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173186003?gh_jid=8173186003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173186003
+
+#### 🔄 Lead Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7683435003?gh_jid=7683435003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7683435003
+
+#### 🔄 Lead Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7815061003?gh_jid=7815061003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7815061003
+
+#### 🔄 Lead Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173230003?gh_jid=8173230003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173230003
+
+#### 🔄 Lead Finance Business Partner (Services & Value Engineering)
+**Greenhouse** · celonis · Finance
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7802378003?gh_jid=7802378003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7802378003
+
+#### 🔄 Lead Process Intelligence & Supply Chain Transformation Consultant - Life Sciences
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201662003?gh_jid=8201662003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201662003
+
+#### 🔄 Lead Product Incubation Specialist
+**Greenhouse** · celonis · Services
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173376003?gh_jid=8173376003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173376003
+
+#### 🔄 Lead Product Incubation Specialist
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173380003?gh_jid=8173380003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173380003
+
+#### 🔄 Lead Product Incubation Specialist
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173377003?gh_jid=8173377003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173377003
+
+#### 🔄 Lead Project Manager
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037428003?gh_jid=8037428003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037428003
+
+#### 🔄 Lead Project Manager
+**Greenhouse** · celonis · Services
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8032606003?gh_jid=8032606003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8032606003
+
+#### 🔄 Lead Project Manager
+**Greenhouse** · celonis · Services
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173334003?gh_jid=8173334003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173334003
+
+#### 🔄 Lead Project Manager
+**Greenhouse** · celonis · Services
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173263003?gh_jid=8173263003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173263003
+
+#### 🔄 Lead Project Manager
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037359003?gh_jid=8037359003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037359003
+
+#### 🔄 Lead Solution Consultant - Chemicals & Energy
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201666003?gh_jid=8201666003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201666003
+
+#### 🔄 Lead Solution Consultant - Life Sciences
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201664003?gh_jid=8201664003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201664003
+
+#### 🔄 Lead Solutions Architect
+**Greenhouse** · celonis · Services
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037525003?gh_jid=8037525003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037525003
+
+#### 🔄 Lead Solutions Architect
+**Greenhouse** · celonis · Services
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7788552003?gh_jid=7788552003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7788552003
+
+#### 🔄 Lead Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Seoul, South Korea | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7732281003?gh_jid=7732281003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7732281003
+
+#### 🔄 Lead Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7800529003?gh_jid=7800529003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7800529003
+
+#### 🔄 Lead Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173111003?gh_jid=8173111003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173111003
+
+#### 🔄 Lead Value Engineer - Asset & Wealth Management
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8008440003?gh_jid=8008440003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8008440003
+
+#### 🔄 Lead Value Engineer - Banking
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7995431003?gh_jid=7995431003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7995431003
+
+#### 🔄 Lead Value Engineer - Brazil Market
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7825731003?gh_jid=7825731003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7825731003
+
+#### 🔄 Lead Value Engineer - Chemical & Energy
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201665003?gh_jid=8201665003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201665003
+
+#### 🔄 Lead Value Engineer — Consumer Packaged Goods (CPG)
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7539041003?gh_jid=7539041003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7539041003
+
+#### 🔄 Lead Value Engineer - CPG
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7618718003?gh_jid=7618718003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7618718003
+
+#### 🔄 Lead Value Engineer - Insurance
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7817246003?gh_jid=7817246003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7817246003
+
+#### 🔄 Lead Value Engineer - Life Sciences
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037003003?gh_jid=8037003003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037003003
+
+#### 🔄 Manager of Global Cyber Defense
+**Greenhouse** · celonis · Information Security
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7754695003?gh_jid=7754695003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7754695003
+
+#### 🔄 Manager, Value Engineering
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7635358003?gh_jid=7635358003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7635358003
+
+#### 🔄 Principal Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Tokyo, Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8042510003?gh_jid=8042510003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8042510003
+
+#### 🔄 Principal Enterprise Account Executive
+**Greenhouse** · celonis · Sales
+📍 Seoul, South Korea | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8179618003?gh_jid=8179618003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8179618003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7548628003?gh_jid=7548628003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7548628003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7974130003?gh_jid=7974130003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7974130003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Milan, Italy | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7974122003?gh_jid=7974122003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7974122003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7819753003?gh_jid=7819753003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7819753003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, US, Washington | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7819752003?gh_jid=7819752003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7819752003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8205462003?gh_jid=8205462003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8205462003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7711288003?gh_jid=7711288003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7711288003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7618724003?gh_jid=7618724003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7618724003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7618692003?gh_jid=7618692003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7618692003
+
+#### 🔄 Principal Enterprise Architect
+**Greenhouse** · celonis · Value Engineering
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7539051003?gh_jid=7539051003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7539051003
+
+#### 🔄 Principal Enterprise Architect - AI & Cloud Integrations
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8210402003?gh_jid=8210402003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8210402003
+
+#### 🔄 Principal Enterprise Architect - AI & Cloud Integrations
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7800468003?gh_jid=7800468003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7800468003
+
+#### 🔄 Sales Director Italy
+**Greenhouse** · celonis · Sales
+📍 Milan, Italy | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7986246003?gh_jid=7986246003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7986246003
+
+#### 🔄 Sales Director Nordics
+**Greenhouse** · celonis · Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7988718003?gh_jid=7988718003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7988718003
+
+#### 🔄 Senior Account-Based Marketing (ABM) Manager
+**Greenhouse** · celonis · Corporate
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7853304003?gh_jid=7853304003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7853304003
+
+#### 🔄 Senior Account Executive Life Sciences & Pharma
+**Greenhouse** · celonis · Sales
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8218125003?gh_jid=8218125003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8218125003
+
+#### 🔄 Senior AI Transformation & Innovation Consultant
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8203723003?gh_jid=8203723003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8203723003
+
+#### 🔄 Senior Applied AI Solution Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8204700003?gh_jid=8204700003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8204700003
+
+#### 🔄 Senior Applied Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8204698003?gh_jid=8204698003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8204698003
+
+#### 🔄 Senior Applied Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7995461003?gh_jid=7995461003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7995461003
+
+#### 🔄 Senior Applied Value Engineer - AI Process Optimisation & Pre-Sales
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8200231003?gh_jid=8200231003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8200231003
+
+#### 🔄 Senior Applied Value Engineer -CPGR / CMT - NAM
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7635342003?gh_jid=7635342003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7635342003
+
+#### 🔄 Senior Applied Value Engineer -CPGR/CMT - NAM
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7635158003?gh_jid=7635158003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7635158003
+
+#### 🔄 Senior Applied Value Engineer- CPGR/CMT-NAM
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7635190003?gh_jid=7635190003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7635190003
+
+#### 🔄 Senior Applied Value Engineer-EAM - NAM
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7635314003?gh_jid=7635314003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7635314003
+
+#### 🔄 Senior Applied Value Engineer | HLS- DACH
+**Greenhouse** · celonis · Value Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/6318670003?gh_jid=6318670003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 6318670003
+
+#### 🔄 Senior Business Transformation Consultant - Automotive & Manufacturing
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202451003?gh_jid=8202451003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202451003
+
+#### 🔄 Senior Business Transformation Consultant Iberia & Latam
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202426003?gh_jid=8202426003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202426003
+
+#### 🔄 Senior Counsel, DACH Public Sector
+**Greenhouse** · celonis · Legal
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198150003?gh_jid=8198150003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8198150003
+
+#### 🔄 Senior Data & AI Consultant
+**Greenhouse** · celonis · Services
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8007989003?gh_jid=8007989003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8007989003
+
+#### 🔄 Senior Data Scientist_IC3
+**Greenhouse** · celonis · Corporate
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198058003?gh_jid=8198058003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8198058003
+
+#### 🔄 Senior Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8207711003?gh_jid=8207711003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8207711003
+
+#### 🔄 Senior Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7926567003?gh_jid=7926567003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7926567003
+
+#### 🔄 Senior Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Tokyo, Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037367003?gh_jid=8037367003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037367003
+
+#### 🔄 Senior Deployment Engineer - Financial Services
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173282003
+
+#### 🔄 Senior Deployment Engineer - Health and Life Sciences
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173340003
+
+#### 🔄 Senior Deployment Engineer - Hi Tech
+**Greenhouse** · celonis · Services
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173273003?gh_jid=8173273003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8173273003
+
+#### 🔄 Senior Deployment Engineer - Public Sector
+**Greenhouse** · celonis · Services
+📍 Remote, US, Washington DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7686200003?gh_jid=7686200003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7686200003
+
+#### 🔄 Senior Director, Professional Services
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7741095003?gh_jid=7741095003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7741095003
+
+#### 🔄 Senior/ Lead AI Deployment Engineer - Supply Chain
+**Greenhouse** · celonis · Services
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8007977003?gh_jid=8007977003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8007977003
+
+#### 🔄 Senior/ Lead Data & AI Consultant
+**Greenhouse** · celonis · Services
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7683444003?gh_jid=7683444003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7683444003
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · celonis · Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7791303003?gh_jid=7791303003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7791303003
+
+#### 🔄 Senior Software Engineer - AI Agent Platform
+**Greenhouse** · celonis · Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7978346003?gh_jid=7978346003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7978346003
+
+#### 🔄 Senior Software Engineer - Engine Orchestration
+**Greenhouse** · celonis · Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8000343003?gh_jid=8000343003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8000343003
+
+#### 🔄 Senior Software Engineer - Query Engine & Database Systems
+**Greenhouse** · celonis · Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7980155003?gh_jid=7980155003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7980155003
+
+#### 🔄 Senior Solution Engineer Automotive & Manufacturing
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202450003?gh_jid=8202450003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202450003
+
+#### 🔄 Senior Solution Engineer - FSI
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202458003?gh_jid=8202458003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202458003
+
+#### 🔄 Senior Solution Engineer Iberia & Latam
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202425003?gh_jid=8202425003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202425003
+
+#### 🔄 Senior Solution Engineer - Life Sciences & Pharmaceutical
+**Greenhouse** · celonis · Value Engineering
+📍 Copenhagen, Denmark | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8217043003?gh_jid=8217043003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8217043003
+
+#### 🔄 Senior Solutions Architect
+**Greenhouse** · celonis · Services
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7784638003?gh_jid=7784638003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7784638003
+
+#### 🔄 Senior Solutions Architect
+**Greenhouse** · celonis · Services
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037511003?gh_jid=8037511003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037511003
+
+#### 🔄 Senior Solutions Engineer - Process Intelligence & Pre-Sales
+**Greenhouse** · celonis · Value Engineering
+📍 Copenhagen, Denmark | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016353003?gh_jid=8016353003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8016353003
+
+#### 🔄 Senior Strategic Presales and Solutions Consultant (AI)
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8204701003?gh_jid=8204701003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8204701003
+
+#### 🔄 Senior Training Specialist
+**Greenhouse** · celonis · Services
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7853245003?gh_jid=7853245003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7853245003
+
+#### 🔄 Senior Transformation Consultant - FSI
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202459003?gh_jid=8202459003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202459003
+
+#### 🔄 Senior Value Consultant Automotive & Manufacturing
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202447003?gh_jid=8202447003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202447003
+
+#### 🔄 Senior Value Consultant - FSI
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202452003?gh_jid=8202452003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202452003
+
+#### 🔄 Senior Value Consultant Iberia & Latam
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202424003?gh_jid=8202424003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8202424003
+
+#### 🔄 Senior Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7742470003?gh_jid=7742470003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7742470003
+
+#### 🔄 Senior Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8204772003?gh_jid=8204772003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8204772003
+
+#### 🔄 Senior Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7817377003?gh_jid=7817377003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7817377003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201407003?gh_jid=8201407003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201407003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Copenhagen, Denmark | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8030594003?gh_jid=8030594003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8030594003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201377003?gh_jid=8201377003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201377003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201411003?gh_jid=8201411003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201411003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, Finland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201379003?gh_jid=8201379003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201379003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201374003?gh_jid=8201374003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201374003
+
+#### 🔄 Senior Value Engineer - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, Portugal | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201375003?gh_jid=8201375003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201375003
+
+#### 🔄 Senior Value Engineer - Asset & Wealth Management
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016341003?gh_jid=8016341003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8016341003
+
+#### 🔄 Senior Value Engineer Automotive & Manufacturing
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016357003?gh_jid=8016357003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8016357003
+
+#### 🔄 Senior Value Engineer - Banking
+**Greenhouse** · celonis · Value Engineering
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7765909003?gh_jid=7765909003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7765909003
+
+#### 🔄 Senior Value Engineer - (Banking)
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7798683003?gh_jid=7798683003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7798683003
+
+#### 🔄 Senior Value Engineer FSI
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016373003?gh_jid=8016373003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8016373003
+
+#### 🔄 Senior Value Engineer Iberia & Latam
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8175506003?gh_jid=8175506003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8175506003
+
+#### 🔄 Senior Value Engineer - Insurance
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8016497003?gh_jid=8016497003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8016497003
+
+#### 🔄 Senior Value Engineer - Life Sciences & Pharmaceutical
+**Greenhouse** · celonis · Value Engineering
+📍 Copenhagen, Denmark | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7885753003?gh_jid=7885753003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7885753003
+
+#### 🔄 Senior Value Engineer – Manufacturing
+**Greenhouse** · celonis · Value Engineering
+📍 Chicago, US, Illinois | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7817254003?gh_jid=7817254003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7817254003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201397003?gh_jid=8201397003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201397003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, Portugal | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201389003?gh_jid=8201389003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201389003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201398003?gh_jid=8201398003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201398003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, Finland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201393003?gh_jid=8201393003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201393003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, Belgium | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201403003?gh_jid=8201403003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201403003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization
+**Greenhouse** · celonis · Value Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201382003?gh_jid=8201382003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201382003
+
+#### 🔄 Senior Value Engineer (Pharma) - AI & Process Optimization (Copenhagen)
+**Greenhouse** · celonis · Value Engineering
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8201390003?gh_jid=8201390003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8201390003
+
+#### 🔄 Senior Value Engineer - Public Sector
+**Greenhouse** · celonis · Value Engineering
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7817311003?gh_jid=7817311003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7817311003
+
+#### 🔄 Senior Value Engineer - Public Sector
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7742439003?gh_jid=7742439003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7742439003
+
+#### 🔄 Senior Value Engineer - Public Sector
+**Greenhouse** · celonis · Value Engineering
+📍 Remote, US, Virginia | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7823937003?gh_jid=7823937003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7823937003
+
+#### 🔄 Senior Value Engineer - Public Sector - Security Cleared
+**Greenhouse** · celonis · Value Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7742440003?gh_jid=7742440003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7742440003
+
+#### 🔄 Software Engineer
+**Greenhouse** · celonis · Engineering
+📍 Cambridge, US, Massachusetts | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8190822003?gh_jid=8190822003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8190822003
+
+#### 🔄 Software Engineer - Infrastructure
+**Greenhouse** · celonis · Engineering
+📍 Cambridge, US, Massachusetts | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8190831003?gh_jid=8190831003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8190831003
+
+#### 🔄 Solutions Architect
+**Greenhouse** · celonis · Services
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8041920003?gh_jid=8041920003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8041920003
+
+#### 🔄 Solutions Architect
+**Greenhouse** · celonis · Services
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7991058003?gh_jid=7991058003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7991058003
+
+#### 🔄 Solutions Architect
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8037540003?gh_jid=8037540003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8037540003
+
+#### 🔄 Sr. Frontend Engineer - Process Modeling Team
+**Greenhouse** · celonis · Engineering
+📍 Madrid, Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7884206003?gh_jid=7884206003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7884206003
+
+#### 🔄 Staff Data Engineer
+**Greenhouse** · celonis · Corporate
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7886054003?gh_jid=7886054003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7886054003
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · celonis · Engineering
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7791343003?gh_jid=7791343003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7791343003
+
+#### 🔄 Strategic Account Executive - Manufacturing
+**Greenhouse** · celonis · Sales
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7988891003?gh_jid=7988891003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 7988891003
+
+#### 🔄 Strategic Account Executive - Manufacturing
+**Greenhouse** · celonis · Sales
+📍 Remote, Switzerland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8002500003?gh_jid=8002500003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8002500003
+
+#### 🔄 (Strategic) Account Executive - Retail / CPG
+**Greenhouse** · celonis · Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8004218003?gh_jid=8004218003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8004218003
+
+#### 🔄 Strategic Account Executive - Transportation & Logistics
+**Greenhouse** · celonis · Sales
+📍 Remote, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8038816003?gh_jid=8038816003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8038816003
+
+#### 🔄 Strategic Account Executive - Transportation & Logistics
+**Greenhouse** · celonis · Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8009490003?gh_jid=8009490003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8009490003
+
+#### 🔄 Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern
+**Greenhouse** · celonis · Value Engineering
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8198760003?gh_jid=8198760003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8198760003
+
+#### 🔄 Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Tokyo, Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8036907003?gh_jid=8036907003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8036907003
+
+#### 🔄 Value Engineer
+**Greenhouse** · celonis · Value Engineering
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8038997003?gh_jid=8038997003)
+🕐 Updated: 2026-11-30T06:47:27-05:00 | ID: 8038997003
+
+#### 🔄 Applied AI Architect, Industries
+**Greenhouse** · anthropic · Applied AI
+📍 Paris, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5482967008)
+🕐 Updated: 2026-11-30T06:44:09-05:00 | ID: 5482967008
+
+#### 🔄 Senior Customer Care Tech Specialist
+**Greenhouse** · toast · Customer Success : Customer Care : POS
+📍 Bengaluru, Karnataka, India | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=8410699)
+🕐 Updated: 2026-11-30T06:39:43-05:00 | ID: 8410699
+
+#### 🔄 Director, Technical Support Engineering, Premier - EMEA
+**Greenhouse** · datadog · Support Engineering
+📍 Dublin, Ireland; Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8393631/?gh_jid=8393631)
+🕐 Updated: 2026-11-30T06:30:42-05:00 | ID: 8393631
+
+#### 🔄 Partner Account Manager, Mid Enterprise
+**Greenhouse** · klaviyo · Sales
+📍 Sydney, AU | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8009592003?gh_jid=8009592003)
+🕐 Updated: 2026-11-30T06:21:49-05:00 | ID: 8009592003
+
+#### 🔄 Partner Account Manager, Commercial
+**Greenhouse** · klaviyo · Sales
+📍 Sydney, AU | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8009594003?gh_jid=8009594003)
+🕐 Updated: 2026-11-30T06:19:49-05:00 | ID: 8009594003
+
+#### 🔄 Partner Account Manager, Mid Enterprise - Japanese Speaker
+**Greenhouse** · klaviyo · Sales
+📍 Singapore | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8201719003?gh_jid=8201719003)
+🕐 Updated: 2026-11-30T06:18:14-05:00 | ID: 8201719003
+
+#### 🔄 Cloud Native Senior Architect (UAE)
+**Greenhouse** · purestorage · Services & Support
+📍 Dubai, UAE | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8267672)
+🕐 Updated: 2026-11-30T06:04:23-05:00 | ID: 8267672
+
+#### 🔄 Senior Software Engineer (Java)
+**Greenhouse** · adyen · Development
+📍 Bengaluru | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8111703)
+🕐 Updated: 2026-11-30T06:00:56-05:00 | ID: 8111703
+
+#### 🔄 Software Engineer (Java) - Authentication & Tokenization
+**Greenhouse** · adyen · Development
+📍 Bengaluru | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8111699)
+🕐 Updated: 2026-11-30T06:00:31-05:00 | ID: 8111699
+
+#### 🔄 Mid-Market Account Executive
+**Greenhouse** · datadog · Mid-Market Sales
+📍 Dubai, United Arab Emirates; Riyadh, Saudi Arabia | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8334237/?gh_jid=8334237)
+🕐 Updated: 2026-11-30T05:47:21-05:00 | ID: 8334237
+
+#### 🔄 Customer Success Account Manager, Mid-Market
+**Greenhouse** · samsara · Customer Success
+📍 Remote - UK | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8353144?gh_jid=8353144)
+🕐 Updated: 2026-11-30T05:38:03-05:00 | ID: 8353144
+
+#### 🔄 Public Sector Enterprise Account Executive, Auth0
+**Greenhouse** · okta · Public Sector-325
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8236501?gh_jid=8236501)
+🕐 Updated: 2026-11-30T05:01:35-05:00 | ID: 8236501
+
+#### 🔄 Global Emerging Verticals Manager
+**Greenhouse** · adyen · Commercial Business Development
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8371691)
+🕐 Updated: 2026-11-30T04:52:35-05:00 | ID: 8371691
+
+#### 🔄 Senior Named Account Executive, Benelux
+**Greenhouse** · cloudflare · Field Sales
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/7866619?gh_jid=7866619)
+🕐 Updated: 2026-11-30T04:43:54-05:00 | ID: 7866619
+
+#### 🔄 Backend Engineer (Ruby), Plan: Spec-Driven Development
+**Greenhouse** · gitlab · DevOps Engineering
+📍 Remote, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8682860002)
+🕐 Updated: 2026-11-30T04:42:29-05:00 | ID: 8682860002
+
+#### 🔄 Backend Engineer (Ruby), Plan: Spec-Driven Development
+**Greenhouse** · gitlab · DevOps Engineering
+📍 Remote, Poland | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8749950002)
+🕐 Updated: 2026-11-30T04:42:29-05:00 | ID: 8749950002
+
+#### 🔄 Vendor Procurement Manager
+**Greenhouse** · flexport · Operations
+📍 Bangkok, Thailand | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8419892)
+🕐 Updated: 2026-11-30T04:41:14-05:00 | ID: 8419892
+
+#### 🔄 Senior Named Account Executive, Melbourne
+**Greenhouse** · cloudflare · Field Sales
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8405075?gh_jid=8405075)
+🕐 Updated: 2026-11-30T04:39:19-05:00 | ID: 8405075
+
+#### 🔄 Sales Manager, SMB, UKI
+**Greenhouse** · stripe · 1180 GEO Sales HQ (EMEA)
+📍 Dublin | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8176728)
+🕐 Updated: 2026-11-30T04:33:26-05:00 | ID: 8176728
+
+#### 🔄 Fraud Operations Associate (Mandarin Speaking)
+**Greenhouse** · stripe · 4899 SDC - Bridge RiskOps
+📍 Bengaluru | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8076652)
+🕐 Updated: 2026-11-30T04:31:47-05:00 | ID: 8076652
+
+#### 🔄 Account Executive, Enterprise (Sweden & Norway)
+**Greenhouse** · purestorage · Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8385399)
+🕐 Updated: 2026-11-30T04:25:52-05:00 | ID: 8385399
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 Hong Kong | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4729075006)
+🕐 Updated: 2026-11-30T04:11:14-05:00 | ID: 4729075006
+
+#### 🔄 Senior Marketing Manager, APAC
+**Greenhouse** · fireblocks · Marketing
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4728626006)
+🕐 Updated: 2026-11-30T04:11:14-05:00 | ID: 4728626006
+
+#### 🔄 Technical Support Team Lead
+**Greenhouse** · fireblocks · Customer Operations
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4730800006)
+🕐 Updated: 2026-11-30T04:11:14-05:00 | ID: 4730800006
+
+#### 🔄 VP Product Marketing
+**Greenhouse** · fireblocks · Marketing
+📍 San Francisco, California, United States | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4732010006)
+🕐 Updated: 2026-11-30T04:11:14-05:00 | ID: 4732010006
+
+#### 🔄 VP Product Marketing
+**Greenhouse** · fireblocks · Marketing
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4728624006)
+🕐 Updated: 2026-11-30T04:11:14-05:00 | ID: 4728624006
+
+#### 🔄 VP Product Marketing
+**Greenhouse** · fireblocks · Marketing
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4730676006)
+🕐 Updated: 2026-11-30T04:11:14-05:00 | ID: 4730676006
+
+#### 🔄 DevOps Team Leader
+**Greenhouse** · fireblocks · R&D
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4721467006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4721467006
+
+#### 🔄 Director, Security Engineering
+**Greenhouse** · fireblocks · Security
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4713010006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4713010006
+
+#### 🔄 Information Security Engineer
+**Greenhouse** · fireblocks · Security
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4701826006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4701826006
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4701706006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4701706006
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 Seoul, Seoul, South Korea | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4725948006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4725948006
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4701715006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4701715006
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4725485006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4725485006
+
+#### 🔄 Sales Director, Banking
+**Greenhouse** · fireblocks · Sales
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4699618006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4699618006
+
+#### 🔄 Sales Director, DACH
+**Greenhouse** · fireblocks · Sales
+📍 Berlin, Berlin, Germany | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4725951006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4725951006
+
+#### 🔄 Sales Director, Payments
+**Greenhouse** · fireblocks · Sales
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4725490006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4725490006
+
+#### 🔄 Sales Director, Payments
+**Greenhouse** · fireblocks · Sales
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4717630006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4717630006
+
+#### 🔄 Sales Director, Payments
+**Greenhouse** · fireblocks · Sales
+📍 London | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4722605006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4722605006
+
+#### 🔄 Sales Engineer
+**Greenhouse** · fireblocks · Sales
+📍 Tokyo Prefecture, Japan | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4725947006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4725947006
+
+#### 🔄 Sales Engineer, Banking
+**Greenhouse** · fireblocks · Sales
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4727541006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4727541006
+
+#### 🔄 Senior Technical Support Engineer, Japan
+**Greenhouse** · fireblocks · Customer Operations
+📍 Tokyo Prefecture, Japan | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4701843006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4701843006
+
+#### 🔄 Solutions Architect, AMER
+**Greenhouse** · fireblocks · Customer Operations
+📍 New York; United States | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4699994006)
+🕐 Updated: 2026-11-30T04:11:13-05:00 | ID: 4699994006
+
+#### 🔄 GRC Operations Specialist
+**Greenhouse** · fireblocks · Security
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4620939006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4620939006
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 Dubai | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4688774006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4688774006
+
+#### 🔄 Sales Director
+**Greenhouse** · fireblocks · Sales
+📍 London | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4698021006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4698021006
+
+#### 🔄 Sales Director, Enterprise
+**Greenhouse** · fireblocks · Sales
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4691708006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4691708006
+
+#### 🔄 Sales Director, Payments (DACH)
+**Greenhouse** · fireblocks · Sales
+📍 Berlin, Berlin, Germany | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4689163006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4689163006
+
+#### 🔄 Sales Director, TradFi & Banking
+**Greenhouse** · fireblocks · Sales
+📍 London | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4705306006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4705306006
+
+#### 🔄 Sales Engineer
+**Greenhouse** · fireblocks · Sales
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4698009006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4698009006
+
+#### 🔄 Sales Engineer, London
+**Greenhouse** · fireblocks · Sales
+📍 London | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4726672006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4726672006
+
+#### 🔄 Sales Engineer, Payments EMEA
+**Greenhouse** · fireblocks · Sales
+📍 København, Capital Region of Denmark, Denmark; London | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4683940006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4683940006
+
+#### 🔄 Sales Engineer, Western Europe
+**Greenhouse** · fireblocks · Sales
+📍 København, Capital Region of Denmark, Denmark; London | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4685364006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4685364006
+
+#### 🔄 SecOps Expert
+**Greenhouse** · fireblocks · Security
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4681268006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4681268006
+
+#### 🔄 SecOps Expert
+**Greenhouse** · fireblocks · Security
+📍 New York | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4352196006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4352196006
+
+#### 🔄 Security Operations Team Lead
+**Greenhouse** · fireblocks · Security
+📍 Tel Aviv-Yafo, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4655907006)
+🕐 Updated: 2026-11-30T04:11:12-05:00 | ID: 4655907006
+
+#### 🔄 Solutions Architect (Pre-sales) -  FSI (Financial Services Industry)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937342002)
+🕐 Updated: 2026-11-30T04:08:11-05:00 | ID: 8937342002
+
+#### 🔄 Solutions Architect (Pre-sales) - Kansai Region
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002)
+🕐 Updated: 2026-11-30T04:08:05-05:00 | ID: 8937336002
+
+#### 🔄 Strategic Core Account Executive- Oil & Gas
+**Greenhouse** · databricks · Enterprise Sales
+📍 Austin, Texas; Dallas, Texas; Houston, Texas; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929384002)
+🕐 Updated: 2026-11-30T04:08:03-05:00 | ID: 8929384002
+
+#### 🔄 Named Core Account Executive-Oil & Gas
+**Greenhouse** · databricks · Enterprise Sales
+📍 Houston, Texas; Oklahoma | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8925470002)
+🕐 Updated: 2026-11-30T04:08:02-05:00 | ID: 8925470002
+
+#### 🔄 CustomerLake Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8882986002)
+🕐 Updated: 2026-11-30T04:07:54-05:00 | ID: 8882986002
+
+#### 🔄 Lakebase Associate Director Specialist-MFG
+**Greenhouse** · databricks · HQ Management
+📍 Remote - Georgia; Remote - Texas; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569506002)
+🕐 Updated: 2026-11-30T04:07:40-05:00 | ID: 8569506002
+
+#### 🔄 Lakebase Associate Director Specialist-Manufacturing
+**Greenhouse** · databricks · HQ Management
+📍 Atlanta, Georgia; Chicago, Illinois; Florida, United States; Kansas; New York City, New York; Remote - Illinois; Remote - Michigan; Remote - Ohio; Remote - Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569498002)
+🕐 Updated: 2026-11-30T04:07:39-05:00 | ID: 8569498002
+
+#### 🔄 Delivery Solutions Architect - High-Tech & Manufacturing
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8549046002)
+🕐 Updated: 2026-11-30T04:07:37-05:00 | ID: 8549046002
+
+#### 🔄 Delivery Solutions Architect - Oil & Gas
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002)
+🕐 Updated: 2026-11-30T04:07:37-05:00 | ID: 8687483002
+
+### Ashby
+
+#### 🔄 Community Lead & Talent Acquisition Advisor - AMER
+**Ashby** · Ashby · Marketing
+📍 Remote - US; United States | 🔗 [Apply Here](https://jobs.ashbyhq.com/Ashby/43417a55-d261-4351-9841-7d15551a91b9)
+🕐 Updated: 2026-11-30T09:59:30.337+00:00 | ID: 43417a55-d261-4351-9841-7d15551a91b9
+
+## ATS Summary
+- **Greenhouse**: 1 new, 15954 fetched, 688 updated, 315 cap-skipped, 0 alerts
+- **Lever**: 0 new, 30 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 77 fetched, 1 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 1 new, 16061 fetched, 689 updated, 315 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-11-30 08:59 UTC
 
 ### Greenhouse
