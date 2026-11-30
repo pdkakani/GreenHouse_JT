@@ -1,3 +1,367 @@
+## 📅 Run: 2026-11-30 08:59 UTC
+
+### Greenhouse
+
+#### 🔄 Sr. Solutions Engineer (Pre-sales) - Hunter (New Logo)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929603002)
+🕐 Updated: 2026-11-30T03:42:00-05:00 | ID: 8929603002
+
+#### 🔄 Senior Software Engineer, Identity
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8056276)
+🕐 Updated: 2026-11-30T03:27:31-05:00 | ID: 8056276
+
+#### 🔄 Software Engineer, (P2)
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8131089)
+🕐 Updated: 2026-11-30T03:27:16-05:00 | ID: 8131089
+
+#### 🔄 Staff Mobile Software Engineer (P4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8067027)
+🕐 Updated: 2026-11-30T03:27:14-05:00 | ID: 8067027
+
+#### 🔄 Senior Analytics Engineer
+**Greenhouse** · twilio · Ops (Fraud, Compliance, Biz, Prod, Analyst)
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8044650)
+🕐 Updated: 2026-11-30T03:27:06-05:00 | ID: 8044650
+
+#### 🔄 Staff Machine Learning Engineer (L4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258593)
+🕐 Updated: 2026-11-30T03:26:41-05:00 | ID: 8258593
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ontario, Canada (DNU) | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258589)
+🕐 Updated: 2026-11-30T03:26:39-05:00 | ID: 8258589
+
+#### 🔄 Staff Software Engineer (L4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8240288)
+🕐 Updated: 2026-11-30T03:26:28-05:00 | ID: 8240288
+
+#### 🔄 Machine Learning Engineer 2
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8240487)
+🕐 Updated: 2026-11-30T03:26:25-05:00 | ID: 8240487
+
+#### 🔄 Principal Executive Communications Manager, Chief Product & Technology Officer
+**Greenhouse** · twilio · Marketing
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8208337)
+🕐 Updated: 2026-11-30T03:26:24-05:00 | ID: 8208337
+
+#### 🔄 Principal Product Manager
+**Greenhouse** · twilio · Product Management
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8236862)
+🕐 Updated: 2026-11-30T03:26:02-05:00 | ID: 8236862
+
+#### 🔄 Senior Financial Manager, Partnerships
+**Greenhouse** · twilio · Accounting
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8256114)
+🕐 Updated: 2026-11-30T03:25:54-05:00 | ID: 8256114
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ontario, Canada (DNU) | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258581)
+🕐 Updated: 2026-11-30T03:25:52-05:00 | ID: 8258581
+
+#### 🔄 Developer Success Engineer, P2
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8266975)
+🕐 Updated: 2026-11-30T03:25:29-05:00 | ID: 8266975
+
+#### 🔄 Staff Product Designer
+**Greenhouse** · twilio · Twilio.org
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8310632)
+🕐 Updated: 2026-11-30T03:24:39-05:00 | ID: 8310632
+
+#### 🔄 Senior Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8327434)
+🕐 Updated: 2026-11-30T03:24:33-05:00 | ID: 8327434
+
+#### 🔄 Architect
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8316035)
+🕐 Updated: 2026-11-30T03:24:16-05:00 | ID: 8316035
+
+#### 🔄 Staff, Product Manager - Identity
+**Greenhouse** · twilio · Product Management
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8319160)
+🕐 Updated: 2026-11-30T03:24:13-05:00 | ID: 8319160
+
+#### 🔄 Principal Engineer, Cloud Security
+**Greenhouse** · twilio · IT
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405813)
+🕐 Updated: 2026-11-30T03:23:36-05:00 | ID: 8405813
+
+#### 🔄 Senior Engineer, Security Automation
+**Greenhouse** · twilio · IT
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405805)
+🕐 Updated: 2026-11-30T03:23:32-05:00 | ID: 8405805
+
+#### 🔄 Principal, Product Manager ( L5)
+**Greenhouse** · twilio · Product Management
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8386024)
+🕐 Updated: 2026-11-30T03:22:44-05:00 | ID: 8386024
+
+#### 🔄 Staff Data Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393933)
+🕐 Updated: 2026-11-30T03:22:35-05:00 | ID: 8393933
+
+#### 🔄 Staff, Fullstack Software Engineer (P4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393931)
+🕐 Updated: 2026-11-30T03:22:29-05:00 | ID: 8393931
+
+#### 🔄 Staff Product Manager
+**Greenhouse** · twilio · Product Management
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393928)
+🕐 Updated: 2026-11-30T03:22:21-05:00 | ID: 8393928
+
+#### 🔄 Principal, Product Learning & Development
+**Greenhouse** · twilio · Product Management
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8373065)
+🕐 Updated: 2026-11-30T03:22:14-05:00 | ID: 8373065
+
+#### 🔄 Solutions Architect (Pre-sales) - Public Sector
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929593002)
+🕐 Updated: 2026-11-30T03:17:36-05:00 | ID: 8929593002
+
+#### 🔄 Senior Software Engineer, Applied AI
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8215593003?gh_jid=8215593003)
+🕐 Updated: 2026-11-30T03:02:45-05:00 | ID: 8215593003
+
+#### 🔄 Software Engineer II - Flows Experience
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8199437003?gh_jid=8199437003)
+🕐 Updated: 2026-11-30T03:02:38-05:00 | ID: 8199437003
+
+#### 🔄 Senior Machine Learning Platform Engineer
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8035953003?gh_jid=8035953003)
+🕐 Updated: 2026-11-30T03:02:29-05:00 | ID: 8035953003
+
+#### 🔄 Staff Product Mobile Engineer, Business Money
+**Greenhouse** · gusto · Engineering
+📍 Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/8192093)
+🕐 Updated: 2026-11-30T03:02:23-05:00 | ID: 8192093
+
+#### 🔄 Senior Software Engineer - Data Automation
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8012938003?gh_jid=8012938003)
+🕐 Updated: 2026-11-30T03:02:22-05:00 | ID: 8012938003
+
+#### 🔄 Account Executive - Commercial
+**Greenhouse** · klaviyo · Sales
+📍 London, UK | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8010402003?gh_jid=8010402003)
+🕐 Updated: 2026-11-30T03:02:21-05:00 | ID: 8010402003
+
+#### 🔄 Senior Software Engineer - Identity and Access Management
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7986459003?gh_jid=7986459003)
+🕐 Updated: 2026-11-30T03:02:16-05:00 | ID: 7986459003
+
+#### 🔄 Staff Product Software Engineer, Consumer Money
+**Greenhouse** · gusto · Engineering
+📍 San Francisco, CA - Hybrid | 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/8168064)
+🕐 Updated: 2026-11-30T03:02:03-05:00 | ID: 8168064
+
+#### 🔄 Software Engineer II (Mobile Developer - Android/Kotlin) - Remote
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7792539003?gh_jid=7792539003)
+🕐 Updated: 2026-11-30T03:01:59-05:00 | ID: 7792539003
+
+#### 🔄 Senior Software Engineer, Applied AI (Customer Agent)
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7780009003?gh_jid=7780009003)
+🕐 Updated: 2026-11-30T03:01:58-05:00 | ID: 7780009003
+
+#### 🔄 Senior Software Engineer, Platform Engineering
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7783904003?gh_jid=7783904003)
+🕐 Updated: 2026-11-30T03:01:57-05:00 | ID: 7783904003
+
+#### 🔄 Senior Software Engineer - Infrastructure Security
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7777369003?gh_jid=7777369003)
+🕐 Updated: 2026-11-30T03:01:56-05:00 | ID: 7777369003
+
+#### 🔄 Senior Software Engineer, Applied AI (Customer Agent)
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7695230003?gh_jid=7695230003)
+🕐 Updated: 2026-11-30T03:01:53-05:00 | ID: 7695230003
+
+#### 🔄 Senior Staff Software Engineer, Money Group
+**Greenhouse** · gusto · Engineering
+📍 Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/7654934)
+🕐 Updated: 2026-11-30T03:01:52-05:00 | ID: 7654934
+
+#### 🔄 Senior Software Engineer - Profiles, Lists and Segments
+**Greenhouse** · klaviyo · Engineering
+📍 Boston, MA | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/7597868003?gh_jid=7597868003)
+🕐 Updated: 2026-11-30T03:01:48-05:00 | ID: 7597868003
+
+#### 🔄 Infrastructure Software Engineer, Orchestration
+**Greenhouse** · dropbox · Cloud Platform (Sub Team)
+📍 Remote - Poland | 🔗 [Apply Here](https://jobs.dropbox.com/listing/8394046?gh_jid=8394046)
+🕐 Updated: 2026-11-30T03:00:44-05:00 | ID: 8394046
+
+#### 🔄 Staff, Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8350197)
+🕐 Updated: 2026-11-30T02:48:15-05:00 | ID: 8350197
+
+#### 🔄 Personalized Support Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8366792)
+🕐 Updated: 2026-11-30T02:47:36-05:00 | ID: 8366792
+
+#### 🔄 Staff Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8384556)
+🕐 Updated: 2026-11-30T02:47:32-05:00 | ID: 8384556
+
+#### 🔄 Staff, Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8385881)
+🕐 Updated: 2026-11-30T02:47:12-05:00 | ID: 8385881
+
+#### 🔄 Account Executive 4
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8249615)
+🕐 Updated: 2026-11-30T02:37:44-05:00 | ID: 8249615
+
+#### 🔄 Digital Sales Representative - Activate
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8205254)
+🕐 Updated: 2026-11-30T02:37:37-05:00 | ID: 8205254
+
+#### 🔄 Strategic Account Executive 4 - Regverts
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8261705)
+🕐 Updated: 2026-11-30T02:37:20-05:00 | ID: 8261705
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405824)
+🕐 Updated: 2026-11-30T02:37:16-05:00 | ID: 8405824
+
+#### 🔄 Strategic Account Executive 4
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8410798)
+🕐 Updated: 2026-11-30T02:36:59-05:00 | ID: 8410798
+
+#### 🔄 Strategic Account Executive 4
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8356811)
+🕐 Updated: 2026-11-30T02:36:56-05:00 | ID: 8356811
+
+#### 🔄 Sales Development Representative
+**Greenhouse** · twilio · Sales Development
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8347887)
+🕐 Updated: 2026-11-30T02:36:53-05:00 | ID: 8347887
+
+#### 🔄 Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8411651)
+🕐 Updated: 2026-11-30T02:36:50-05:00 | ID: 8411651
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8407078)
+🕐 Updated: 2026-11-30T02:36:47-05:00 | ID: 8407078
+
+#### 🔄 Digital Sales Representative - Expansion
+**Greenhouse** · twilio · Sales
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8327942)
+🕐 Updated: 2026-11-30T02:36:27-05:00 | ID: 8327942
+
+#### 🔄 Ocean Planning Associate
+**Greenhouse** · flexport · Ocean Gateway Operations
+📍 Jakarta, Indonesia | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8330095)
+🕐 Updated: 2026-11-30T02:33:17-05:00 | ID: 8330095
+
+#### 🔄 Senior Manager, Software Engineering, Infrastructure
+**Greenhouse** · samsara · Platform
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8148638?gh_jid=8148638)
+🕐 Updated: 2026-11-30T02:29:38-05:00 | ID: 8148638
+
+#### 🔄 Senior Manager, Software Engineering, Infrastructure
+**Greenhouse** · samsara · Platform
+📍 Remote - Canada | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8221852?gh_jid=8221852)
+🕐 Updated: 2026-11-30T02:28:53-05:00 | ID: 8221852
+
+#### 🔄 Senior Sales & Solutions Engineer
+**Greenhouse** · coursera · Solution Consulting
+📍 Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/coursera/jobs/6222291004)
+🕐 Updated: 2026-11-30T02:23:06-05:00 | ID: 6222291004
+
+#### 🔄 Staff Software Engineer, Android
+**Greenhouse** · toast · R & D : Engineering : Commerce
+📍 Bangalore, India | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=7791886)
+🕐 Updated: 2026-11-30T02:11:15-05:00 | ID: 7791886
+
+#### 🔄 Senior Named Account Executive (Majors), Sydney
+**Greenhouse** · cloudflare · Field Sales
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8121020?gh_jid=8121020)
+🕐 Updated: 2026-11-30T02:00:55-05:00 | ID: 8121020
+
+#### 🔄 Technical Support Engineer - AMER
+**Greenhouse** · bitgo · Operations
+📍 India | 🔗 [Apply Here](https://job-boards.greenhouse.io/bitgo/jobs/7429337002)
+🕐 Updated: 2026-11-30T00:53:13-05:00 | ID: 7429337002
+
+#### 🔄 Technical Support Team Lead
+**Greenhouse** · fireblocks · Customer Operations
+📍 Singapore | 🔗 [Apply Here](https://www.fireblocks.com/careers/position?gh_jid=4730800006)
+🕐 Updated: 2026-11-30T00:09:54-05:00 | ID: 4730800006
+
+#### 🔄 Enterprise Account Executive, Growth (Central Ministries)
+**Greenhouse** · mongodb · Sales APAC (India)
+📍 Gurugram | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8176521)
+🕐 Updated: 2026-11-30T00:09:40-05:00 | ID: 8176521
+
+#### 🔄 System Engineer
+**Greenhouse** · purestorage · Sales
+📍 Remote, Queensland, Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8382361)
+🕐 Updated: 2026-11-29T22:28:10-05:00 | ID: 8382361
+
+#### 🔄 AI Deployment Manager
+**Greenhouse** · spacex · SI Enterprise Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8946031002?gh_jid=8946031002)
+🕐 Updated: 2026-11-29T22:18:34-05:00 | ID: 8946031002
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-11-29T22:17:25-05:00 | ID: 8382746
+
+#### 🔄 Senior GTM Workflow & Process Analyst
+**Greenhouse** · coursera · Sales Strategy & Operations
+📍 United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/coursera/jobs/6266564004)
+🕐 Updated: 2026-11-29T20:36:15-05:00 | ID: 6266564004
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-11-29T20:34:45-05:00 | ID: 8395112
+
+## ATS Summary
+- **Greenhouse**: 0 new, 15847 fetched, 70 updated, 73 cap-skipped, 0 alerts
+- **Lever**: 0 new, 30 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 77 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 15954 fetched, 70 updated, 73 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-11-30 00:35 UTC
 
 ### Greenhouse

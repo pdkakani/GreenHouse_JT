@@ -13120,7 +13120,7 @@
     "alerted": true
   },
   "greenhouse:klaviyo:7597868003": {
-    "updated_at": "2026-11-28T03:31:46-05:00",
+    "updated_at": "2026-11-30T03:01:48-05:00",
     "title": "Senior Software Engineer - Profiles, Lists and Segments",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -15880,7 +15880,7 @@
     "alerted": true
   },
   "greenhouse:gusto:7654934": {
-    "updated_at": "2026-11-18T13:37:01-05:00",
+    "updated_at": "2026-11-30T03:01:52-05:00",
     "title": "Senior Staff Software Engineer, Money Group",
     "company": "gusto",
     "ats": "greenhouse",
@@ -77768,7 +77768,7 @@
     "alerted": false
   },
   "greenhouse:toast:7791886": {
-    "updated_at": "2026-11-19T02:44:59-05:00",
+    "updated_at": "2026-11-30T02:11:15-05:00",
     "title": "Staff Software Engineer, Android",
     "company": "toast",
     "ats": "greenhouse",
@@ -189344,7 +189344,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7695230003": {
-    "updated_at": "2026-11-28T03:31:48-05:00",
+    "updated_at": "2026-11-30T03:01:53-05:00",
     "title": "Senior Software Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -212520,7 +212520,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7777369003": {
-    "updated_at": "2026-11-28T03:31:50-05:00",
+    "updated_at": "2026-11-30T03:01:56-05:00",
     "title": "Senior Software Engineer - Infrastructure Security",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -217008,7 +217008,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7780009003": {
-    "updated_at": "2026-11-28T03:31:52-05:00",
+    "updated_at": "2026-11-30T03:01:58-05:00",
     "title": "Senior Software Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -219184,7 +219184,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7783904003": {
-    "updated_at": "2026-11-28T03:31:51-05:00",
+    "updated_at": "2026-11-30T03:01:57-05:00",
     "title": "Senior Software Engineer, Platform Engineering",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -235592,7 +235592,7 @@
     "alerted": true
   },
   "greenhouse:klaviyo:7792539003": {
-    "updated_at": "2026-11-20T16:21:21-05:00",
+    "updated_at": "2026-11-30T03:01:59-05:00",
     "title": "Software Engineer II (Mobile Developer - Android/Kotlin) - Remote",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -250792,7 +250792,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8056276": {
-    "updated_at": "2026-11-23T16:21:16-05:00",
+    "updated_at": "2026-11-30T03:27:31-05:00",
     "title": "Senior Software Engineer, Identity",
     "company": "twilio",
     "ats": "greenhouse",
@@ -252144,7 +252144,7 @@
     "alerted": false
   },
   "greenhouse:bitgo:7429337002": {
-    "updated_at": "2026-11-28T09:51:49-05:00",
+    "updated_at": "2026-11-30T00:53:13-05:00",
     "title": "Technical Support Engineer - AMER",
     "company": "bitgo",
     "ats": "greenhouse",
@@ -266336,7 +266336,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8044650": {
-    "updated_at": "2026-11-18T18:29:53-05:00",
+    "updated_at": "2026-11-30T03:27:06-05:00",
     "title": "Senior Analytics Engineer",
     "company": "twilio",
     "ats": "greenhouse",
@@ -291232,7 +291232,7 @@
     "alerted": true
   },
   "greenhouse:cloudflare:8121020": {
-    "updated_at": "2026-11-09T19:03:42-05:00",
+    "updated_at": "2026-11-30T02:00:55-05:00",
     "title": "Senior Named Account Executive (Majors), Sydney",
     "company": "cloudflare",
     "ats": "greenhouse",
@@ -325424,8 +325424,8 @@
     "alerted": false
   },
   "greenhouse:mongodb:8176521": {
-    "updated_at": "2026-11-05T05:24:25-05:00",
-    "title": "Enterprise Account Executive, Growth (State Ministries)",
+    "updated_at": "2026-11-30T00:09:40-05:00",
+    "title": "Enterprise Account Executive, Growth (Central Ministries)",
     "company": "mongodb",
     "ats": "greenhouse",
     "source_slug": "mongodb",
@@ -342312,7 +342312,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7986459003": {
-    "updated_at": "2026-11-28T03:31:55-05:00",
+    "updated_at": "2026-11-30T03:02:16-05:00",
     "title": "Senior Software Engineer - Identity and Access Management",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -345560,7 +345560,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8205254": {
-    "updated_at": "2026-11-20T10:50:04-05:00",
+    "updated_at": "2026-11-30T02:37:37-05:00",
     "title": "Digital Sales Representative - Activate",
     "company": "twilio",
     "ats": "greenhouse",
@@ -346128,7 +346128,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8208337": {
-    "updated_at": "2026-11-17T16:23:25-05:00",
+    "updated_at": "2026-11-30T03:26:24-05:00",
     "title": "Principal Executive Communications Manager, Chief Product & Technology Officer",
     "company": "twilio",
     "ats": "greenhouse",
@@ -351040,8 +351040,8 @@
     "alerted": true
   },
   "greenhouse:samsara:8148638": {
-    "updated_at": "2026-11-23T23:02:01-05:00",
-    "title": "Manager II, Software Engineering, Infrastructure",
+    "updated_at": "2026-11-30T02:29:38-05:00",
+    "title": "Senior Manager, Software Engineering, Infrastructure",
     "company": "samsara",
     "ats": "greenhouse",
     "source_slug": "samsara",
@@ -352856,8 +352856,8 @@
     "alerted": false
   },
   "greenhouse:samsara:8221852": {
-    "updated_at": "2026-11-23T23:02:27-05:00",
-    "title": "Manager II, Software Engineering, Infrastructure",
+    "updated_at": "2026-11-30T02:28:53-05:00",
+    "title": "Senior Manager, Software Engineering, Infrastructure",
     "company": "samsara",
     "ats": "greenhouse",
     "source_slug": "samsara",
@@ -360832,7 +360832,7 @@
     "alerted": false
   },
   "greenhouse:gusto:8192093": {
-    "updated_at": "2026-11-23T12:22:45-05:00",
+    "updated_at": "2026-11-30T03:02:23-05:00",
     "title": "Staff Product Mobile Engineer, Business Money",
     "company": "gusto",
     "ats": "greenhouse",
@@ -366368,7 +366368,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8240288": {
-    "updated_at": "2026-11-27T10:27:52-05:00",
+    "updated_at": "2026-11-30T03:26:28-05:00",
     "title": "Staff Software Engineer (L4)",
     "company": "twilio",
     "ats": "greenhouse",
@@ -372136,7 +372136,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8236862": {
-    "updated_at": "2026-11-18T18:25:00-05:00",
+    "updated_at": "2026-11-30T03:26:02-05:00",
     "title": "Principal Product Manager",
     "company": "twilio",
     "ats": "greenhouse",
@@ -373328,7 +373328,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8010402003": {
-    "updated_at": "2026-11-20T16:21:21-05:00",
+    "updated_at": "2026-11-30T03:02:21-05:00",
     "title": "Account Executive - Commercial",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -374496,7 +374496,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8256114": {
-    "updated_at": "2026-11-17T16:23:25-05:00",
+    "updated_at": "2026-11-30T03:25:54-05:00",
     "title": "Senior Financial Manager, Partnerships",
     "company": "twilio",
     "ats": "greenhouse",
@@ -375384,7 +375384,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8067027": {
-    "updated_at": "2026-11-20T09:02:58-05:00",
+    "updated_at": "2026-11-30T03:27:14-05:00",
     "title": "Staff Mobile Software Engineer (P4)",
     "company": "twilio",
     "ats": "greenhouse",
@@ -380408,7 +380408,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8258593": {
-    "updated_at": "2026-11-27T10:28:23-05:00",
+    "updated_at": "2026-11-30T03:26:41-05:00",
     "title": "Staff Machine Learning Engineer (L4)",
     "company": "twilio",
     "ats": "greenhouse",
@@ -382760,7 +382760,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8266975": {
-    "updated_at": "2026-11-20T08:56:52-05:00",
+    "updated_at": "2026-11-30T03:25:29-05:00",
     "title": "Developer Success Engineer, P2",
     "company": "twilio",
     "ats": "greenhouse",
@@ -385496,7 +385496,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8261705": {
-    "updated_at": "2026-11-17T16:23:25-05:00",
+    "updated_at": "2026-11-30T02:37:20-05:00",
     "title": "Strategic Account Executive 4 - Regverts",
     "company": "twilio",
     "ats": "greenhouse",
@@ -395368,7 +395368,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8012938003": {
-    "updated_at": "2026-11-28T03:31:58-05:00",
+    "updated_at": "2026-11-30T03:02:22-05:00",
     "title": "Senior Software Engineer - Data Automation",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -398224,7 +398224,7 @@
     "alerted": false
   },
   "greenhouse:coursera:6222291004": {
-    "updated_at": "2026-10-28T12:01:15-04:00",
+    "updated_at": "2026-11-30T02:23:06-05:00",
     "title": "Senior Sales & Solutions Engineer",
     "company": "coursera",
     "ats": "greenhouse",
@@ -402328,7 +402328,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8035953003": {
-    "updated_at": "2026-11-28T03:31:58-05:00",
+    "updated_at": "2026-11-30T03:02:29-05:00",
     "title": "Senior Machine Learning Platform Engineer",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -402720,7 +402720,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8249615": {
-    "updated_at": "2026-11-17T16:23:25-05:00",
+    "updated_at": "2026-11-30T02:37:44-05:00",
     "title": "Account Executive 4",
     "company": "twilio",
     "ats": "greenhouse",
@@ -404336,7 +404336,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8258589": {
-    "updated_at": "2026-11-27T10:28:17-05:00",
+    "updated_at": "2026-11-30T03:26:39-05:00",
     "title": "Staff Machine Learning Engineer",
     "company": "twilio",
     "ats": "greenhouse",
@@ -405776,7 +405776,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8319160": {
-    "updated_at": "2026-11-17T16:23:26-05:00",
+    "updated_at": "2026-11-30T03:24:13-05:00",
     "title": "Staff, Product Manager - Identity",
     "company": "twilio",
     "ats": "greenhouse",
@@ -407208,7 +407208,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8258581": {
-    "updated_at": "2026-11-27T10:27:11-05:00",
+    "updated_at": "2026-11-30T03:25:52-05:00",
     "title": "Staff Machine Learning Engineer",
     "company": "twilio",
     "ats": "greenhouse",
@@ -409528,7 +409528,7 @@
     "alerted": false
   },
   "greenhouse:flexport:8330095": {
-    "updated_at": "2026-11-18T11:54:16-05:00",
+    "updated_at": "2026-11-30T02:33:17-05:00",
     "title": "Ocean Planning Associate",
     "company": "flexport",
     "ats": "greenhouse",
@@ -411392,7 +411392,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8240487": {
-    "updated_at": "2026-11-23T03:58:24-05:00",
+    "updated_at": "2026-11-30T03:26:25-05:00",
     "title": "Machine Learning Engineer 2",
     "company": "twilio",
     "ats": "greenhouse",
@@ -412128,7 +412128,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8327434": {
-    "updated_at": "2026-11-17T16:23:26-05:00",
+    "updated_at": "2026-11-30T03:24:33-05:00",
     "title": "Senior Account Executive",
     "company": "twilio",
     "ats": "greenhouse",
@@ -418216,7 +418216,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8327942": {
-    "updated_at": "2026-11-23T13:42:15-05:00",
+    "updated_at": "2026-11-30T02:36:27-05:00",
     "title": "Digital Sales Representative - Expansion",
     "company": "twilio",
     "ats": "greenhouse",
@@ -418752,7 +418752,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8347887": {
-    "updated_at": "2026-11-20T11:51:47-05:00",
+    "updated_at": "2026-11-30T02:36:53-05:00",
     "title": "Sales Development Representative",
     "company": "twilio",
     "ats": "greenhouse",
@@ -422392,7 +422392,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8350197": {
-    "updated_at": "2026-11-17T16:23:26-05:00",
+    "updated_at": "2026-11-30T02:48:15-05:00",
     "title": "Staff, Technical Account Manager",
     "company": "twilio",
     "ats": "greenhouse",
@@ -430432,8 +430432,8 @@
     "alerted": false
   },
   "greenhouse:databricks:8929593002": {
-    "updated_at": "2026-11-19T16:47:39-05:00",
-    "title": "Solutions Architect - Public Sector",
+    "updated_at": "2026-11-30T03:17:36-05:00",
+    "title": "Solutions Architect (Pre-sales) - Public Sector",
     "company": "databricks",
     "ats": "greenhouse",
     "source_slug": "databricks",
@@ -430472,8 +430472,8 @@
     "alerted": false
   },
   "greenhouse:databricks:8929603002": {
-    "updated_at": "2026-11-19T16:47:39-05:00",
-    "title": "Sr. Solutions Engineer - Hunter (New Logo)",
+    "updated_at": "2026-11-30T03:42:00-05:00",
+    "title": "Sr. Solutions Engineer (Pre-sales) - Hunter (New Logo)",
     "company": "databricks",
     "ats": "greenhouse",
     "source_slug": "databricks",
@@ -434544,7 +434544,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8316035": {
-    "updated_at": "2026-11-18T21:54:14-05:00",
+    "updated_at": "2026-11-30T03:24:16-05:00",
     "title": "Architect",
     "company": "twilio",
     "ats": "greenhouse",
@@ -435304,7 +435304,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8366792": {
-    "updated_at": "2026-11-27T10:23:46-05:00",
+    "updated_at": "2026-11-30T02:47:36-05:00",
     "title": "Personalized Support Manager",
     "company": "twilio",
     "ats": "greenhouse",
@@ -435552,7 +435552,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8373065": {
-    "updated_at": "2026-11-17T16:23:27-05:00",
+    "updated_at": "2026-11-30T03:22:14-05:00",
     "title": "Principal, Product Learning & Development",
     "company": "twilio",
     "ats": "greenhouse",
@@ -436352,7 +436352,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8199437003": {
-    "updated_at": "2026-11-20T16:21:21-05:00",
+    "updated_at": "2026-11-30T03:02:38-05:00",
     "title": "Software Engineer II - Flows Experience",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -436920,7 +436920,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8310632": {
-    "updated_at": "2026-11-18T18:41:30-05:00",
+    "updated_at": "2026-11-30T03:24:39-05:00",
     "title": "Staff Product Designer",
     "company": "twilio",
     "ats": "greenhouse",
@@ -439192,7 +439192,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8386024": {
-    "updated_at": "2026-11-17T16:23:27-05:00",
+    "updated_at": "2026-11-30T03:22:44-05:00",
     "title": "Principal, Product Manager ( L5)",
     "company": "twilio",
     "ats": "greenhouse",
@@ -440032,7 +440032,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8356811": {
-    "updated_at": "2026-11-23T11:02:13-05:00",
+    "updated_at": "2026-11-30T02:36:56-05:00",
     "title": "Strategic Account Executive 4",
     "company": "twilio",
     "ats": "greenhouse",
@@ -440504,7 +440504,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8382746": {
-    "updated_at": "2026-11-29T18:47:14-05:00",
+    "updated_at": "2026-11-29T22:17:25-05:00",
     "title": "Senior Sales Engineer, France",
     "company": "samsara",
     "ats": "greenhouse",
@@ -440688,7 +440688,7 @@
     "alerted": false
   },
   "greenhouse:gusto:8168064": {
-    "updated_at": "2026-11-23T12:22:19-05:00",
+    "updated_at": "2026-11-30T03:02:03-05:00",
     "title": "Staff Product Software Engineer, Consumer Money",
     "company": "gusto",
     "ats": "greenhouse",
@@ -441448,7 +441448,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8131089": {
-    "updated_at": "2026-11-24T12:46:31-05:00",
+    "updated_at": "2026-11-30T03:27:16-05:00",
     "title": "Software Engineer, (P2)",
     "company": "twilio",
     "ats": "greenhouse",
@@ -442040,7 +442040,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8385881": {
-    "updated_at": "2026-11-27T10:23:12-05:00",
+    "updated_at": "2026-11-30T02:47:12-05:00",
     "title": "Staff, Technical Account Manager",
     "company": "twilio",
     "ats": "greenhouse",
@@ -442312,7 +442312,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8393928": {
-    "updated_at": "2026-11-17T16:23:27-05:00",
+    "updated_at": "2026-11-30T03:22:21-05:00",
     "title": "Staff Product Manager",
     "company": "twilio",
     "ats": "greenhouse",
@@ -444064,7 +444064,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8393931": {
-    "updated_at": "2026-11-20T12:36:47-05:00",
+    "updated_at": "2026-11-30T03:22:29-05:00",
     "title": "Staff, Fullstack Software Engineer (P4)",
     "company": "twilio",
     "ats": "greenhouse",
@@ -445016,7 +445016,7 @@
     "alerted": false
   },
   "greenhouse:dropbox:8394046": {
-    "updated_at": "2026-11-25T14:08:25-05:00",
+    "updated_at": "2026-11-30T03:00:44-05:00",
     "title": "Infrastructure Software Engineer, Orchestration",
     "company": "dropbox",
     "ats": "greenhouse",
@@ -448368,7 +448368,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8384556": {
-    "updated_at": "2026-11-19T14:45:12-05:00",
+    "updated_at": "2026-11-30T02:47:32-05:00",
     "title": "Staff Technical Account Manager",
     "company": "twilio",
     "ats": "greenhouse",
@@ -449336,8 +449336,8 @@
     "alerted": false
   },
   "greenhouse:fireblocks:4730800006": {
-    "updated_at": "2026-11-20T04:01:04-05:00",
-    "title": "Frontline Support Team Lead",
+    "updated_at": "2026-11-30T00:09:54-05:00",
+    "title": "Technical Support Team Lead",
     "company": "fireblocks",
     "ats": "greenhouse",
     "source_slug": "fireblocks",
@@ -449832,7 +449832,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8405805": {
-    "updated_at": "2026-11-20T14:23:22-05:00",
+    "updated_at": "2026-11-30T03:23:32-05:00",
     "title": "Senior Engineer, Security Automation",
     "company": "twilio",
     "ats": "greenhouse",
@@ -449840,7 +449840,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8405813": {
-    "updated_at": "2026-11-20T14:22:00-05:00",
+    "updated_at": "2026-11-30T03:23:36-05:00",
     "title": "Principal Engineer, Cloud Security",
     "company": "twilio",
     "ats": "greenhouse",
@@ -450760,7 +450760,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8405824": {
-    "updated_at": "2026-11-20T11:34:15-05:00",
+    "updated_at": "2026-11-30T02:37:16-05:00",
     "title": "Strategic Account Executive",
     "company": "twilio",
     "ats": "greenhouse",
@@ -453216,7 +453216,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8410798": {
-    "updated_at": "2026-11-23T16:12:02-05:00",
+    "updated_at": "2026-11-30T02:36:59-05:00",
     "title": "Strategic Account Executive 4",
     "company": "twilio",
     "ats": "greenhouse",
@@ -453240,7 +453240,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8407078": {
-    "updated_at": "2026-11-23T16:08:12-05:00",
+    "updated_at": "2026-11-30T02:36:47-05:00",
     "title": "Strategic Account Executive",
     "company": "twilio",
     "ats": "greenhouse",
@@ -455824,7 +455824,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8395112": {
-    "updated_at": "2026-11-29T19:19:13-05:00",
+    "updated_at": "2026-11-29T20:34:45-05:00",
     "title": "Core Account Executive - France",
     "company": "samsara",
     "ats": "greenhouse",
@@ -456352,7 +456352,7 @@
     "alerted": false
   },
   "greenhouse:coursera:6266564004": {
-    "updated_at": "2026-11-24T16:52:23-05:00",
+    "updated_at": "2026-11-29T20:36:15-05:00",
     "title": "Senior GTM Workflow & Process Analyst",
     "company": "coursera",
     "ats": "greenhouse",
@@ -456528,7 +456528,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8411651": {
-    "updated_at": "2026-11-24T15:05:17-05:00",
+    "updated_at": "2026-11-30T02:36:50-05:00",
     "title": "Account Executive",
     "company": "twilio",
     "ats": "greenhouse",
@@ -457640,7 +457640,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8215593003": {
-    "updated_at": "2026-11-28T03:32:03-05:00",
+    "updated_at": "2026-11-30T03:02:45-05:00",
     "title": "Senior Software Engineer, Applied AI",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -459160,7 +459160,7 @@
     "alerted": false
   },
   "greenhouse:twilio:8393933": {
-    "updated_at": "2026-11-27T10:23:26-05:00",
+    "updated_at": "2026-11-30T03:22:35-05:00",
     "title": "Staff Data Engineer",
     "company": "twilio",
     "ats": "greenhouse",
@@ -459760,8 +459760,8 @@
     "alerted": false
   },
   "greenhouse:purestorage:8382361": {
-    "updated_at": "2026-11-27T01:24:37-05:00",
-    "title": "System Engineer, Brisbane",
+    "updated_at": "2026-11-29T22:28:10-05:00",
+    "title": "System Engineer",
     "company": "purestorage",
     "ats": "greenhouse",
     "source_slug": "purestorage",
@@ -460208,7 +460208,7 @@
     "alerted": false
   },
   "greenhouse:spacex:8946031002": {
-    "updated_at": "2026-11-29T17:32:20-05:00",
+    "updated_at": "2026-11-29T22:18:34-05:00",
     "title": "AI Deployment Manager",
     "company": "spacex",
     "ats": "greenhouse",
@@ -460254,5 +460254,589 @@
     "ats": "greenhouse",
     "source_slug": "spacex",
     "alerted": true
+  },
+  "greenhouse:databricks:8937336002": {
+    "updated_at": "2026-11-30T03:31:22-05:00",
+    "title": "Solutions Architect (Pre-sales) - Kansai Region",
+    "company": "databricks",
+    "ats": "greenhouse",
+    "source_slug": "databricks",
+    "alerted": false
+  },
+  "greenhouse:databricks:8937342002": {
+    "updated_at": "2026-11-30T03:30:50-05:00",
+    "title": "Solutions Architect (Pre-sales) -  FSI (Financial Services Industry)",
+    "company": "databricks",
+    "ats": "greenhouse",
+    "source_slug": "databricks",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8351615": {
+    "updated_at": "2026-11-30T02:46:41-05:00",
+    "title": "Senior Quality Assurance Engineer -Salesforce + CPQ",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8351613": {
+    "updated_at": "2026-11-30T02:43:34-05:00",
+    "title": "Senior Quality Assurance Engineer -Salesforce + CPQ",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8398553": {
+    "updated_at": "2026-11-30T02:40:43-05:00",
+    "title": "Senior Quality Assurance Engineer -Salesforce + CPQ",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8398543": {
+    "updated_at": "2026-11-30T02:39:01-05:00",
+    "title": "Senior Quality Assurance Engineer-Zuora",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:adyen:8284254": {
+    "updated_at": "2026-11-30T02:26:34-05:00",
+    "title": "Enterprise Account Manager",
+    "company": "adyen",
+    "ats": "greenhouse",
+    "source_slug": "adyen",
+    "alerted": false
+  },
+  "greenhouse:stripe:8364864": {
+    "updated_at": "2026-11-30T02:11:44-05:00",
+    "title": "Legal Entity Controller",
+    "company": "stripe",
+    "ats": "greenhouse",
+    "source_slug": "stripe",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8428681": {
+    "updated_at": "2026-11-30T01:58:10-05:00",
+    "title": "Member of Technical Staff - Flash Blade (AI Infra/Systems)",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:flexport:8419892": {
+    "updated_at": "2026-11-30T01:53:56-05:00",
+    "title": "Vendor Procurement Manager",
+    "company": "flexport",
+    "ats": "greenhouse",
+    "source_slug": "flexport",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8418655": {
+    "updated_at": "2026-11-30T01:29:10-05:00",
+    "title": "Returns Specialist",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:newrelic:5395056008": {
+    "updated_at": "2026-11-30T00:57:04-05:00",
+    "title": "Software Engineer 2",
+    "company": "newrelic",
+    "ats": "greenhouse",
+    "source_slug": "newrelic",
+    "alerted": false
+  },
+  "greenhouse:databricks:8811715002": {
+    "updated_at": "2026-11-30T00:40:52-05:00",
+    "title": "Senior Staff Security Assurance Engineer - Public Sector",
+    "company": "databricks",
+    "ats": "greenhouse",
+    "source_slug": "databricks",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8358838": {
+    "updated_at": "2026-11-30T00:30:02-05:00",
+    "title": "Buyer",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:purestorage:8420484": {
+    "updated_at": "2026-11-30T00:09:18-05:00",
+    "title": "Senior Partner Technical Manager (Japanese speaking)",
+    "company": "purestorage",
+    "ats": "greenhouse",
+    "source_slug": "purestorage",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946440002": {
+    "updated_at": "2026-11-30T00:06:28-05:00",
+    "title": "Strategic Account Executive, SLED",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946475002": {
+    "updated_at": "2026-11-30T00:06:04-05:00",
+    "title": "Strategic Account Executive, Life Sciences",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946436002": {
+    "updated_at": "2026-11-30T00:04:04-05:00",
+    "title": "Strategic Account Executive, Federal Sales \u2014 Civilian",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8934392002": {
+    "updated_at": "2026-11-30T00:02:24-05:00",
+    "title": "Strategic Account Executive, Federal Sales",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946057002": {
+    "updated_at": "2026-11-30T00:01:04-05:00",
+    "title": "Sr. Motion Designer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946055002": {
+    "updated_at": "2026-11-30T00:00:05-05:00",
+    "title": "Sr. Brand Designer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946470002": {
+    "updated_at": "2026-11-29T23:59:06-05:00",
+    "title": "Solutions Strategy & Operations Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946452002": {
+    "updated_at": "2026-11-29T23:57:50-05:00",
+    "title": "Sales Development Representative - San Francisco",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946449002": {
+    "updated_at": "2026-11-29T23:57:18-05:00",
+    "title": "Sales Development Representative - New York",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946466002": {
+    "updated_at": "2026-11-29T23:55:37-05:00",
+    "title": "Regional Director, Strategic Enterprise",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8950839002": {
+    "updated_at": "2026-11-29T23:53:16-05:00",
+    "title": "Field Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946116002": {
+    "updated_at": "2026-11-29T23:53:15-05:00",
+    "title": "Field Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:payoneer:8428284": {
+    "updated_at": "2026-11-29T23:52:47-05:00",
+    "title": "Business Development Manager, APAC",
+    "company": "payoneer",
+    "ats": "greenhouse",
+    "source_slug": "payoneer",
+    "alerted": false
+  },
+  "greenhouse:payoneer:8428283": {
+    "updated_at": "2026-11-29T23:52:12-05:00",
+    "title": "Business Development Manager, APAC",
+    "company": "payoneer",
+    "ats": "greenhouse",
+    "source_slug": "payoneer",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946133002": {
+    "updated_at": "2026-11-29T23:50:04-05:00",
+    "title": "Regional Director, Field Engineering",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8934421002": {
+    "updated_at": "2026-11-29T23:47:04-05:00",
+    "title": "Regional Director, Geo Enterprise",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946277002": {
+    "updated_at": "2026-11-29T23:45:19-05:00",
+    "title": "Community Operations Lead",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946158002": {
+    "updated_at": "2026-11-29T23:43:04-05:00",
+    "title": "Regional Director, Forward Deployed Engineering - Public Sector",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946041002": {
+    "updated_at": "2026-11-29T23:41:17-05:00",
+    "title": "Regional Director, AI Deployment",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946294002": {
+    "updated_at": "2026-11-29T23:39:21-05:00",
+    "title": "Product Marketing Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8957527002": {
+    "updated_at": "2026-11-29T23:38:23-05:00",
+    "title": "Product Education Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946530002": {
+    "updated_at": "2026-11-29T23:38:22-05:00",
+    "title": "Product Education Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946292002": {
+    "updated_at": "2026-11-29T23:36:22-05:00",
+    "title": "Performance Marketing Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946290002": {
+    "updated_at": "2026-11-29T23:35:05-05:00",
+    "title": "Lifecycle Growth Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946288002": {
+    "updated_at": "2026-11-29T23:34:04-05:00",
+    "title": "Integrated Campaigns Manager, AMER",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946286002": {
+    "updated_at": "2026-11-29T23:33:04-05:00",
+    "title": "Head of Americas Field Marketing",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8953492002": {
+    "updated_at": "2026-11-29T23:33:04-05:00",
+    "title": "Head of Americas Field Marketing",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946127002": {
+    "updated_at": "2026-11-29T23:20:46-05:00",
+    "title": "Field Engineer - Healthcare",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8961512002": {
+    "updated_at": "2026-11-29T23:20:11-05:00",
+    "title": "Field Engineer, Geo-Enterprise",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8961510002": {
+    "updated_at": "2026-11-29T23:20:10-05:00",
+    "title": "Field Engineer, Geo-Enterprise",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8954905002": {
+    "updated_at": "2026-11-29T23:16:47-05:00",
+    "title": "GTM Applications Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946160002": {
+    "updated_at": "2026-11-29T23:16:45-05:00",
+    "title": "GTM Applications Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8952322002": {
+    "updated_at": "2026-11-29T23:15:20-05:00",
+    "title": "Forward Deployed Strategist",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946152002": {
+    "updated_at": "2026-11-29T23:15:18-05:00",
+    "title": "Forward Deployed Strategist",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946129002": {
+    "updated_at": "2026-11-29T23:14:08-05:00",
+    "title": "Field Engineer, Life Sciences",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8957186002": {
+    "updated_at": "2026-11-29T23:09:45-05:00",
+    "title": "Forward Deployed Engineer - Public Sector",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8953004002": {
+    "updated_at": "2026-11-29T23:08:18-05:00",
+    "title": "Forward Deployed Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8953001002": {
+    "updated_at": "2026-11-29T23:08:15-05:00",
+    "title": "Forward Deployed Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946141002": {
+    "updated_at": "2026-11-29T23:08:13-05:00",
+    "title": "Forward Deployed Engineer",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946281002": {
+    "updated_at": "2026-11-29T23:07:04-05:00",
+    "title": "Field Marketing Manager, Healthcare / SLED",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946131002": {
+    "updated_at": "2026-11-29T23:04:05-05:00",
+    "title": "Field Engineer, Public Sector",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946053002": {
+    "updated_at": "2026-11-29T22:49:05-05:00",
+    "title": "Deal Desk Analyst - Americas",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946468002": {
+    "updated_at": "2026-11-29T22:48:04-05:00",
+    "title": "Customer Success Strategy & Operations Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946279002": {
+    "updated_at": "2026-11-29T22:46:48-05:00",
+    "title": "Creator Campaign Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946275002": {
+    "updated_at": "2026-11-29T22:45:07-05:00",
+    "title": "Brand Paid Media Manager",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:elastic:8412060": {
+    "updated_at": "2026-11-29T22:38:23-05:00",
+    "title": "Senior Software Engineer - Builder Experience - Platform Engineering Productivity",
+    "company": "elastic",
+    "ats": "greenhouse",
+    "source_slug": "elastic",
+    "alerted": false
+  },
+  "greenhouse:spacex:8934411002": {
+    "updated_at": "2026-11-29T22:28:32-05:00",
+    "title": "Account Executive, Geo Enterprise",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8934409002": {
+    "updated_at": "2026-11-29T22:27:10-05:00",
+    "title": "Account Executive, Geo Enterprise",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8931482002": {
+    "updated_at": "2026-11-29T22:26:10-05:00",
+    "title": "Account Executive, Commercial Expansion",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:spacex:8946043002": {
+    "updated_at": "2026-11-29T22:25:07-05:00",
+    "title": "Account Executive, Commercial",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
+    "alerted": false
+  },
+  "greenhouse:verkada:4140280007": {
+    "updated_at": "2026-11-29T22:06:52-05:00",
+    "title": "Account Executive\u3000\uff08TOKYO)",
+    "company": "verkada",
+    "ats": "greenhouse",
+    "source_slug": "verkada",
+    "alerted": false
+  },
+  "greenhouse:cloudflare:8414617": {
+    "updated_at": "2026-11-29T21:12:29-05:00",
+    "title": "Revenue Account",
+    "company": "cloudflare",
+    "ats": "greenhouse",
+    "source_slug": "cloudflare",
+    "alerted": false
+  },
+  "greenhouse:cloudflare:8392327": {
+    "updated_at": "2026-11-29T20:47:47-05:00",
+    "title": "Enterprise Account Executive, Vietnam",
+    "company": "cloudflare",
+    "ats": "greenhouse",
+    "source_slug": "cloudflare",
+    "alerted": false
+  },
+  "greenhouse:cloudflare:8392326": {
+    "updated_at": "2026-11-29T20:47:45-05:00",
+    "title": "Named Account Executive, Vietnam",
+    "company": "cloudflare",
+    "ats": "greenhouse",
+    "source_slug": "cloudflare",
+    "alerted": false
+  },
+  "greenhouse:payoneer:8427392": {
+    "updated_at": "2026-11-29T20:42:05-05:00",
+    "title": "Business Development Manager, APAC",
+    "company": "payoneer",
+    "ats": "greenhouse",
+    "source_slug": "payoneer",
+    "alerted": false
+  },
+  "greenhouse:formlabs:8428188": {
+    "updated_at": "2026-11-29T19:41:31-05:00",
+    "title": "3D Print Production Associate",
+    "company": "formlabs",
+    "ats": "greenhouse",
+    "source_slug": "formlabs",
+    "alerted": false
+  },
+  "greenhouse:cloudflare:8404671": {
+    "updated_at": "2026-11-29T19:18:59-05:00",
+    "title": "Senior Territory Account Executive, Web3",
+    "company": "cloudflare",
+    "ats": "greenhouse",
+    "source_slug": "cloudflare",
+    "alerted": false
+  },
+  "greenhouse:gusto:8394541": {
+    "updated_at": "2026-11-29T18:41:32-05:00",
+    "title": "Senior IT Geek",
+    "company": "gusto",
+    "ats": "greenhouse",
+    "source_slug": "gusto",
+    "alerted": false
   }
 }
