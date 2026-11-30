@@ -1,3 +1,77 @@
+## 📅 Run: 2026-11-30 00:35 UTC
+
+### Greenhouse
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-11-29T19:19:13-05:00 | ID: 8395112
+
+#### 🔄 Account Development Representative II - Toronto
+**Greenhouse** · samsara · Account Development Representative
+📍 Remote - Canada; Remote - Toronto | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8207926?gh_jid=8207926)
+🕐 Updated: 2026-11-29T19:15:00-05:00 | ID: 8207926
+
+#### 🔄 GTM Recruiter (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002)
+🕐 Updated: 2026-11-29T19:13:59-05:00 | ID: 8937106002
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-11-29T18:47:14-05:00 | ID: 8382746
+
+#### 🔄 Manager II, Software Engineering
+**Greenhouse** · samsara · STCE & Maintenance
+📍 San Francisco - SF9 | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8180693?gh_jid=8180693)
+🕐 Updated: 2026-11-29T18:18:07-05:00 | ID: 8180693
+
+#### 🆕 AI Deployment Manager, Scale
+**Greenhouse** · spacex · SI Enterprise Sales · 🎯 75%
+📍 Remote, United States | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8946036002?gh_jid=8946036002)
+🕐 Updated: 2026-11-29T18:08:57-05:00 | ID: 8946036002
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · anthropic · Applied AI
+📍 Munich, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5391016008)
+🕐 Updated: 2026-11-29T18:01:44-05:00 | ID: 5391016008
+
+#### 🔄 Engineering Manager, Object Storage Control Plane
+**Greenhouse** · coreweave · Technology
+📍 Livingston, NJ / New York, NY / Sunnyvale, CA / Bellevue, WA | 🔗 [Apply Here](https://coreweave.com/careers/job?4729315006&board=coreweave&gh_jid=4729315006)
+🕐 Updated: 2026-11-29T17:40:49-05:00 | ID: 4729315006
+
+#### 🔄 Engineering Manager, Object Storage (Caching)
+**Greenhouse** · coreweave · Technology
+📍 Livingston, NJ / New York, NY | 🔗 [Apply Here](https://coreweave.com/careers/job?4732097006&board=coreweave&gh_jid=4732097006)
+🕐 Updated: 2026-11-29T17:40:19-05:00 | ID: 4732097006
+
+#### 🔄 Senior Solutions Architect (Thai Speaking)
+**Greenhouse** · mongodb · Solutions Architecture, APAC
+📍 Singapore | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8152623)
+🕐 Updated: 2026-11-29T17:22:01-05:00 | ID: 8152623
+
+#### 🔄 Enablement Consultant
+**Greenhouse** · samsara · Customer Success
+📍 Remote - Mexico | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8231364?gh_jid=8231364)
+🕐 Updated: 2026-11-29T16:45:00-05:00 | ID: 8231364
+
+#### 🔄 Area Lead, Data Center Security Operations (NORAM - North East)
+**Greenhouse** · anthropic · Security
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5491501008)
+🕐 Updated: 2026-11-29T14:25:09-05:00 | ID: 5491501008
+
+## ATS Summary
+- **Greenhouse**: 1 new, 15807 fetched, 11 updated, 5 cap-skipped, 1 alerts
+- **Lever**: 0 new, 30 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 79 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 1 new, 15916 fetched, 11 updated, 5 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-11-29 18:18 UTC
 
 ### Greenhouse
