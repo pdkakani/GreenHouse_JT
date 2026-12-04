@@ -1,3 +1,6934 @@
+## 📅 Run: 2026-12-04 15:57 UTC
+
+### Greenhouse
+
+#### 🔄 Alliance Partnership Manager
+**Greenhouse** · okta · Regional Alliances & GSI
+📍 Singapore | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8348116?gh_jid=8348116)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8348116
+
+#### 🔄 Director Product Manager - Okta Identity Threat Detection and Response Products
+**Greenhouse** · okta · Product Management
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Toronto, Ontario, Canada; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8157885?gh_jid=8157885)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8157885
+
+#### 🔄 Enterprise Account Executive
+**Greenhouse** · okta · Enterprise Sales
+📍 Texas Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8439439?gh_jid=8439439)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8439439
+
+#### 🔄 Enterprise Account Executive, Delhi
+**Greenhouse** · okta · Enterprise Sales
+📍 New Delhi, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8248830?gh_jid=8248830)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8248830
+
+#### 🔄 Enterprise Regional Sales Manager
+**Greenhouse** · okta · Enterprise Sales
+📍 New Jersey; New York, New York; Pennsylvania | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8346357?gh_jid=8346357)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8346357
+
+#### 🔄 Field Enablement Manager, EMEA
+**Greenhouse** · okta · Sales Enablement-370
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8433252?gh_jid=8433252)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8433252
+
+#### 🔄 Manager, Enterprise Influencer Relations
+**Greenhouse** · okta · Corporate Communication
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8403496?gh_jid=8403496)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8403496
+
+#### 🔄 Partner Services Senior Program Manager
+**Greenhouse** · okta · Partner Success-240
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8347758?gh_jid=8347758)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8347758
+
+#### 🔄 Principal Product Manager, Enterprise AI
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8332523?gh_jid=8332523)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8332523
+
+#### 🔄 Principal Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7781674?gh_jid=7781674)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 7781674
+
+#### 🔄 Principal Software Engineer in Test
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8045905?gh_jid=8045905)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8045905
+
+#### 🔄 Public Sector Enterprise Account Executive, Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8059294?gh_jid=8059294)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8059294
+
+#### 🔄 Senior DevSecOps Engineer, Enterprise Technology
+**Greenhouse** · okta · BT Go To Market Technology-173
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8130056
+
+#### 🔄 Senior Financial Analyst
+**Greenhouse** · okta · FP&A-125
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8438710?gh_jid=8438710)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8438710
+
+#### 🔄 Senior Growth Manager, Free Trial
+**Greenhouse** · okta · Web Marketing
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7544049?gh_jid=7544049)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 7544049
+
+#### 🔄 Senior Product Manager, AI Products (Auth0)
+**Greenhouse** · okta · Product Management
+📍 Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351434?gh_jid=8351434)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8351434
+
+#### 🔄 Senior Product Marketing Specialist, ANZ
+**Greenhouse** · okta · Product Marketing
+📍 Sydney, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8332999?gh_jid=8332999)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8332999
+
+#### 🔄 Senior Site Reliability Engineer
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8260950
+
+#### 🔄 Senior Software Engineer - Advanced Threat Protection
+**Greenhouse** · okta · Security Engineering
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8242443
+
+#### 🔄 Senior Software Engineer (Frontend) - MFA, Assurance, Policies and Hybrid Access
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396674?gh_jid=8396674)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8396674
+
+#### 🔄 Senior Software Engineer - UI Platform
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8021682?gh_jid=8021682)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8021682
+
+#### 🔄 Staff Product Designer
+**Greenhouse** · okta · Product Design & UXR
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351641?gh_jid=8351641)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8351641
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · CIAM Devex
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8345801?gh_jid=8345801)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8345801
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8402072?gh_jid=8402072)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8402072
+
+#### 🔄 Staff Software Engineer - Privileged Access Management (PAM)
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396146?gh_jid=8396146)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8396146
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Strategic Accounts
+📍 Los Angeles, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289582?gh_jid=8289582)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8289582
+
+#### 🔄 Technical Enablement Business Partner
+**Greenhouse** · okta · Sales Enablement-370
+📍 Sydney, New South Wales, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8401378?gh_jid=8401378)
+🕐 Updated: 2026-12-04T10:56:04-05:00 | ID: 8401378
+
+#### 🔄 Account Manager
+**Greenhouse** · flexport · Account Management
+📍 Manchester, England | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8017046)
+🕐 Updated: 2026-12-04T10:54:09-05:00 | ID: 8017046
+
+#### 🔄 Territory Account Executive, SMB - Allentown, PA
+**Greenhouse** · toast · Sales : SMB Field Sales AEs
+📍 Allentown, PA | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=8437988)
+🕐 Updated: 2026-12-04T10:52:00-05:00 | ID: 8437988
+
+#### 🔄 Data Center Technician - Ellendale, ND
+**Greenhouse** · coreweave · Data Center - COR
+📍 Ellendale, ND | 🔗 [Apply Here](https://coreweave.com/careers/job?4579319006&board=coreweave&gh_jid=4579319006)
+🕐 Updated: 2026-12-04T10:45:12-05:00 | ID: 4579319006
+
+#### 🔄 Data Center Technician - Afton, TX
+**Greenhouse** · coreweave · Data Center - COR
+📍 Afton, TX | 🔗 [Apply Here](https://coreweave.com/careers/job?4687824006&board=coreweave&gh_jid=4687824006)
+🕐 Updated: 2026-12-04T10:44:35-05:00 | ID: 4687824006
+
+#### 🔄 AE, Okta & Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 Tokyo, Japan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7992071?gh_jid=7992071)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7992071
+
+#### 🔄 AP & Expenses Projects Analyst
+**Greenhouse** · okta · CAO Org-120
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7626222?gh_jid=7626222)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7626222
+
+#### 🔄 APJ Senior Sales Strategy & Operations Manager
+**Greenhouse** · okta · Business Operations-150
+📍 Singapore | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8433250?gh_jid=8433250)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8433250
+
+#### 🔄 Architect, Finance Technology
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8411574?gh_jid=8411574)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8411574
+
+#### 🔄 Area Sales Director, Corporate Sales- New Accounts (Auth0)
+**Greenhouse** · okta · Corporate Sales
+📍 Chicago, Illinois; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351216?gh_jid=8351216)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8351216
+
+#### 🔄 Area Sales Director, Corporate Sales- New Accounts (Okta)
+**Greenhouse** · okta · Corporate Sales
+📍 Chicago, Illinois; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351226?gh_jid=8351226)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8351226
+
+#### 🔄 Associate Customer Success Manager, APAC
+**Greenhouse** · okta · Customer Success Management
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8352082?gh_jid=8352082)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8352082
+
+#### 🔄 Benefits Operations Specialist
+**Greenhouse** · okta · Employee and Manager Experience
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8354829?gh_jid=8354829)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8354829
+
+#### 🔄 Business Development Representative - Dutch
+**Greenhouse** · okta · Sales Development
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8336713?gh_jid=8336713)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8336713
+
+#### 🔄 Business Development Representative -France
+**Greenhouse** · okta · Sales Development
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8336721?gh_jid=8336721)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8336721
+
+#### 🔄 Category Manager (Technology Sourcing)
+**Greenhouse** · okta · Accounting Operations-121
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8293642?gh_jid=8293642)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8293642
+
+#### 🔄 Category Manager, Technology Sourcing
+**Greenhouse** · okta · Accounting Operations-121
+📍 Bellevue, Washington | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8355916?gh_jid=8355916)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8355916
+
+#### 🔄 Category Manager, Technology Sourcing
+**Greenhouse** · okta · Accounting Operations-121
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8355883?gh_jid=8355883)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8355883
+
+#### 🔄 Commercial Account Executive
+**Greenhouse** · okta · Corporate Sales
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8288466?gh_jid=8288466)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8288466
+
+#### 🔄 Commercial Account Executive
+**Greenhouse** · okta · Corporate Sales
+📍 Melbourne; Sydney, New South Wales, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8287809?gh_jid=8287809)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8287809
+
+#### 🔄 Corporate Account Executive, Okta
+**Greenhouse** · okta · Corporate Sales
+📍 Tokyo | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8420186?gh_jid=8420186)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8420186
+
+#### 🔄 Corporate New Business Account Executive
+**Greenhouse** · okta · Corporate Sales
+📍 Chicago, Illinois; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289745?gh_jid=8289745)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289745
+
+#### 🔄 Customer Acceleration Localization Coordinator
+**Greenhouse** · okta · Customer Acceleration
+📍 Tokyo | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8416402?gh_jid=8416402)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8416402
+
+#### 🔄 Customer Success Manager
+**Greenhouse** · okta · Customer Success Management
+📍 Warsaw, Poland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8317558?gh_jid=8317558)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8317558
+
+#### 🔄 Customer Success Manager (Tokyo)
+**Greenhouse** · okta · Customer Success Management
+📍 Tokyo | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8419201?gh_jid=8419201)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8419201
+
+#### 🔄 Customer Support Strategy & Operations Analyst
+**Greenhouse** · okta · Business Operations-150
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8431562?gh_jid=8431562)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8431562
+
+#### 🔄 Demo Engineering Developer
+**Greenhouse** · okta · SE Leadership & Shared Services-323
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8377182?gh_jid=8377182)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8377182
+
+#### 🔄 Digital Solutions Manager (Recruiting Tech & Learning Platforms)
+**Greenhouse** · okta · Total Rewards
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8267278?gh_jid=8267278)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8267278
+
+#### 🔄 Director, Business Critical and Crises Communications
+**Greenhouse** · okta · Corporate Communication
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8407529?gh_jid=8407529)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8407529
+
+#### 🔄 Director Channel and Alliances - Emerging Markets
+**Greenhouse** · okta · Regional Alliances & GSI-027
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8176095?gh_jid=8176095)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8176095
+
+#### 🔄 Director, Content Strategy & Messaging
+**Greenhouse** · okta · Product Marketing
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8407531?gh_jid=8407531)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8407531
+
+#### 🔄 Director, Product Communications
+**Greenhouse** · okta · Corporate Communication
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7834352?gh_jid=7834352)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7834352
+
+#### 🔄 Director, Product Security, PSIRT
+**Greenhouse** · okta · Sec - Product Security-771
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8383373?gh_jid=8383373)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8383373
+
+#### 🔄 Director, Solutions Engineering, EMEA CEE
+**Greenhouse** · okta · SE Field-321
+📍 Germany | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8176587?gh_jid=8176587)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8176587
+
+#### 🔄 Documentation Tools Manager
+**Greenhouse** · okta · CIAM Customer Support
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8036390?gh_jid=8036390)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8036390
+
+#### 🔄 EMEA Digital Media Manager
+**Greenhouse** · okta · Digital Media
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8090536?gh_jid=8090536)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8090536
+
+#### 🔄 Employee Relations & Compliance Manager
+**Greenhouse** · okta · Employee Relations & Compliance
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8311034?gh_jid=8311034)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8311034
+
+#### 🔄 Engineering Manager
+**Greenhouse** · okta · CIAM Devex
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8395428?gh_jid=8395428)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8395428
+
+#### 🔄 Engineering Manager
+**Greenhouse** · okta · CIAM Devex
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8378013?gh_jid=8378013)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8378013
+
+#### 🔄 Engineering Manager, Governance Intelligence
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8237524?gh_jid=8237524)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8237524
+
+#### 🔄 Engineering Manager, Okta Identity Governance
+**Greenhouse** · okta · SW Eng - Applications
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8107083?gh_jid=8107083)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8107083
+
+#### 🔄 Enterprise Account Executive
+**Greenhouse** · okta · Enterprise Sales
+📍 Tennessee | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8022189?gh_jid=8022189)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8022189
+
+#### 🔄 Enterprise Account Executive
+**Greenhouse** · okta · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8288308?gh_jid=8288308)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8288308
+
+#### 🔄 Enterprise Account Executive, Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 Tokyo, Japan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8269057?gh_jid=8269057)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8269057
+
+#### 🔄 Enterprise Account Executive, Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 New York, New York; Pennsylvania; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8248575?gh_jid=8248575)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8248575
+
+#### 🔄 Enterprise Account Executive, Bengaluru
+**Greenhouse** · okta · Enterprise Sales
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8003027?gh_jid=8003027)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8003027
+
+#### 🔄 Enterprise Account Executive (Large Enterprise), Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 Chicago, Illinois | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8240389?gh_jid=8240389)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8240389
+
+#### 🔄 Enterprise Account Executive, Mumbai
+**Greenhouse** · okta · Enterprise Sales
+📍 Mumbai, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8248800?gh_jid=8248800)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8248800
+
+#### 🔄 Enterprise Account Executive, West
+**Greenhouse** · okta · Enterprise Sales
+📍 California Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8354795?gh_jid=8354795)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8354795
+
+#### 🔄 Executive Assistant
+**Greenhouse** · okta · Web Marketing
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8336985?gh_jid=8336985)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8336985
+
+#### 🔄 Federal Account Executive, FSI
+**Greenhouse** · okta · Public Sector-325
+📍 Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289819?gh_jid=8289819)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289819
+
+#### 🔄 Federal Sales Manager, Intelligence Community
+**Greenhouse** · okta · Public Sector-325
+📍 Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289804?gh_jid=8289804)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289804
+
+#### 🔄 Finance Manager, People and Corp Dev.
+**Greenhouse** · okta · FP&A-125
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8374832?gh_jid=8374832)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8374832
+
+#### 🔄 Finance Manager, Products & Technology
+**Greenhouse** · okta · FP&A-125
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7982838?gh_jid=7982838)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7982838
+
+#### 🔄 Finance Manager, Workplace, Customer Zero, and COO Consolidations
+**Greenhouse** · okta · FP&A-125
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8039368?gh_jid=8039368)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8039368
+
+#### 🔄 Global Paid Search Marketing Manager
+**Greenhouse** · okta · Digital Media
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8099186?gh_jid=8099186)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8099186
+
+#### 🔄 GTM Strategy & Activation - Pre and Post Sales Readiness
+**Greenhouse** · okta · Okta for AI Agents
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8265281?gh_jid=8265281)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8265281
+
+#### 🔄 Head of APJ Deal Desk
+**Greenhouse** · okta · Deal Strategy, Ops & Subs Compliance-123
+📍 Singapore | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8222505?gh_jid=8222505)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8222505
+
+#### 🔄 Health & Safety Program Manager
+**Greenhouse** · okta · Workplace Security Operations-178
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8220226?gh_jid=8220226)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8220226
+
+#### 🔄 ISV Success Manager
+**Greenhouse** · okta · Cloudmaker
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; San Francisco, CA, United States; Washington, District of Columbia, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8139707?gh_jid=8139707)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8139707
+
+#### 🔄 Key Account Director, Japan
+**Greenhouse** · okta · Key Accounts Program (KAP)-765
+📍 Tokyo, Japan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8288478?gh_jid=8288478)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8288478
+
+#### 🔄 Key Account Director, JP
+**Greenhouse** · okta · Key Accounts Program (KAP)-765
+📍 Tokyo, Japan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8288476?gh_jid=8288476)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8288476
+
+#### 🔄 Key Accounts Director
+**Greenhouse** · okta · Key Accounts Program (KAP)-765
+📍 Michigan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8292753?gh_jid=8292753)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8292753
+
+#### 🔄 Large Enterprise Account Executive Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 Germany | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8095974?gh_jid=8095974)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8095974
+
+#### 🔄 Localization Coordinator
+**Greenhouse** · okta · Web Marketing
+📍 Poland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7858260?gh_jid=7858260)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7858260
+
+#### 🔄 Manager, Customer Identity, Security Engineering
+**Greenhouse** · okta · Security Engineering
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8312605?gh_jid=8312605)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8312605
+
+#### 🔄 Manager, Engineering
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8405177?gh_jid=8405177)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8405177
+
+#### 🔄 Manager, Engineering - Identity Threat Protection
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242296?gh_jid=8242296)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242296
+
+#### 🔄 Manager, Field Process & Systems
+**Greenhouse** · okta · Business Operations-150
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8350336?gh_jid=8350336)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8350336
+
+#### 🔄 Manager, Product Design - Okta Research & Development
+**Greenhouse** · okta · Product Design & UXR
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8319247?gh_jid=8319247)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8319247
+
+#### 🔄 Manager, Site Reliability Engineer
+**Greenhouse** · okta · Security Engineering
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8432323
+
+#### 🔄 Manager, Site Reliability Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7247309?gh_jid=7247309)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7247309
+
+#### 🔄 Manager, Site Reliability Engineering (Auth0)
+**Greenhouse** · okta · Tech Ops-610
+📍 New York, New York; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8160475?gh_jid=8160475)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8160475
+
+#### 🔄 Marketing Analytics Manager
+**Greenhouse** · okta · Business Operations-150
+📍 Bellevue, Washington; Chicago, Illinois | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8204938?gh_jid=8204938)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8204938
+
+#### 🔄 Nonprofit GTM Strategy Manager
+**Greenhouse** · okta · Okta for Good
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8284216?gh_jid=8284216)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8284216
+
+#### 🔄 Okta Account Executive- New Business
+**Greenhouse** · okta · Corporate Sales
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289869?gh_jid=8289869)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289869
+
+#### 🔄 Partner Program Manager, APJ
+**Greenhouse** · okta · Partner Success-240
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8245298?gh_jid=8245298)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8245298
+
+#### 🔄 Partner Strategy & Operations Manager - EMEA
+**Greenhouse** · okta · Business Operations-150
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8300291?gh_jid=8300291)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8300291
+
+#### 🔄 Payroll Accountant
+**Greenhouse** · okta · CAO Org-120
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8323989?gh_jid=8323989)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8323989
+
+#### 🔄 People Operations Specialist
+**Greenhouse** · okta · Employee and Manager Experience
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7960157?gh_jid=7960157)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7960157
+
+#### 🔄 People Operations Specialist (Payroll & Compensation )
+**Greenhouse** · okta · Employee and Manager Experience
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8405211?gh_jid=8405211)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8405211
+
+#### 🔄 People Technology Delivery Lead
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8074824?gh_jid=8074824)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8074824
+
+#### 🔄 Physical Security System Program Manager
+**Greenhouse** · okta · Workplace Security Operations-178
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8439442
+
+#### 🔄 Principal Architect, Professional Services R&D
+**Greenhouse** · okta · Professional Services-720
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8056218?gh_jid=8056218)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8056218
+
+#### 🔄 Principal Classified Systems Architect, Okta Federal
+**Greenhouse** · okta · BT Operations-165
+📍 Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7607491?gh_jid=7607491)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7607491
+
+#### 🔄 Principal Customer Success Manager
+**Greenhouse** · okta · Customer Success Management
+📍 Tokyo | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8420184?gh_jid=8420184)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8420184
+
+#### 🔄 Principal Software Engineer
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7696955?gh_jid=7696955)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7696955
+
+#### 🔄 Principal Software Engineer
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7741663
+
+#### 🔄 Principal Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7849955
+
+#### 🔄 Principal Software Engineer
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8071508?gh_jid=8071508)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8071508
+
+#### 🔄 Principal Software Engineer, Applied AI
+**Greenhouse** · okta · Digital Workers
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8282012?gh_jid=8282012)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8282012
+
+#### 🔄 Principal Software Engineer - Backend, Identity Threat Protection
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8358102?gh_jid=8358102)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8358102
+
+#### 🔄 Principal Software Engineer - macOS
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8007078?gh_jid=8007078)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8007078
+
+#### 🔄 Principal Software Engineer - PAM
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8127234?gh_jid=8127234)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8127234
+
+#### 🔄 Principal UI Software Engineer
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8229910?gh_jid=8229910)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8229910
+
+#### 🔄 Product Acceleration Specialist
+**Greenhouse** · okta · Product Acceleration Team-394
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8258402?gh_jid=8258402)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8258402
+
+#### 🔄 Product Marketing Manager, Ecosystem
+**Greenhouse** · okta · Product Marketing
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8407547?gh_jid=8407547)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8407547
+
+#### 🔄 Regional Alliance Manager - Canada
+**Greenhouse** · okta · Regional Alliances & GSI-027
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351037?gh_jid=8351037)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8351037
+
+#### 🔄 Regional Alliance Manager, Enterprise East
+**Greenhouse** · okta · Regional Alliances & GSI-027
+📍 Boston, Massachusetts; New York, New York; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351028?gh_jid=8351028)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8351028
+
+#### 🔄 Regional Sales Manager (Bay Area)
+**Greenhouse** · okta · Enterprise Sales
+📍 California Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8398418?gh_jid=8398418)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8398418
+
+#### 🔄 Regional Sales Manager, Enterprise
+**Greenhouse** · okta · Enterprise Sales
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8178030?gh_jid=8178030)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8178030
+
+#### 🔄 Regional Sales Manager, Enterprise Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 Bellevue, Washington; Los Angeles, California; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8155202?gh_jid=8155202)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8155202
+
+#### 🔄 Regional Sales Manager - Public Sector
+**Greenhouse** · okta · Strategic Accounts
+📍 Brisbane, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8081048?gh_jid=8081048)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8081048
+
+#### 🔄 Regional Sales Manager - Public Sector
+**Greenhouse** · okta · Strategic Accounts
+📍 Sydney, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8095459?gh_jid=8095459)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8095459
+
+#### 🔄 Regional Sales Manager, SLED
+**Greenhouse** · okta · Public Sector-325
+📍 Dallas, Texas | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8189383?gh_jid=8189383)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8189383
+
+#### 🔄 Renewals Strategy and Operations Manager
+**Greenhouse** · okta · Business Operations-150
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8431566?gh_jid=8431566)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8431566
+
+#### 🔄 Sales Development Representative
+**Greenhouse** · okta · Sales Development
+📍 Tokyo, Japan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8302473?gh_jid=8302473)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8302473
+
+#### 🔄 Sales Development Representative - Benelux
+**Greenhouse** · okta · Sales Development
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/6629089?gh_jid=6629089)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 6629089
+
+#### 🔄 Sales Development Representative, French
+**Greenhouse** · okta · Sales Development
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/6841832?gh_jid=6841832)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 6841832
+
+#### 🔄 Sales Development Representative - Join Our Talent Community
+**Greenhouse** · okta · Sales Development
+📍 Sydney, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7936541?gh_jid=7936541)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7936541
+
+#### 🔄 Sales Development Representative, Latin America
+**Greenhouse** · okta · Sales Development
+📍 Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7013739?gh_jid=7013739)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7013739
+
+#### 🔄 Sales Development Representative, Toronto
+**Greenhouse** · okta · Sales Development
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7013721?gh_jid=7013721)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7013721
+
+#### 🔄 Sales Development Representative, West
+**Greenhouse** · okta · Sales Development
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7013572?gh_jid=7013572)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7013572
+
+#### 🔄 Senior AI Analyst, People Digital Solutions
+**Greenhouse** · okta · Total Rewards
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8257554?gh_jid=8257554)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8257554
+
+#### 🔄 Senior Application Development Analyst
+**Greenhouse** · okta · BT Go To Market Technology-173
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8230852?gh_jid=8230852)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8230852
+
+#### 🔄 Senior Corporate Account Executive
+**Greenhouse** · okta · Enterprise Sales
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8367424?gh_jid=8367424)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8367424
+
+#### 🔄 Senior Data Analyst (Auth0)
+**Greenhouse** · okta · Self Service-393
+📍 Chicago, Illinois; New York, New York; Seattle, Washington; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8304288?gh_jid=8304288)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8304288
+
+#### 🔄 Senior Database Reliability Engineer (DBRE)
+**Greenhouse** · okta · Tech Ops-610
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7617976?gh_jid=7617976)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7617976
+
+#### 🔄 Senior Director, Global Partner Marketing
+**Greenhouse** · okta · Partner Marketing
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8220791?gh_jid=8220791)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8220791
+
+#### 🔄 Senior Director, GTM Recruiting
+**Greenhouse** · okta · Recruiting
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8196226?gh_jid=8196226)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8196226
+
+#### 🔄 Senior Director of Paid Media
+**Greenhouse** · okta · Digital Media
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California; Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8209123?gh_jid=8209123)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8209123
+
+#### 🔄 Senior Director, R&D Planning & Operations
+**Greenhouse** · okta · HQ Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8287639?gh_jid=8287639)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8287639
+
+#### 🔄 Senior Director, R&D Planning & Operations
+**Greenhouse** · okta · HQ Engineering
+📍 Bellevue, Washington; Chicago, Illinois | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8293675?gh_jid=8293675)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8293675
+
+#### 🔄 Senior Engineer, Core Service Interfaces (Auth0)
+**Greenhouse** · okta · CIAM Devex
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8360107?gh_jid=8360107)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8360107
+
+#### 🔄 Senior Engineering Manager
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8037616?gh_jid=8037616)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8037616
+
+#### 🔄 Senior Full-Stack Engineer, Builder Platform
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359853?gh_jid=8359853)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359853
+
+#### 🔄 Senior Fullstack Engineer (Java Heavy + Front End)
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8239244?gh_jid=8239244)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8239244
+
+#### 🔄 Senior Identity Specialist-Governance
+**Greenhouse** · okta · Sales Engineering-320
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8379112?gh_jid=8379112)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8379112
+
+#### 🔄 Senior Identity Specialist -OnPremises
+**Greenhouse** · okta · SE Field CTO-322
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7821050?gh_jid=7821050)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7821050
+
+#### 🔄 Senior Internal Auditor
+**Greenhouse** · okta · Internal Audit-135
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8345798?gh_jid=8345798)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8345798
+
+#### 🔄 Senior Manager, AV Operations & Events
+**Greenhouse** · okta · BT Workplace Technology-140
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351083?gh_jid=8351083)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8351083
+
+#### 🔄 Senior Manager, Order to Cash & Revenue - Finance Technology
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8407829?gh_jid=8407829)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8407829
+
+#### 🔄 Senior Manager, Site Reliability Engineering
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8353207?gh_jid=8353207)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8353207
+
+#### 🔄 Senior Manager, Solutions Engineering, Auth0
+**Greenhouse** · okta · SE Field-321
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8260224?gh_jid=8260224)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8260224
+
+#### 🔄 Senior People Consultant
+**Greenhouse** · okta · Employee and Manager Experience
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8303756?gh_jid=8303756)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8303756
+
+#### 🔄 Senior People Consultant
+**Greenhouse** · okta · Employee and Manager Experience
+📍 Chicago, Illinois | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8303765?gh_jid=8303765)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8303765
+
+#### 🔄 Senior People Consultant EMEA
+**Greenhouse** · okta · Employee and Manager Experience
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8303054?gh_jid=8303054)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8303054
+
+#### 🔄 Senior Product Analyst - Finance (RTR)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8432325
+
+#### 🔄 Senior Product Analyst - Finance Technology
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8128431?gh_jid=8128431)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8128431
+
+#### 🔄 Senior Product Designer
+**Greenhouse** · okta · Product Design & UXR
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8022979?gh_jid=8022979)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8022979
+
+#### 🔄 Senior Product Designer - Enterprise Security
+**Greenhouse** · okta · Product Design & UXR
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8311018?gh_jid=8311018)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8311018
+
+#### 🔄 Senior Product Manager - Auth0
+**Greenhouse** · okta · Product Management
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; Toronto, Ontario, Canada; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8072515?gh_jid=8072515)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8072515
+
+#### 🔄 Senior Product Manager, Auth0 AI and Identity Products (Auth0)
+**Greenhouse** · okta · Product Management
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7905576?gh_jid=7905576)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7905576
+
+#### 🔄 Senior Product Manager - Cloud Infrastructure
+**Greenhouse** · okta · Product Management
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8056315?gh_jid=8056315)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8056315
+
+#### 🔄 Senior Product Manager, Okta Customer Identity
+**Greenhouse** · okta · Product Management
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8214073?gh_jid=8214073)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8214073
+
+#### 🔄 Senior Product Manager, Okta for AI Agents
+**Greenhouse** · okta · Product Management
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8249918?gh_jid=8249918)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8249918
+
+#### 🔄 Senior Product Manager - Okta Identity Governance
+**Greenhouse** · okta · Product Management
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Seattle, Washington; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8213755?gh_jid=8213755)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8213755
+
+#### 🔄 Senior Product Marketing Manager, Corporate Messaging
+**Greenhouse** · okta · Product Marketing
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8407533?gh_jid=8407533)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8407533
+
+#### 🔄 Senior Program Manager
+**Greenhouse** · okta · BT Workplace Technology-140
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8260972?gh_jid=8260972)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8260972
+
+#### 🔄 Senior Regional Alliance Partnership Manager
+**Greenhouse** · okta · Regional Alliances & GSI-027
+📍 Mumbai, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7897264?gh_jid=7897264)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7897264
+
+#### 🔄 Senior Site Reliability Engineer
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8184826
+
+#### 🔄 Senior Site Reliability Engineer
+**Greenhouse** · okta · Tech Ops-610
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242984
+
+#### 🔄 Senior Site Reliability Engineer
+**Greenhouse** · okta · Tech Ops-610
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7963271
+
+#### 🔄 Senior Site Reliability Engineer (Auth0)
+**Greenhouse** · okta · Tech Ops-610
+📍 Barcelona, Spain | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7418982?gh_jid=7418982)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7418982
+
+#### 🔄 Senior Site Reliability Engineer  - EPG
+**Greenhouse** · okta · Tech Ops-610
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8268917?gh_jid=8268917)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8268917
+
+#### 🔄 Senior Site Reliability Engineer - Kubernetes & AWS
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8255907
+
+#### 🔄 Senior SMB Customer Account Executive (East)
+**Greenhouse** · okta · Emerging Sales
+📍 Chicago, Illinois, United States; Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385863?gh_jid=8385863)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8385863
+
+#### 🔄 Senior SMB Customer Account Executive (West)
+**Greenhouse** · okta · Emerging Sales
+📍 California Remote; Chicago, Illinois, United States; Colorado Remote; San Francisco, CA, United States; Texas Remote; Utah Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385852?gh_jid=8385852)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8385852
+
+#### 🔄 Senior SMB New Business Account Executive (East/Central)
+**Greenhouse** · okta · Emerging Sales
+📍 Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8401324?gh_jid=8401324)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8401324
+
+#### 🔄 Senior SMB New Business Account Executive (West)
+**Greenhouse** · okta · Emerging Sales
+📍 Bellevue, WA, United States; California Remote; Colorado Remote; San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8401259?gh_jid=8401259)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8401259
+
+#### 🔄 Senior Software Development Engineer in Test - Okta Identity Governance
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396726?gh_jid=8396726)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8396726
+
+#### 🔄 Senior Software Development Engineer in Test - Okta Identity Governance
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396722?gh_jid=8396722)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8396722
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8401257?gh_jid=8401257)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8401257
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8404551?gh_jid=8404551)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8404551
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359953?gh_jid=8359953)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359953
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396761?gh_jid=8396761)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8396761
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8432329
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359921?gh_jid=8359921)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359921
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359949
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · CIAM Devex
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8345577
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · Developer Relations-490
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8039085
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8384032?gh_jid=8384032)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8384032
+
+#### 🔄 Senior Software Engineer
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8441023?gh_jid=8441023)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8441023
+
+#### 🔄 Senior Software Engineer, Acquisitions and Activation (Auth0)
+**Greenhouse** · okta · CIAM Devex
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8404658?gh_jid=8404658)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8404658
+
+#### 🔄 Senior Software Engineer, Actions  (Auth0)
+**Greenhouse** · okta · CIAM Devex
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8415766?gh_jid=8415766)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8415766
+
+#### 🔄 Senior Software Engineer, Actions  (Auth0)
+**Greenhouse** · okta · CIAM Devex
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8139694?gh_jid=8139694)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8139694
+
+#### 🔄 Senior Software Engineer - Android
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8333118
+
+#### 🔄 Senior Software Engineer, Applied AI
+**Greenhouse** · okta · Digital Workers
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8281947?gh_jid=8281947)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8281947
+
+#### 🔄 Senior Software Engineer - Client SDK Team
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8237676?gh_jid=8237676)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8237676
+
+#### 🔄 Senior Software Engineer - Core Identity (Auth0)
+**Greenhouse** · okta · Emerging Tech
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8382952?gh_jid=8382952)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8382952
+
+#### 🔄 Senior Software Engineer - Core Infrastructure
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8212358?gh_jid=8212358)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8212358
+
+#### 🔄 Senior Software Engineer, Customer Dev Tools (Auth0)
+**Greenhouse** · okta · CIAM Devex
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8113501?gh_jid=8113501)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8113501
+
+#### 🔄 Senior Software Engineer, Data Platform
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8384001?gh_jid=8384001)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8384001
+
+#### 🔄 Senior Software Engineer, Data Platform
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8239380?gh_jid=8239380)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8239380
+
+#### 🔄 Senior Software Engineer, Datastores (Auth0)
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8112913?gh_jid=8112913)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8112913
+
+#### 🔄 Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)
+**Greenhouse** · okta · SW - Engineering Services-676
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8237695?gh_jid=8237695)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8237695
+
+#### 🔄 Senior Software Engineer - Fullstack
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8203481?gh_jid=8203481)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8203481
+
+#### 🔄 Senior Software Engineer, Fullstack
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8186804?gh_jid=8186804)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8186804
+
+#### 🔄 Senior Software Engineer - Full Stack
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8317731?gh_jid=8317731)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8317731
+
+#### 🔄 Senior Software Engineer - Full Stack Developer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8358353?gh_jid=8358353)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8358353
+
+#### 🔄 Senior Software Engineer, Identity Threat Protection
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8395735?gh_jid=8395735)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8395735
+
+#### 🔄 Senior Software Engineer in Test
+**Greenhouse** · okta · Engineering Quality
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7744555?gh_jid=7744555)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7744555
+
+#### 🔄 Senior Software Engineer in Test
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8301847?gh_jid=8301847)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8301847
+
+#### 🔄 Senior Software Engineer in Test
+**Greenhouse** · okta · Engineering Quality
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359838?gh_jid=8359838)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359838
+
+#### 🔄 Senior Software Engineer in Test
+**Greenhouse** · okta · Engineering Quality
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8143141?gh_jid=8143141)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8143141
+
+#### 🔄 Senior Software Engineer in Test
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359861?gh_jid=8359861)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359861
+
+#### 🔄 Senior Software Engineer in Test
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8240685?gh_jid=8240685)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8240685
+
+#### 🔄 Senior Software Engineer in Test, Android
+**Greenhouse** · okta · Engineering Quality
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8287671?gh_jid=8287671)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8287671
+
+#### 🔄 Senior Software Engineer in Test, Federal Classified
+**Greenhouse** · okta · Engineering Quality
+📍 Maryland; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8069707?gh_jid=8069707)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8069707
+
+#### 🔄 Senior Software Engineer in Test, UI Platform
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8071448?gh_jid=8071448)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8071448
+
+#### 🔄 Senior Software Engineer - Java Developer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7529446?gh_jid=7529446)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7529446
+
+#### 🔄 Senior Software Engineer (NetSuite Developer)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8154916?gh_jid=8154916)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8154916
+
+#### 🔄 Senior Software Engineer, OIG
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, Washington | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8243981?gh_jid=8243981)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8243981
+
+#### 🔄 Senior Software Engineer, OIG
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8264443?gh_jid=8264443)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8264443
+
+#### 🔄 Senior Software Engineer, OIG
+**Greenhouse** · okta · SW Eng - Applications
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8243128?gh_jid=8243128)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8243128
+
+#### 🔄 Senior Software Engineer, OIN
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8440097
+
+#### 🔄 Senior Software Engineer, Performance ( Toronto)
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8329646?gh_jid=8329646)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8329646
+
+#### 🔄 Senior Software Engineer Salesforce
+**Greenhouse** · okta · BT Go To Market Technology-173
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8223817?gh_jid=8223817)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8223817
+
+#### 🔄 Senior Software Engineer, Security Engineering - Platform (Auth0)
+**Greenhouse** · okta · Security Engineering
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8256688?gh_jid=8256688)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8256688
+
+#### 🔄 Senior Software Engineer – Tooling & Platform (Terraform)
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7765038?gh_jid=7765038)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7765038
+
+#### 🔄 Senior Software Engineer (TS/SCI)
+**Greenhouse** · okta · SW Eng - Applications
+📍 Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8210915?gh_jid=8210915)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8210915
+
+#### 🔄 Senior Solutions Engineer - ASEAN
+**Greenhouse** · okta · SE Field-321
+📍 Singapore | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8333120?gh_jid=8333120)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8333120
+
+#### 🔄 Senior Solutions Engineer, Okta
+**Greenhouse** · okta · SE Field-321
+📍 Chicago, Illinois | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8201177?gh_jid=8201177)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8201177
+
+#### 🔄 Senior Solutions Engineer, Okta
+**Greenhouse** · okta · SE Field-321
+📍 Warsaw, Poland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8236758?gh_jid=8236758)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8236758
+
+#### 🔄 Senior Solutions Engineer, UK&I
+**Greenhouse** · okta · SE Field-321
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8258366?gh_jid=8258366)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8258366
+
+#### 🔄 Senior Systems Engineer, Productivity Engineering
+**Greenhouse** · okta · BT Workplace Technology-140
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8193328?gh_jid=8193328)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8193328
+
+#### 🔄 Senior Technical Writer
+**Greenhouse** · okta · Developer Relations-490
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359848?gh_jid=8359848)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359848
+
+#### 🔄 Senior Technology Specialist, Executive Support
+**Greenhouse** · okta · BT Workplace Technology-140
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8306620?gh_jid=8306620)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8306620
+
+#### 🔄 SMB Customer Account Executive
+**Greenhouse** · okta · Emerging Sales
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8404911?gh_jid=8404911)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8404911
+
+#### 🔄 SMB Customer, Senior Sales Manager
+**Greenhouse** · okta · Emerging Sales
+📍 Chicago, Illinois, United States; New York, New York, United States; Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385940?gh_jid=8385940)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8385940
+
+#### 🔄 Software Architect, Java Backend
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7882676?gh_jid=7882676)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7882676
+
+#### 🔄 Software Backend Architect
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7233212?gh_jid=7233212)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7233212
+
+#### 🔄 Software Engineer II, Platform Infrastructure - Control
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8333990?gh_jid=8333990)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8333990
+
+#### 🔄 Solution Architect, Revenue Strategy Planning (Anaplan)
+**Greenhouse** · okta · Business Operations-150
+📍 Chicago, Illinois, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8431564
+
+#### 🔄 Solutions Engineer, Auth0
+**Greenhouse** · okta · SE Field-321
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8143733?gh_jid=8143733)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8143733
+
+#### 🔄 Solutions Engineer, Okta
+**Greenhouse** · okta · SE Leadership & Shared Services-323
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8168822?gh_jid=8168822)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8168822
+
+#### 🔄 Solutions Engineer, Okta
+**Greenhouse** · okta · SE Field-321
+📍 Bellevue, Washington; Los Angeles, California; Oregon; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7103874?gh_jid=7103874)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7103874
+
+#### 🔄 Solutions Engineer, Okta(Enterprise)
+**Greenhouse** · okta · SE Field-321
+📍 Massachusetts Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8051063?gh_jid=8051063)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8051063
+
+#### 🔄 Solutions Engineer, Okta (Enterprise West)
+**Greenhouse** · okta · SE Field-321
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8312752?gh_jid=8312752)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8312752
+
+#### 🔄 Sr. Category Manager, Technology Sourcing
+**Greenhouse** · okta · Accounting Operations-121
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8234036?gh_jid=8234036)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8234036
+
+#### 🔄 Sr. Category Manager, Technology Sourcing
+**Greenhouse** · okta · Accounting Operations-121
+📍 Bellevue, Washington | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8278594?gh_jid=8278594)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8278594
+
+#### 🔄 Sr. Commercial Account Executive, South Cone
+**Greenhouse** · okta · Corporate Sales
+📍 Uruguay | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7586370?gh_jid=7586370)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7586370
+
+#### 🔄 Sr. Manager, Digital Product Owner
+**Greenhouse** · okta · Web Marketing
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8335184?gh_jid=8335184)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8335184
+
+#### 🔄 Sr Product Analyst - Procure to Pay
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8420238?gh_jid=8420238)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8420238
+
+#### 🔄 Sr. Product Analyst (Xactly)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8335959?gh_jid=8335959)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8335959
+
+#### 🔄 Sr. Software Engineer, AI Platform & Infrastructure
+**Greenhouse** · okta · Digital Workers
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8319274?gh_jid=8319274)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8319274
+
+#### 🔄 Staff Analyst - Workday Techno-Functional Consultant
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8420236?gh_jid=8420236)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8420236
+
+#### 🔄 Staff Client Platform Engineer
+**Greenhouse** · okta · BT Engineering Services-779
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8332521?gh_jid=8332521)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8332521
+
+#### 🔄 Staff Engineer - Fullstack
+**Greenhouse** · okta · CIAM Devex
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7593555?gh_jid=7593555)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7593555
+
+#### 🔄 Staff Frontend Engineer, SecureAI
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8208369?gh_jid=8208369)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8208369
+
+#### 🔄 Staff FullStack Engineer
+**Greenhouse** · okta · BT Go To Market Technology-173
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242227?gh_jid=8242227)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242227
+
+#### 🔄 Staff Full-Stack Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7471202?gh_jid=7471202)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7471202
+
+#### 🔄 Staff Fullstack Engineer, Okta Secures AI
+**Greenhouse** · okta · AI Acceleration
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8398497?gh_jid=8398497)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8398497
+
+#### 🔄 Staff FullStack Engineer, Secures AI
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8314936?gh_jid=8314936)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8314936
+
+#### 🔄 Staff Machine Learning Engineer, Generative AI (Auth0)
+**Greenhouse** · okta · Emerging Tech
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8139696?gh_jid=8139696)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8139696
+
+#### 🔄 Staff NetSuite Developer
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8441021
+
+#### 🔄 Staff Network Engineer
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8110864?gh_jid=8110864)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8110864
+
+#### 🔄 Staff Observability Infrastructure Engineer
+**Greenhouse** · okta · Tech Ops-610
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359929?gh_jid=8359929)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359929
+
+#### 🔄 Staff Product Analyst, Finance Technologies (Order to Cash)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7917957?gh_jid=7917957)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7917957
+
+#### 🔄 Staff Product Analyst, Finance Technologies (Source to Pay)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8213700?gh_jid=8213700)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8213700
+
+#### 🔄 Staff Product Analyst (Workday Payroll, Absence & Time Tracking)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8159611?gh_jid=8159611)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8159611
+
+#### 🔄 Staff Product Designer, Login and MFA (Auth0)
+**Greenhouse** · okta · Product Design & UXR
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8137889?gh_jid=8137889)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8137889
+
+#### 🔄 Staff Product Designer - Okta Identity Governance
+**Greenhouse** · okta · Product Design & UXR
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8247059?gh_jid=8247059)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8247059
+
+#### 🔄 Staff Product Manager - Finance (RTR)
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8405220?gh_jid=8405220)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8405220
+
+#### 🔄 Staff Product Manager - Okta Identity Governance
+**Greenhouse** · okta · Product Management
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8248427?gh_jid=8248427)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8248427
+
+#### 🔄 Staff Product Marketing Manager - Comp Intel
+**Greenhouse** · okta · Product Marketing
+📍 Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8406600?gh_jid=8406600)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8406600
+
+#### 🔄 Staff Product Marketing Manager, Okta Device Access
+**Greenhouse** · okta · Product Marketing
+📍 Bellevue, Washington; Chicago, Illinois; San Francisco, California; Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8162877?gh_jid=8162877)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8162877
+
+#### 🔄 Staff Product Security Engineer, Offensive Security
+**Greenhouse** · okta · Sec - Product Security-771
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8281124?gh_jid=8281124)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8281124
+
+#### 🔄 Staff Product Security Engineer, PSIRT
+**Greenhouse** · okta · Sec - Product Security-771
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8087739?gh_jid=8087739)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8087739
+
+#### 🔄 Staff Product Security Engineer, Reviews
+**Greenhouse** · okta · Sec - Product Security-771
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8156825?gh_jid=8156825)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8156825
+
+#### 🔄 Staff Security Compliance Analyst
+**Greenhouse** · okta · Sec - GRC-775
+📍 Tokyo, Japan | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8333434?gh_jid=8333434)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8333434
+
+#### 🔄 Staff Site Reliability Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385706?gh_jid=8385706)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8385706
+
+#### 🔄 Staff Site Reliability Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8403862?gh_jid=8403862)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8403862
+
+#### 🔄 Staff Site Reliability Engineer
+**Greenhouse** · okta · Tech Ops-610
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242975?gh_jid=8242975)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242975
+
+#### 🔄 Staff Site Reliability Engineer, Federal (TS/SCI)
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Maryland; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8097489?gh_jid=8097489)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8097489
+
+#### 🔄 Staff Site Reliability Engineer - IDaaS
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8071442?gh_jid=8071442)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8071442
+
+#### 🔄 Staff  Site Reliability Engineer, Networking w/ active TS/SCI
+**Greenhouse** · okta · Tech Ops-610
+📍 Maryland; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7575679?gh_jid=7575679)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7575679
+
+#### 🔄 Staff Site Reliability Engineer, Security- GCP
+**Greenhouse** · okta · Security Engineering
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/6671260?gh_jid=6671260)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 6671260
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359831?gh_jid=8359831)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359831
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359934?gh_jid=8359934)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359934
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8266577?gh_jid=8266577)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8266577
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8243997?gh_jid=8243997)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8243997
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8243158?gh_jid=8243158)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8243158
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8243124?gh_jid=8243124)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8243124
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8384022?gh_jid=8384022)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8384022
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385692?gh_jid=8385692)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8385692
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8385710?gh_jid=8385710)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8385710
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8236504
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8236496
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8220634?gh_jid=8220634)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8220634
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8161278?gh_jid=8161278)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8161278
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8147075
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7599312
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8081016?gh_jid=8081016)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8081016
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · Spera Eng
+📍 Tel Aviv, Israel | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8041857?gh_jid=8041857)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8041857
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · BT People Legal and Finance Technology-155
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7893046?gh_jid=7893046)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7893046
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, WA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8359871
+
+#### 🔄 Staff Software Engineer - Advanced Threat Protection
+**Greenhouse** · okta · Security Engineering
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242386?gh_jid=8242386)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242386
+
+#### 🔄 Staff Software Engineer, AI Platform & Infrastructure
+**Greenhouse** · okta · Digital Workers
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8319285?gh_jid=8319285)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8319285
+
+#### 🔄 Staff Software Engineer, Applied AI
+**Greenhouse** · okta · Digital Workers
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8281941?gh_jid=8281941)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8281941
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242317?gh_jid=8242317)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242317
+
+#### 🔄 Staff Software Engineer - Backend, Identity Threat Protection
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8358096?gh_jid=8358096)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8358096
+
+#### 🔄 Staff Software Engineer - Core Identity
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8262963?gh_jid=8262963)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8262963
+
+#### 🔄 Staff Software Engineer, Core Infrastructure
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8081732?gh_jid=8081732)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8081732
+
+#### 🔄 Staff Software Engineer, Data Platform
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8239382?gh_jid=8239382)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8239382
+
+#### 🔄 Staff Software Engineer, Delegated Administration (Auth0)
+**Greenhouse** · okta · CIAM Devex
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7560775?gh_jid=7560775)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7560775
+
+#### 🔄 Staff Software Engineer - Full Stack
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8236508?gh_jid=8236508)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8236508
+
+#### 🔄 Staff Software Engineer - Full Stack
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8242301?gh_jid=8242301)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8242301
+
+#### 🔄 Staff Software Engineer - Full Stack
+**Greenhouse** · okta · Spera Eng
+📍 Tel Aviv, Israel | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8203628?gh_jid=8203628)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8203628
+
+#### 🔄 Staff Software Engineer, Identity Administration (Full Stack)
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7831189?gh_jid=7831189)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7831189
+
+#### 🔄 Staff Software Engineer - Identity and Threat Protection
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7233187?gh_jid=7233187)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7233187
+
+#### 🔄 Staff Software Engineer, Integration Network (OIN)
+**Greenhouse** · okta · SW Eng - Applications
+📍 Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8356592?gh_jid=8356592)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8356592
+
+#### 🔄 Staff Software Engineer in Test
+**Greenhouse** · okta · Engineering Quality
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396710?gh_jid=8396710)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8396710
+
+#### 🔄 Staff Software Engineer in Test - Okta Secures AI Team
+**Greenhouse** · okta · Engineering Quality
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8404661?gh_jid=8404661)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8404661
+
+#### 🔄 Staff Software Engineer, Lifecycle Management
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8236530?gh_jid=8236530)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8236530
+
+#### 🔄 Staff Software Engineer, MacOS
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8237681?gh_jid=8237681)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8237681
+
+#### 🔄 Staff Software Engineer, OIG
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, Washington | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8243989?gh_jid=8243989)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8243989
+
+#### 🔄 Staff Software Engineer - Okta Identity Governance
+**Greenhouse** · okta · SW Eng - Applications
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8373834?gh_jid=8373834)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8373834
+
+#### 🔄 Staff Software Engineer - Okta Identity Governance
+**Greenhouse** · okta · SW Eng - Applications
+📍 Bellevue, WA, United States; New York, New York, United States; Washington D.C. | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8396676?gh_jid=8396676)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8396676
+
+#### 🔄 Staff Software Engineer, Platform & Infrastructure
+**Greenhouse** · okta · SW - Engineering Services-676
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8258803?gh_jid=8258803)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8258803
+
+#### 🔄 Staff Software Engineer, Security
+**Greenhouse** · okta · Security Engineering
+📍 Bellevue, Washington | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8267556?gh_jid=8267556)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8267556
+
+#### 🔄 Staff Software Engineer, Security Engineering
+**Greenhouse** · okta · Security Engineering
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8325962?gh_jid=8325962)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8325962
+
+#### 🔄 Staff Software Engineer (TS/SCI)
+**Greenhouse** · okta · SW Eng - Applications
+📍 Maryland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8210784?gh_jid=8210784)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8210784
+
+#### 🔄 Staff Software Engineer - UI Platform
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 San Francisco, California; Toronto, Ontario, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8211380?gh_jid=8211380)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8211380
+
+#### 🔄 Staff Software Engineer - Windows
+**Greenhouse** · okta · SW Eng - Core Identity
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8007091?gh_jid=8007091)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8007091
+
+#### 🔄 Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)
+**Greenhouse** · okta · SW Eng - Infrastructure
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8102369?gh_jid=8102369)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8102369
+
+#### 🔄 Staff TDI Site Reliability Engineer, Okta Federal
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8073066?gh_jid=8073066)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8073066
+
+#### 🔄 Staff TDI Site Reliability Engineer, Okta Federal
+**Greenhouse** · okta · BT Engineering Services-779
+📍 Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8073062?gh_jid=8073062)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8073062
+
+#### 🔄 Staff Technical Program Manager, Security
+**Greenhouse** · okta · Security-770
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8431497?gh_jid=8431497)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8431497
+
+#### 🔄 Staff UX Designer
+**Greenhouse** · okta · Product Design & UXR
+📍 Bengaluru | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8232605?gh_jid=8232605)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8232605
+
+#### 🔄 Staff UX Researcher
+**Greenhouse** · okta · Product Design & UXR
+📍 Toronto, ON, Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8229326?gh_jid=8229326)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8229326
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Strategic Accounts
+📍 Texas | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289604?gh_jid=8289604)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289604
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Strategic Accounts
+📍 Texas Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8397952?gh_jid=8397952)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8397952
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Strategic Accounts
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289589?gh_jid=8289589)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289589
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Strategic Accounts
+📍 Texas | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8054427?gh_jid=8054427)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8054427
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Enterprise Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8287817?gh_jid=8287817)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8287817
+
+#### 🔄 Strategic Account Executive, Auth0
+**Greenhouse** · okta · Strategic Accounts
+📍 Texas | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289910?gh_jid=8289910)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8289910
+
+#### 🔄 Strategic Account Executive, Auth0
+**Greenhouse** · okta · Strategic Accounts
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7463779?gh_jid=7463779)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7463779
+
+#### 🔄 Strategic Account Executive, Auth0
+**Greenhouse** · okta · Strategic Accounts
+📍 Massachusetts Remote; New Jersey Remote; New York, New York, United States; Pennsylvania Remote | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8331195?gh_jid=8331195)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8331195
+
+#### 🔄 Strategic Account Executive, Auth0
+**Greenhouse** · okta · Enterprise Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8288022?gh_jid=8288022)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8288022
+
+#### 🔄 Strategic Account Executive, North Carolina
+**Greenhouse** · okta · Strategic Accounts
+📍 North Carolina | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8174100?gh_jid=8174100)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8174100
+
+#### 🔄 Strategic Account Executive UK/I
+**Greenhouse** · okta · Strategic Accounts
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/7988286?gh_jid=7988286)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 7988286
+
+#### 🔄 Sustainability Data, Reporting & Automation Sr Data Analyst
+**Greenhouse** · okta · CAO Org-120
+📍 Dublin, Ireland | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8300397?gh_jid=8300397)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8300397
+
+#### 🔄 Tax Senior Analyst, Foreign Compliance and Reporting
+**Greenhouse** · okta · Tax & Treasury-157
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8079016?gh_jid=8079016)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8079016
+
+#### 🔄 Technical Enablement Business Partner
+**Greenhouse** · okta · Sales Enablement-370
+📍 Singapore Office | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8397964?gh_jid=8397964)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8397964
+
+#### 🔄 Technical Writer
+**Greenhouse** · okta · Developer Relations-490
+📍 Canada | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8250518?gh_jid=8250518)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8250518
+
+#### 🔄 VC Partner Manager, Startups (Auth0)
+**Greenhouse** · okta · Self Service-393
+📍 San Francisco, CA, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8430603?gh_jid=8430603)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8430603
+
+#### 🔄 Vice President, Global Affairs
+**Greenhouse** · okta · Okta for Good
+📍 San Francisco, California; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8351304?gh_jid=8351304)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8351304
+
+#### 🔄 Vice President, Vertical Strategy & Commercialization
+**Greenhouse** · okta · Product Management
+📍 Bellevue, Washington; Chicago, Illinois; New York, New York; Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8175690?gh_jid=8175690)
+🕐 Updated: 2026-12-04T10:44:02-05:00 | ID: 8175690
+
+#### 🔄 Compliance Paralegal
+**Greenhouse** · carta · Carta Law
+📍 London | 🔗 [Apply Here](https://job-boards.greenhouse.io/carta/jobs/7980732003)
+🕐 Updated: 2026-12-04T10:43:08-05:00 | ID: 7980732003
+
+#### 🔄 Strategic Account Executive - MENA
+**Greenhouse** · gitlab · EMEA - Enterprise
+📍 Remote, KSA; Remote, UAE | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8637995002)
+🕐 Updated: 2026-12-04T10:42:06-05:00 | ID: 8637995002
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-12-04T10:34:16-05:00 | ID: 8382746
+
+#### 🔄 Applications Engineer 2
+**Greenhouse** · twilio · Sales Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/7781659)
+🕐 Updated: 2026-12-04T10:33:57-05:00 | ID: 7781659
+
+#### 🔄 Strategic Account Executive (German Speaking)
+**Greenhouse** · twilio · Sales
+📍 Remote - Spain | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/7865849)
+🕐 Updated: 2026-12-04T10:33:35-05:00 | ID: 7865849
+
+#### 🔄 Technical Account Manager 3
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8028958)
+🕐 Updated: 2026-12-04T10:33:27-05:00 | ID: 8028958
+
+#### 🔄 Senior/Staff Applied Research Software Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8007449)
+🕐 Updated: 2026-12-04T10:33:15-05:00 | ID: 8007449
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8028473)
+🕐 Updated: 2026-12-04T10:33:01-05:00 | ID: 8028473
+
+#### 🔄 Presales Engineer
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8157509)
+🕐 Updated: 2026-12-04T10:32:34-05:00 | ID: 8157509
+
+#### 🔄 Senior Director Digital Native, Customer Engineering
+**Greenhouse** · cloudflare · Solution Engineering
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8260956?gh_jid=8260956)
+🕐 Updated: 2026-12-04T10:32:21-05:00 | ID: 8260956
+
+#### 🔄 New Business Account Executive
+**Greenhouse** · twilio · Sales Development
+📍 Remote - Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8125581)
+🕐 Updated: 2026-12-04T10:32:17-05:00 | ID: 8125581
+
+#### 🔄 Strategic Account Excecutive
+**Greenhouse** · twilio · Sales
+📍 Remote - Mexico | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8076981)
+🕐 Updated: 2026-12-04T10:32:05-05:00 | ID: 8076981
+
+#### 🔄 Solution Engineer
+**Greenhouse** · twilio · Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8114393)
+🕐 Updated: 2026-12-04T10:32:01-05:00 | ID: 8114393
+
+#### 🔄 New Business Account Executive (German speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8143768)
+🕐 Updated: 2026-12-04T10:31:52-05:00 | ID: 8143768
+
+#### 🔄 Sales Director, Enterprise
+**Greenhouse** · braze · Sales
+📍 São Paulo | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8157434)
+🕐 Updated: 2026-12-04T10:31:22-05:00 | ID: 8157434
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8160532)
+🕐 Updated: 2026-12-04T10:31:03-05:00 | ID: 8160532
+
+#### 🔄 Sales Development Representative 2
+**Greenhouse** · twilio · Sales
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8112239)
+🕐 Updated: 2026-12-04T10:30:25-05:00 | ID: 8112239
+
+#### 🔄 Global People Partner Specialist & Occupational Health Specialist, EMEA
+**Greenhouse** · purestorage · Human Resources
+📍 Prague, Czech Republic | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8401991)
+🕐 Updated: 2026-12-04T10:30:25-05:00 | ID: 8401991
+
+#### 🔄 DevOps Engineer (Observability)
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8108771)
+🕐 Updated: 2026-12-04T10:30:14-05:00 | ID: 8108771
+
+#### 🔄 Staff Machine Learning Engineer (L4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258593)
+🕐 Updated: 2026-12-04T10:29:36-05:00 | ID: 8258593
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ontario, Canada (DNU) | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258589)
+🕐 Updated: 2026-12-04T10:29:30-05:00 | ID: 8258589
+
+#### 🔄 Machine Learning Engineer (L3)
+**Greenhouse** · twilio · Engineering
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258587)
+🕐 Updated: 2026-12-04T10:29:20-05:00 | ID: 8258587
+
+#### 🔄 Billing Operations Analyst 1
+**Greenhouse** · twilio · Accounting
+📍 Remote - Mexico | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8261245)
+🕐 Updated: 2026-12-04T10:29:18-05:00 | ID: 8261245
+
+#### 🔄 Presales Engineer
+**Greenhouse** · twilio · Solutions Engineering
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8243073)
+🕐 Updated: 2026-12-04T10:29:05-05:00 | ID: 8243073
+
+#### 🔄 Staff Software Engineer (L4)
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8240288)
+🕐 Updated: 2026-12-04T10:29:01-05:00 | ID: 8240288
+
+#### 🔄 Fraud Specialist, Supplier Operations & Governance
+**Greenhouse** · twilio · Carrier Relations/Carrier Ops
+📍 Remote - Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8292798)
+🕐 Updated: 2026-12-04T10:28:48-05:00 | ID: 8292798
+
+#### 🔄 Fraud Specialist, Supplier Operations & Governance
+**Greenhouse** · twilio · Carrier Relations/Carrier Ops
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8386095)
+🕐 Updated: 2026-12-04T10:28:48-05:00 | ID: 8386095
+
+#### 🔄 Senior Internal Auditor
+**Greenhouse** · twilio · Finance
+📍 Remote - Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8256912)
+🕐 Updated: 2026-12-04T10:28:38-05:00 | ID: 8256912
+
+#### 🔄 Principal Presales Engineer, Product Specialist
+**Greenhouse** · twilio · Sales
+📍 Remote - Brazil | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8267928)
+🕐 Updated: 2026-12-04T10:28:35-05:00 | ID: 8267928
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ontario, Canada (DNU) | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8258581)
+🕐 Updated: 2026-12-04T10:28:18-05:00 | ID: 8258581
+
+#### 🔄 Phone Numbers Operations Specialist 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8355801)
+🕐 Updated: 2026-12-04T10:28:15-05:00 | ID: 8355801
+
+#### 🔄 Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8379039)
+🕐 Updated: 2026-12-04T10:28:09-05:00 | ID: 8379039
+
+#### 🔄 Personalized Support Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8366792)
+🕐 Updated: 2026-12-04T10:28:00-05:00 | ID: 8366792
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8350289)
+🕐 Updated: 2026-12-04T10:27:53-05:00 | ID: 8350289
+
+#### 🔄 Senior International Payroll Analyst
+**Greenhouse** · twilio · Accounting
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8249285)
+🕐 Updated: 2026-12-04T10:27:37-05:00 | ID: 8249285
+
+#### 🔄 New Business Account Executive
+**Greenhouse** · twilio · Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8385420)
+🕐 Updated: 2026-12-04T10:27:13-05:00 | ID: 8385420
+
+#### 🔄 Staff, Technical Account Manager
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8385881)
+🕐 Updated: 2026-12-04T10:27:09-05:00 | ID: 8385881
+
+#### 🔄 Senior Software Engineer, Test Infrastructure
+**Greenhouse** · coinbase · Engineering - Infrastructure
+📍 Remote - USA | 🔗 [Apply Here](https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406)
+🕐 Updated: 2026-12-04T10:27:09-05:00 | ID: 7964406
+
+#### 🔄 Senior Field Marketing Manager - DACH
+**Greenhouse** · twilio · Marketing
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8306461)
+🕐 Updated: 2026-12-04T10:27:02-05:00 | ID: 8306461
+
+#### 🔄 Senior Field Marketing Manager - North
+**Greenhouse** · twilio · Marketing
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8306459)
+🕐 Updated: 2026-12-04T10:26:59-05:00 | ID: 8306459
+
+#### 🔄 Technical Support Expert 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8280711)
+🕐 Updated: 2026-12-04T10:26:33-05:00 | ID: 8280711
+
+#### 🔄 Phone Number specialist 1
+**Greenhouse** · twilio · Business Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8334053)
+🕐 Updated: 2026-12-04T10:26:16-05:00 | ID: 8334053
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8330326)
+🕐 Updated: 2026-12-04T10:26:13-05:00 | ID: 8330326
+
+#### 🔄 Phone Number specialist 1
+**Greenhouse** · twilio · Service Operations
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8346263)
+🕐 Updated: 2026-12-04T10:26:00-05:00 | ID: 8346263
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8437974)
+🕐 Updated: 2026-12-04T10:25:26-05:00 | ID: 8437974
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Services
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8414242)
+🕐 Updated: 2026-12-04T10:25:20-05:00 | ID: 8414242
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - India | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8437972)
+🕐 Updated: 2026-12-04T10:25:00-05:00 | ID: 8437972
+
+#### 🔄 Presales Architect
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405829)
+🕐 Updated: 2026-12-04T10:24:32-05:00 | ID: 8405829
+
+#### 🔄 Strategic Account Executive 3 (Central EMEA)
+**Greenhouse** · twilio · Sales
+📍 Remote - UK, Spain, Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405815)
+🕐 Updated: 2026-12-04T10:24:29-05:00 | ID: 8405815
+
+#### 🔄 Software Engineer (L2) Supernetwork
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405809)
+🕐 Updated: 2026-12-04T10:24:23-05:00 | ID: 8405809
+
+#### 🔄 Software Engineer (L2) SuperNetwork
+**Greenhouse** · twilio · Engineering
+📍 Remote - Estonia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405807)
+🕐 Updated: 2026-12-04T10:24:19-05:00 | ID: 8405807
+
+#### 🔄 Presales Architect
+**Greenhouse** · twilio · Enterprise Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8405801)
+🕐 Updated: 2026-12-04T10:24:16-05:00 | ID: 8405801
+
+#### 🔄 Senior HR Partner
+**Greenhouse** · twilio · People Team
+📍 Remote - Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393935)
+🕐 Updated: 2026-12-04T10:24:09-05:00 | ID: 8393935
+
+#### 🔄 New Business Account Executive (Hebrew speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8394776)
+🕐 Updated: 2026-12-04T10:24:02-05:00 | ID: 8394776
+
+#### 🔄 Personalized Support Engineer 2
+**Greenhouse** · twilio · Services
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8406763)
+🕐 Updated: 2026-12-04T10:23:49-05:00 | ID: 8406763
+
+#### 🔄 Technical Account Manager 3
+**Greenhouse** · twilio · Services
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8406753)
+🕐 Updated: 2026-12-04T10:23:26-05:00 | ID: 8406753
+
+#### 🔄 Technical Support Engineer 2
+**Greenhouse** · twilio · Customer Support
+📍 Remote - Colombia | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8383319)
+🕐 Updated: 2026-12-04T10:23:14-05:00 | ID: 8383319
+
+#### 🔄 Staff Data Engineer
+**Greenhouse** · twilio · Engineering
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8393933)
+🕐 Updated: 2026-12-04T10:23:08-05:00 | ID: 8393933
+
+#### 🔄 New Business Account Executive (French speaker)
+**Greenhouse** · twilio · Sales
+📍 Remote - Ireland | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8394774)
+🕐 Updated: 2026-12-04T10:23:02-05:00 | ID: 8394774
+
+#### 🔄 Inbound Account Development Representative - UK
+**Greenhouse** · samsara · EU Sales
+📍 London - UK2 | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8392967?gh_jid=8392967)
+🕐 Updated: 2026-12-04T10:15:10-05:00 | ID: 8392967
+
+#### 🔄 Outbound Account Development Representative - UK
+**Greenhouse** · samsara · EU Sales
+📍 London - UK2 | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8392968?gh_jid=8392968)
+🕐 Updated: 2026-12-04T10:14:17-05:00 | ID: 8392968
+
+#### 🔄 SMB Account Executive, Growth
+**Greenhouse** · gitlab · Global Digital - AMER
+📍 Remote, Canada; Remote, United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8962940002)
+🕐 Updated: 2026-12-04T10:11:42-05:00 | ID: 8962940002
+
+#### 🔄 Account Executive, Commercial
+**Greenhouse** · dialpad · 535 - SMB Sales
+📍 Tempe, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8485852002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8485852002
+
+#### 🔄 Account Executive, Mid-Market
+**Greenhouse** · dialpad · 530 - MidMarket Sales
+📍 Tokyo, Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8932004002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8932004002
+
+#### 🔄 Account Executive, Mid-Market
+**Greenhouse** · dialpad · 530 - MidMarket Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8965827002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8965827002
+
+#### 🔄 Account Executive, Mid-Market
+**Greenhouse** · dialpad · 530 - MidMarket Sales
+📍 San Francisco, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8932005002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8932005002
+
+#### 🔄 Client Account Executive
+**Greenhouse** · dialpad · 560 - Client Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8921968002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8921968002
+
+#### 🔄 Client Account Executive, Commercial
+**Greenhouse** · dialpad · 560 - Client Sales
+📍 Austin, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8932000002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8932000002
+
+#### 🔄 Client Account Executive, Mid-Market
+**Greenhouse** · dialpad · 560 - Client Sales
+📍 Denver, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8932006002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8932006002
+
+#### 🔄 Client Account Executive, T-Mobile
+**Greenhouse** · dialpad · 550 - Channel Sales
+📍 Austin, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8931998002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8931998002
+
+#### 🔄 Dialership Program
+**Greenhouse** · dialpad · 630 - People Ops
+📍 Anywhere, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/7102395002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 7102395002
+
+#### 🔄 Sales Account Executive II, SB
+**Greenhouse** · dialpad · 580 - VSB Sales
+📍 Pasig City, Metro Manila, Philippines | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8944887002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8944887002
+
+#### 🔄 Sales Account Executive I, SB
+**Greenhouse** · dialpad · 580 - VSB Sales
+📍 Pasig City, Metro Manila, Philippines | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8944885002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8944885002
+
+#### 🔄 Sales Development Representative
+**Greenhouse** · dialpad · 540 - Sales Development
+📍 Tempe, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8931999002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8931999002
+
+#### 🔄 Sales Engineer III
+**Greenhouse** · dialpad · 520 - Sales Engineering
+📍 Denver, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8932002002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8932002002
+
+#### 🔄 Sr. Customer Success Manager, Enterprise Accounts
+**Greenhouse** · dialpad · 140 - Customer Success
+📍 Denver, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8966839002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8966839002
+
+#### 🔄 Sr. Customer Success Manager, Enterprise Accounts
+**Greenhouse** · dialpad · 140 - Customer Success
+📍 Austin, US | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8971570002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8971570002
+
+#### 🔄 Sr. Customer Success Manager, Enterprise Accounts
+**Greenhouse** · dialpad · 140 - Customer Success
+📍 Kitchener, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/dialpad/jobs/8971571002)
+🕐 Updated: 2026-12-04T10:05:22-05:00 | ID: 8971571002
+
+#### 🔄 Global Design & Project Manager
+**Greenhouse** · asana · Workplace
+📍 San Francisco | 🔗 [Apply Here](https://www.asana.com/jobs/apply/8227150?gh_jid=8227150)
+🕐 Updated: 2026-12-04T10:04:13-05:00 | ID: 8227150
+
+#### 🔄 Crypto Operations Specialist
+**Greenhouse** · robinhood · Crypto Operations
+📍 New York, NY | 🔗 [Apply Here](https://boards.greenhouse.io/robinhood/jobs/8417407?t=gh_src=&gh_jid=8417407)
+🕐 Updated: 2026-12-04T10:00:21-05:00 | ID: 8417407
+
+#### 🔄 Senior Solutions Architect - Application Modernisation
+**Greenhouse** · mongodb · Solutions Architecture AMP
+📍 Cork, Ireland; Dublin; London | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8401912)
+🕐 Updated: 2026-12-04T09:58:40-05:00 | ID: 8401912
+
+#### 🔄 SMB Account Executive
+**Greenhouse** · asana · Sales
+📍 Chicago | 🔗 [Apply Here](https://www.asana.com/jobs/apply/8357334?gh_jid=8357334)
+🕐 Updated: 2026-12-04T09:58:30-05:00 | ID: 8357334
+
+#### 🔄 AI Research Engineer - Datadog AI Research
+**Greenhouse** · datadog · Dev Eng
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/7194969/?gh_jid=7194969)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 7194969
+
+#### 🔄 AI Research Scientist - Datadog AI Research
+**Greenhouse** · datadog · Dev Eng
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/6652564/?gh_jid=6652564)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 6652564
+
+#### 🔄 AI Research Scientist – Datadog AI Research
+**Greenhouse** · datadog · Dev Eng
+📍 New York, New York, USA; Pittsburgh, Pennsylvania, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/6572669/?gh_jid=6572669)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 6572669
+
+#### 🔄 Applied Science Intern
+**Greenhouse** · datadog · Engineering Interns
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8181440/?gh_jid=8181440)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8181440
+
+#### 🔄 Art Director - Brand
+**Greenhouse** · datadog · Creative Marketing
+📍 New York, New York, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8400585/?gh_jid=8400585)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8400585
+
+#### 🔄 Associate Customer Success Manager - Boston
+**Greenhouse** · datadog · Commercial Customer Success
+📍 Boston, Massachusetts, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8301102/?gh_jid=8301102)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8301102
+
+#### 🔄 Certification Program Lead
+**Greenhouse** · datadog · Community
+📍 California, USA, Remote; Massachusetts, USA, Remote; New York, USA, Remote; Washington, USA, Remote | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8417469/?gh_jid=8417469)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8417469
+
+#### 🔄 Certification Program Lead
+**Greenhouse** · datadog · Community
+📍 New York, New York, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8417250/?gh_jid=8417250)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8417250
+
+#### 🔄 Commercial Account Executive
+**Greenhouse** · datadog · Commercial Sales
+📍 Denver, Colorado, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/1694375/?gh_jid=1694375)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 1694375
+
+#### 🔄 Commercial Account Executive
+**Greenhouse** · datadog · Commercial Sales
+📍 Bangalore, India | 🔗 [Apply Here](https://careers.datadoghq.com/detail/6512321/?gh_jid=6512321)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 6512321
+
+#### 🔄 Commercial Account Executive (Benelux)
+**Greenhouse** · datadog · Commercial Sales
+📍 Amsterdam, The Netherlands | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8200728/?gh_jid=8200728)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8200728
+
+#### 🔄 Commercial Account Executive - Boston
+**Greenhouse** · datadog · Commercial Sales
+📍 Boston, Massachusetts, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/1497543/?gh_jid=1497543)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 1497543
+
+#### 🔄 Commercial Account Executive (DACH)
+**Greenhouse** · datadog · Commercial Sales
+📍 Amsterdam, The Netherlands; Dublin, Ireland | 🔗 [Apply Here](https://careers.datadoghq.com/detail/5283132/?gh_jid=5283132)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 5283132
+
+#### 🔄 Commercial Account Executive - France
+**Greenhouse** · datadog · Commercial Sales
+📍 Amsterdam, The Netherlands; Dublin, Ireland | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8418996/?gh_jid=8418996)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8418996
+
+#### 🔄 Commercial Account Executive - Israel
+**Greenhouse** · datadog · Commercial Sales
+📍 Tel Aviv, Israel | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8245889/?gh_jid=8245889)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8245889
+
+#### 🔄 Senior AI Research Engineer - GPU Systems & Kernels
+**Greenhouse** · datadog · Dev Eng
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8365206/?gh_jid=8365206)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8365206
+
+#### 🔄 Senior AI Research Engineer - LLM Training & Inference Infrastructure
+**Greenhouse** · datadog · Dev Eng
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8364908/?gh_jid=8364908)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8364908
+
+#### 🔄 Staff Research Scientist - Foundation & World Models
+**Greenhouse** · datadog · Dev Eng
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8385205/?gh_jid=8385205)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8385205
+
+#### 🔄 Staff Research Scientist - Foundation & World Models
+**Greenhouse** · datadog · Dev Eng
+📍 New York, New York, USA; Pittsburgh, Pennsylvania, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8261937/?gh_jid=8261937)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8261937
+
+#### 🔄 Staff Research Scientist - Post-Training for Observability Native Models
+**Greenhouse** · datadog · Dev Eng
+📍 Paris, France | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8385200/?gh_jid=8385200)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8385200
+
+#### 🔄 Staff Research Scientist - Post-Training for Observability Native Models
+**Greenhouse** · datadog · Dev Eng
+📍 New York, New York, USA; Pittsburgh, Pennsylvania, USA | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8261934/?gh_jid=8261934)
+🕐 Updated: 2026-12-04T09:55:19-05:00 | ID: 8261934
+
+#### 🔄 Sales Manager Enablement Lead
+**Greenhouse** · anthropic · Sales
+📍 San Francisco, CA | New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5390960008)
+🕐 Updated: 2026-12-04T09:55:14-05:00 | ID: 5390960008
+
+#### 🔄 Senior Software Engineer - Fullstack
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8029679002)
+🕐 Updated: 2026-12-04T09:51:06-05:00 | ID: 8029679002
+
+#### 🔄 Solution Architect - EPM - Supply Chain
+**Greenhouse** · adyen · Finance
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8105598)
+🕐 Updated: 2026-12-04T09:37:14-05:00 | ID: 8105598
+
+#### 🔄 Content Writer, Global
+**Greenhouse** · adyen · Marketing
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8242353)
+🕐 Updated: 2026-12-04T09:32:40-05:00 | ID: 8242353
+
+#### 🔄 Director, GSI Alliances EMEA
+**Greenhouse** · rubrik · Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8395431?gh_jid=8395431)
+🕐 Updated: 2026-12-04T09:32:24-05:00 | ID: 8395431
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-12-04T09:18:46-05:00 | ID: 8395112
+
+#### 🔄 Senior Financial Risk Analyst
+**Greenhouse** · adyen · Merchant Operations
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8243156)
+🕐 Updated: 2026-12-04T09:14:54-05:00 | ID: 8243156
+
+#### 🔄 Senior Manager, Endpoint Protections
+**Greenhouse** · elastic · Security - Protections
+📍 Canada | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8161819&gh_jid=8161819)
+🕐 Updated: 2026-12-04T09:04:06-05:00 | ID: 8161819
+
+#### 🔄 Senior Manager, Endpoint Protections
+**Greenhouse** · elastic · Security - Protections
+📍 United States | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8119448&gh_jid=8119448)
+🕐 Updated: 2026-12-04T09:04:06-05:00 | ID: 8119448
+
+#### 🔄 Senior Manager, Endpoint Protections
+**Greenhouse** · elastic · Security - Protections
+📍 Spain | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8161821&gh_jid=8161821)
+🕐 Updated: 2026-12-04T09:04:06-05:00 | ID: 8161821
+
+#### 🔄 Staff Engineer, Cloud Security
+**Greenhouse** · toast · R & D : Security : Cybersecurity
+📍 Remote, US | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=8267000)
+🕐 Updated: 2026-12-04T09:03:41-05:00 | ID: 8267000
+
+#### 🔄 Senior Product Manager, Payments
+**Greenhouse** · coinbase · Product
+📍 Remote - USA | 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8351170?gh_jid=8351170)
+🕐 Updated: 2026-12-04T09:02:12-05:00 | ID: 8351170
+
+#### 🔄 Sales Transformation Lead International, Specialist Sales
+**Greenhouse** · rubrik · Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8367390?gh_jid=8367390)
+🕐 Updated: 2026-12-04T08:55:11-05:00 | ID: 8367390
+
+#### 🔄 Principal Software Engineer - Global UX - Application - Platform
+**Greenhouse** · elastic · Platform - Application Experience
+📍 Greece; Portugal; Spain | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8075239&gh_jid=8075239)
+🕐 Updated: 2026-12-04T08:53:22-05:00 | ID: 8075239
+
+#### 🔄 Software Engineering Manager - Global UX - Applications - Platform
+**Greenhouse** · elastic · Platform - Cross Team
+📍 Greece; Portugal; Spain | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8301334&gh_jid=8301334)
+🕐 Updated: 2026-12-04T08:52:26-05:00 | ID: 8301334
+
+#### 🔄 Software Engineering Manager - IAM Team - Control Plane - Platform
+**Greenhouse** · elastic · Platform - Control Plane
+📍 Greece; Ireland; Poland; Portugal; Spain | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8301329&gh_jid=8301329)
+🕐 Updated: 2026-12-04T08:51:35-05:00 | ID: 8301329
+
+#### 🔄 Senior Software Engineer - Streams - Observability
+**Greenhouse** · elastic · Obs - Application Observability
+📍 Greece; Poland; Portugal; Spain | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8229992&gh_jid=8229992)
+🕐 Updated: 2026-12-04T08:50:19-05:00 | ID: 8229992
+
+#### 🔄 Principal Competitive Strategist
+**Greenhouse** · purestorage · Sales
+📍 Munich, Germany; Prague, Czech Republic; Staines, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8416609)
+🕐 Updated: 2026-12-04T08:37:34-05:00 | ID: 8416609
+
+#### 🔄 Backend Engineer, Source Code: Repository Services (Ruby)
+**Greenhouse** · gitlab · DevOps Engineering
+📍 Remote, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8922427002)
+🕐 Updated: 2026-12-04T08:37:17-05:00 | ID: 8922427002
+
+#### 🔄 BackendEngineer, Source Code: Repository Services (Ruby)
+**Greenhouse** · gitlab · DevOps Engineering
+📍 Remote, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8912709002)
+🕐 Updated: 2026-12-04T08:35:53-05:00 | ID: 8912709002
+
+#### 🔄 Senior Service Desk Analyst
+**Greenhouse** · smartsheet · IT
+📍 Bangalore, INDIA | 🔗 [Apply Here](https://job-boards.greenhouse.io/smartsheet/jobs/8436741)
+🕐 Updated: 2026-12-04T08:31:02-05:00 | ID: 8436741
+
+#### 🔄 Senior ML Ops Engineer (Experiences)
+**Greenhouse** · tripadvisor · Engineering & Technology
+📍 UK | 🔗 [Apply Here](https://job-boards.greenhouse.io/tripadvisor/jobs/8220096)
+🕐 Updated: 2026-12-04T07:56:52-05:00 | ID: 8220096
+
+#### 🔄 Strategic Account Executive, Hedge Funds
+**Greenhouse** · anthropic · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5490572008)
+🕐 Updated: 2026-12-04T07:54:43-05:00 | ID: 5490572008
+
+#### 🔄 Engineering Technical Specialist, ML Data
+**Greenhouse** · waymo · Labeling (SQA)
+📍 Hyderabad, India | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8221724)
+🕐 Updated: 2026-12-04T07:52:04-05:00 | ID: 8221724
+
+#### 🔄 Recruitment Manager (Commercial)
+**Greenhouse** · axiom · People (HR)
+📍 Chicago, Illinois, United States | 🔗 [Apply Here](https://www.axiomlaw.com/careers/headquarters/available-positions?job=8960074002&gh_jid=8960074002)
+🕐 Updated: 2026-12-04T07:44:42-05:00 | ID: 8960074002
+
+#### 🔄 Manager, Solutions Architecture
+**Greenhouse** · mongodb · Scaled Solutions Architecture
+📍 Bengaluru | 🔗 [Apply Here](https://www.mongodb.com/careers/job/?gh_jid=8418985)
+🕐 Updated: 2026-12-04T07:27:27-05:00 | ID: 8418985
+
+#### 🔄 Commercial Academy Trainer
+**Greenhouse** · adyen · Strategy & Execution
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8402905)
+🕐 Updated: 2026-12-04T07:21:49-05:00 | ID: 8402905
+
+#### 🔄 Research Scientist, Life Sciences (Chemistry)
+**Greenhouse** · anthropic · AI Research & Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5387564008)
+🕐 Updated: 2026-12-04T07:07:54-05:00 | ID: 5387564008
+
+#### 🔄 People Operations Analyst
+**Greenhouse** · axiom · People (HR)
+📍 Belfast, Northern Ireland, United Kingdom | 🔗 [Apply Here](https://www.axiomlaw.com/careers/headquarters/available-positions?job=8926791002&gh_jid=8926791002)
+🕐 Updated: 2026-12-04T07:02:30-05:00 | ID: 8926791002
+
+#### 🔄 Global Director, Total Rewards
+**Greenhouse** · payoneer · People
+📍 New York, US | 🔗 [Apply Here](https://www.payoneer.com/careers/position/8288796/?gh_jid=8288796)
+🕐 Updated: 2026-12-04T06:47:32-05:00 | ID: 8288796
+
+#### 🔄 Machine Learning Engineer, CX Intelligence
+**Greenhouse** · coinbase · Machine Learning
+📍 Remote - Brazil | 🔗 [Apply Here](https://www.coinbase.com/careers/positions/8031260?gh_jid=8031260)
+🕐 Updated: 2026-12-04T06:47:05-05:00 | ID: 8031260
+
+#### 🔄 Manager, Field Engineering
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8736498002)
+🕐 Updated: 2026-12-04T06:40:13-05:00 | ID: 8736498002
+
+#### 🔄 Manager, Field Engineering (Greater China)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8963204002)
+🕐 Updated: 2026-12-04T06:40:13-05:00 | ID: 8963204002
+
+#### 🔄 Senior Software Engineer, Applied AI
+**Greenhouse** · toast · R & D : Engineering : Shared
+📍 Bangalore | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=8345741)
+🕐 Updated: 2026-12-04T06:28:02-05:00 | ID: 8345741
+
+#### 🔄 Commercial Account Executive
+**Greenhouse** · smartsheet · Commercial Sales
+📍 Munich, DE | 🔗 [Apply Here](https://job-boards.greenhouse.io/smartsheet/jobs/8119491)
+🕐 Updated: 2026-12-04T06:21:53-05:00 | ID: 8119491
+
+#### 🔄 Recruiting Sourcer
+**Greenhouse** · datadog · Business Recruiting
+📍 Singapore, Singapore | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8398414/?gh_jid=8398414)
+🕐 Updated: 2026-12-04T06:17:18-05:00 | ID: 8398414
+
+#### 🔄 Recruiting Sourcer
+**Greenhouse** · datadog · Business Recruiting
+📍 Sydney, Australia | 🔗 [Apply Here](https://careers.datadoghq.com/detail/8329282/?gh_jid=8329282)
+🕐 Updated: 2026-12-04T06:16:13-05:00 | ID: 8329282
+
+#### 🔄 ML Ops Engineer II (Experiences)
+**Greenhouse** · tripadvisor · Engineering & Technology
+📍 UK | 🔗 [Apply Here](https://job-boards.greenhouse.io/tripadvisor/jobs/8222892)
+🕐 Updated: 2026-12-04T06:00:42-05:00 | ID: 8222892
+
+#### 🔄 Payroll Analyst - Americas
+**Greenhouse** · payoneer · WFM
+📍 Gurugram, India | 🔗 [Apply Here](https://www.payoneer.com/careers/position/8300656/?gh_jid=8300656)
+🕐 Updated: 2026-12-04T05:51:08-05:00 | ID: 8300656
+
+#### 🔄 Salesforce Developer
+**Greenhouse** · adyen · Development
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8355381)
+🕐 Updated: 2026-12-04T05:31:28-05:00 | ID: 8355381
+
+#### 🔄 Research Engineer, Computer Use
+**Greenhouse** · anthropic · AI Research & Engineering
+📍 San Francisco, CA | New York City, NY | Seattle, WA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5285246008)
+🕐 Updated: 2026-12-04T05:09:14-05:00 | ID: 5285246008
+
+#### 🔄 Lead Software Engineer
+**Greenhouse** · newrelic · Telemetry Data Platform
+📍 Bangalore, India | 🔗 [Apply Here](https://job-boards.greenhouse.io/newrelic/jobs/4970683008)
+🕐 Updated: 2026-12-04T05:01:07-05:00 | ID: 4970683008
+
+#### 🔄 Research Engineer / Research Scientist, Finetuning
+**Greenhouse** · anthropic · AI Research & Engineering
+📍 San Francisco, CA | New York City, NY | Seattle, WA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5489567008)
+🕐 Updated: 2026-12-04T05:00:37-05:00 | ID: 5489567008
+
+#### 🔄 Account Executive, Startups Platforms Scaled Grower (French fluency)
+**Greenhouse** · stripe · 1185 Account Executives (EMEA)
+📍 Dublin | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8119498)
+🕐 Updated: 2026-12-04T04:57:13-05:00 | ID: 8119498
+
+#### 🔄 Associate Customer Application Engineer (.NET, SQL, C#)
+**Greenhouse** · ivalua · Customer Support (Run)
+📍 Pune, Maharashtra - India | 🔗 [Apply Here](https://boards.greenhouse.io/ivalua/jobs/8420313?gh_jid=8420313)
+🕐 Updated: 2026-12-04T04:45:07-05:00 | ID: 8420313
+
+#### 🔄 Associate Customer Application Engineer (.NET, SQL, C#)
+**Greenhouse** · ivalua · Customer Support (Run)
+📍 Pune, Maharashtra - India | 🔗 [Apply Here](https://boards.greenhouse.io/ivalua/jobs/8080970?gh_jid=8080970)
+🕐 Updated: 2026-12-04T04:42:45-05:00 | ID: 8080970
+
+#### 🔄 Account Executive, Product Sales Specialist - Unstructured Data
+**Greenhouse** · rubrik · Sales
+📍 Paris, France | 🔗 [Apply Here](https://www.rubrik.com/company/careers/departments/job.8359500?gh_jid=8359500)
+🕐 Updated: 2026-12-04T04:37:44-05:00 | ID: 8359500
+
+#### 🔄 Senior Manager, Application Engineering
+**Greenhouse** · adyen · Infrastructure
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8329027)
+🕐 Updated: 2026-12-04T04:34:31-05:00 | ID: 8329027
+
+#### 🔄 Senior Java Software Engineer - Payments
+**Greenhouse** · adyen · Development
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/7369512)
+🕐 Updated: 2026-12-04T04:26:22-05:00 | ID: 7369512
+
+#### 🔄 デリバリーソリューションアーキテクト
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8805655002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8805655002
+
+#### 🔄 Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Bengaluru, India; Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6918763002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6918763002
+
+#### 🔄 Account Executive - Digital Native
+**Greenhouse** · databricks · Enterprise Sales
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8880398002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8880398002
+
+#### 🔄 Account Executive - Enterprise Core
+**Greenhouse** · databricks · Enterprise Sales
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910838002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910838002
+
+#### 🔄 Account Executive - Singapore
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8874579002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8874579002
+
+#### 🔄 Account Executive - Strategic Core
+**Greenhouse** · databricks · Enterprise Sales
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8880402002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8880402002
+
+#### 🔄 Accounting Data & Technology Manager
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8688861002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8688861002
+
+#### 🔄 Accounting Manager, Accounts Receivable
+**Greenhouse** · databricks · Finance
+📍 California; New York; Remote - Colorado; Remote - Georgia; Remote - Ohio; Remote - Oregon; Remote - Pennsylvania; Remote - Texas; Remote - Washington; Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8756154002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8756154002
+
+#### 🔄 AI Automation Engineer
+**Greenhouse** · databricks · Infrastructure
+📍 Costa Rica | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829033002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829033002
+
+#### 🔄 AI Engineer - FDE (Forward Deployed Engineer)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8574655002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8574655002
+
+#### 🔄 AI Engineer – Forward Deployed Engineering (AI FDE)
+**Greenhouse** · databricks · Professional Services Operations
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8546367002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8546367002
+
+#### 🔄 AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Maryland; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8760167002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8760167002
+
+#### 🔄 AI Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927179002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927179002
+
+#### 🔄 AI Forward Deployed Engineer - France
+**Greenhouse** · databricks · Professional Services Operations
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929894002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8929894002
+
+#### 🔄 AI Forward Deployed Engineer - Germany
+**Greenhouse** · databricks · Professional Services Operations
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8930374002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8930374002
+
+#### 🔄 AI Forward Deployed Engineer - Netherlands
+**Greenhouse** · databricks · Professional Services Operations
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8930378002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8930378002
+
+#### 🔄 AI Forward Deployed Engineer - Sweden
+**Greenhouse** · databricks · Professional Services Operations
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8930381002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8930381002
+
+#### 🔄 AI Sales Director
+**Greenhouse** · databricks · HQ Management
+📍 San Francisco, California; United States; West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8824171002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8824171002
+
+#### 🔄 AI Transformation Leader
+**Greenhouse** · databricks · Go To Market
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7803651002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7803651002
+
+#### 🔄 Analyst Relations Manager
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860646002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860646002
+
+#### 🔄 APJ Manufacturing & Automotive Industry GTM Leader
+**Greenhouse** · databricks · Go To Market
+📍 Seoul, South Korea; Singapore; Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8495065002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8495065002
+
+#### 🔄 Applied AI Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8933544002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8933544002
+
+#### 🔄 Applied AI Engineer
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8091041002
+
+#### 🔄 Associate Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910846002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910846002
+
+#### 🔄 Associate Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8907988002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8907988002
+
+#### 🔄 Associate Forward Deployed Engineer (FDE)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - Brazil; Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8686204002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8686204002
+
+#### 🔄 Business Development Lead, VC/PE
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 New York City, New York; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8475477002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8475477002
+
+#### 🔄 Business Development Representative
+**Greenhouse** · databricks · Sales Development
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8423165002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8423165002
+
+#### 🔄 Business Development Representative
+**Greenhouse** · databricks · Sales Development
+📍 Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8423167002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8423167002
+
+#### 🔄 Business Development Representative
+**Greenhouse** · databricks · Sales Development
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8949593002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8949593002
+
+#### 🔄 Business Development Representative (Dutch-speaking)
+**Greenhouse** · databricks · Sales Development
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8958450002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8958450002
+
+#### 🔄 Core Account Executive - Vietnam
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8438948002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8438948002
+
+#### 🔄 Corporate FP&A Manager
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8936978002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8936978002
+
+#### 🔄 Credit and Collections Manager
+**Greenhouse** · databricks · Finance
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8756138002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8756138002
+
+#### 🔄 Customer Enablement Architect
+**Greenhouse** · databricks · Education & Training
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8593373002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8593373002
+
+#### 🔄 Customer Enablement Architect (Capability Engineering & AI Adoption)
+**Greenhouse** · databricks · Education & Training
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8792853002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8792853002
+
+#### 🔄 CustomerLake Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8882986002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8882986002
+
+#### 🔄 Data Science Intern (2027 Start)
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6866538002
+
+#### 🔄 Delivery Partner Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 Northeast - United States; San Francisco, California; Seattle, Washington; Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8920618002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8920618002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Melbourne, Australia; Queensland, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8735820002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8735820002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Invested DSA
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8675566002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8675566002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8813844002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8813844002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860663002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860663002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8735814002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8735814002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8907990002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8907990002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Brisbane, Australia; Melbourne, Australia; Western Australia, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8476496002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8476496002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Invested DSA
+📍 Munich, Germany; Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870718002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870718002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8902815002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8902815002
+
+#### 🔄 Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8742059002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8742059002
+
+#### 🔄 Delivery Solutions Architect - Digital Native Business
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8736473002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8736473002
+
+#### 🔄 Delivery Solutions Architect - Financial Services
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Georgia; Illinois; Massachusetts; New York; North Carolina; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8735549002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8735549002
+
+#### 🔄 Delivery Solutions Architect - Healthcare & Life Sciences
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8735551002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8735551002
+
+#### 🔄 Delivery Solutions Architect - High-Tech & Manufacturing
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8549046002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8549046002
+
+#### 🔄 Delivery Solutions Architect - Oil & Gas
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8687483002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8687483002
+
+#### 🔄 Delivery Solutions Architect - Public Sector
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8559315002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8559315002
+
+#### 🔄 Delivery Solutions Architect - Public Sector (Defense Industrial Base)
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899463002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899463002
+
+#### 🔄 Delivery Solutions Architect - Public Sector (DOJ)
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Alabama | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899461002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899461002
+
+#### 🔄 Delivery Solutions Architect - Public Sector (DOW, DHS, Intelligence Community)
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Northeast - United States; Southwest - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899462002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899462002
+
+#### 🔄 Delivery Solutions Architect - Public Sector (Federal)
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899464002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899464002
+
+#### 🔄 Delivery Solutions Architect - Public Sector (SLED)
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899465002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899465002
+
+#### 🔄 Delivery Solutions Architect - Startups & Emerging Enterprise
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - New York; Remote - Oregon; Remote - Texas; Remote - Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8549248002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8549248002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922945002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922945002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8630011002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8630011002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8960976002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8960976002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8960960002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8960960002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8960958002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8960958002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8637736002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8637736002
+
+#### 🔄 Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8960956002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8960956002
+
+#### 🔄 Deployment Strategist - AMER Enterprise
+**Greenhouse** · databricks · Professional Services Operations
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8968061002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8968061002
+
+#### 🔄 Deployment Strategist, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922947002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922947002
+
+#### 🔄 Deputy Facility Security Officer
+**Greenhouse** · databricks · Administration
+📍 Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8811713002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8811713002
+
+#### 🔄 Digital Native Account Executive, Thailand
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8878095002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8878095002
+
+#### 🔄 Digital Native Hunter Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8644183002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8644183002
+
+#### 🔄 Digital Natives Hunter Account Executive, Nordics
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8863018002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8863018002
+
+#### 🔄 Director, Delivery Solutions Architects - Public Sector
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Maryland; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8739519002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8739519002
+
+#### 🔄 Director, Enterprise
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8603672002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8603672002
+
+#### 🔄 Director, Enterprise (NSW)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8939231002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8939231002
+
+#### 🔄 Director, Enterprise Sales, Public Sector
+**Greenhouse** · databricks · Enterprise Sales
+📍 Ottawa, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8882379002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8882379002
+
+#### 🔄 Director, Event Techology
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860669002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860669002
+
+#### 🔄 Director, Field Engineering
+**Greenhouse** · databricks · Field Engineering - Other
+📍 United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7879725002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7879725002
+
+#### 🔄 Director, Field Engineering
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8397552002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8397552002
+
+#### 🔄 Director, Field Engineering Emerging Enterprises & Startups
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8662803002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8662803002
+
+#### 🔄 Director, Lakebase Sales Specialist (Japan & Korea)
+**Greenhouse** · databricks · HQ Management
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569624002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569624002
+
+#### 🔄 Director, Lakebase Sales Specialists (Central region)
+**Greenhouse** · databricks · HQ Management
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8567843002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8567843002
+
+#### 🔄 Director of Engineering - Databricks Commercialization & Marketplace
+**Greenhouse** · databricks · Engineering
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8932679002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8932679002
+
+#### 🔄 Director of Engineering (Data Infrastructure)
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8290810002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8290810002
+
+#### 🔄 Director, Order to Revenue Compliance
+**Greenhouse** · databricks · Finance
+📍 Central - United States; West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8604585002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8604585002
+
+#### 🔄 Director, People M&A
+**Greenhouse** · databricks · People
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8637368002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8637368002
+
+#### 🔄 Director, Revenue Assurance & Ireland Country Lead
+**Greenhouse** · databricks · Finance
+📍 Ireland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8788172002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8788172002
+
+#### 🔄 Director, Strategic Partnerships
+**Greenhouse** · databricks · Business Strategy and Ops
+📍 New York City, New York; San Francisco, California; Seattle, Washington; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7795026002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7795026002
+
+#### 🔄 Director, Strategic Programs & Operations, CAO
+**Greenhouse** · databricks · Finance
+📍 West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922718002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922718002
+
+#### 🔄 Director, Technical Marketing
+**Greenhouse** · databricks · Marketing
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860667002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860667002
+
+#### 🔄 Director, Travel & Expense
+**Greenhouse** · databricks · Exec Finance
+📍 San Francisco, California; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8582308002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8582308002
+
+#### 🔄 Emerging Enterprise Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7716357002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7716357002
+
+#### 🔄 Emerging Enterprise Core Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Calgary, Canada; Montréal, Canada; Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8906591002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8906591002
+
+#### 🔄 Engagement Manager
+**Greenhouse** · databricks · Professional Services Operations
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8501186002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8501186002
+
+#### 🔄 Engineering Manager, App Traffic
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8786930002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8786930002
+
+#### 🔄 Engineering Manager - Compute Infra
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6736119002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6736119002
+
+#### 🔄 Engineering Manager, CustomerLake Profile Agents
+**Greenhouse** · databricks · Engineering
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8709386002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8709386002
+
+#### 🔄 Engineering Manager - Databricks SQL Control Plane
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8472398002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8472398002
+
+#### 🔄 Engineering Manager (Ingestion)
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8357216002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8357216002
+
+#### 🔄 Engineering Manager - Notebook Dataplane
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8940488002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8940488002
+
+#### 🔄 Engineering Manager - Streaming
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8324875002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8324875002
+
+#### 🔄 Engineering Manager - UI Platform
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8013809002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8013809002
+
+#### 🔄 Enterprise Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8920011002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8920011002
+
+#### 🔄 Enterprise Account Executive, Benelux
+**Greenhouse** · databricks · Enterprise Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8630913002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8630913002
+
+#### 🔄 Enterprise Account Executive - China
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8813191002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8813191002
+
+#### 🔄 Enterprise Account Executive - China
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - China | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8844022002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8844022002
+
+#### 🔄 Enterprise Account Executive -  Consumer and Distribution
+**Greenhouse** · databricks · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899915002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899915002
+
+#### 🔄 Enterprise Account Executive - CPG Vertical
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Colorado | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7698278002
+
+#### 🔄 Enterprise Account Executive, Federal Civilian
+**Greenhouse** · databricks · Public Sector Sales
+📍 Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8816440002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8816440002
+
+#### 🔄 Enterprise Account Executive, Federal Financials
+**Greenhouse** · databricks · Public Sector Sales
+📍 Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870724002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870724002
+
+#### 🔄 Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Illinois; Remote - New York; Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893596002
+
+#### 🔄 Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8903962002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8903962002
+
+#### 🔄 Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8932854002
+
+#### 🔄 Enterprise Account Executive, Healthcare
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8925472002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8925472002
+
+#### 🔄 Enterprise Account Executive, Healthcare
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Missouri; Remote - New York; Remote - Ohio; Remote - Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8871484002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8871484002
+
+#### 🔄 Enterprise Account Executive, Healthcare
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - New York; Remote - North Carolina | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8925467002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8925467002
+
+#### 🔄 Enterprise Account Executive - Hunter (New Logo)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910864002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910864002
+
+#### 🔄 Enterprise Account Executive, Middle-East and Africa
+**Greenhouse** · databricks · Enterprise Sales
+📍 United Arab Emirates | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8452487002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8452487002
+
+#### 🔄 Enterprise Account Executive, Nordics
+**Greenhouse** · databricks · Enterprise Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8736885002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8736885002
+
+#### 🔄 Enterprise Account Executive - Public Sector
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8206138002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8206138002
+
+#### 🔄 Enterprise Account Executive - Retail
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8582321002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8582321002
+
+#### 🔄 Enterprise Account Executive - UK Public Sector
+**Greenhouse** · databricks · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8700398002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8700398002
+
+#### 🔄 Enterprise Core Account Executive, Public Sector
+**Greenhouse** · databricks · Enterprise Sales
+📍 British Columbia, Canada; Calgary, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8582323002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8582323002
+
+#### 🔄 Enterprise Hunter Account Executive, FSI/ DIB
+**Greenhouse** · databricks · Public Sector Sales
+📍 Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870726002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870726002
+
+#### 🔄 Enterprise Hunter Account Executive, Nordics
+**Greenhouse** · databricks · Enterprise Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8855879002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8855879002
+
+#### 🔄 Enterprise Sales Director, Retail
+**Greenhouse** · databricks · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8902290002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8902290002
+
+#### 🔄 Enterprise Sales Director,  Utilities & Telco
+**Greenhouse** · databricks · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8394014002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8394014002
+
+#### 🔄 Evergreen - FDE Brazil
+**Greenhouse** · databricks · Field Engineering
+📍 Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8638732002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8638732002
+
+#### 🔄 Evergreen Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7827370002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7827370002
+
+#### 🔄 Executive Assistant
+**Greenhouse** · databricks · HQ Management
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8701067002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8701067002
+
+#### 🔄 Field Capability Manager
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8931269002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8931269002
+
+#### 🔄 Field CTO - America Industries
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8306218002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8306218002
+
+#### 🔄 Field Enablement Manager, Emerging Business & LATAM
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8701065002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8701065002
+
+#### 🔄 Field Engineering Manager, Specialist Solutions Architects - Nordics
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8677627002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8677627002
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8921476002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8921476002
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - Brazil; Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8934111002
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8540455002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8540455002
+
+#### 🔄 Forward Deployed Engineer - Emerging Enterprise & DNB
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8439047002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8439047002
+
+#### 🔄 Forward Deployed Engineer (FDE) - Public Sector
+**Greenhouse** · databricks · Professional Services Operations
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8611108002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8611108002
+
+#### 🔄 Forward Deployed Engineer - full Stack
+**Greenhouse** · databricks · Professional Services Operations
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8462016002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8462016002
+
+#### 🔄 Forward Deployed Engineer (Full-stack)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8741922002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8741922002
+
+#### 🔄 Forward Deployed Engineering - Senior Architect
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8656202002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8656202002
+
+#### 🔄 Forward Deployed Program Lead
+**Greenhouse** · databricks · Field Engineering - Other
+📍 New York City, New York; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8913000002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8913000002
+
+#### 🔄 Forward Deployed Software Engineering Manager
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910850002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910850002
+
+#### 🔄 Genie Global Sales Leader
+**Greenhouse** · databricks · Exec Sales
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8821955002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8821955002
+
+#### 🔄 Genie Sales Director (AI/BI)
+**Greenhouse** · databricks · HQ Management
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8824175002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8824175002
+
+#### 🔄 Geo Core Account Executive - Digital Natives
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937118002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937118002
+
+#### 🔄 Global SAP Consolidations Manager
+**Greenhouse** · databricks · Finance
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8688875002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8688875002
+
+#### 🔄 Global Workplace Services Manager, Events & Experiences
+**Greenhouse** · databricks · Facilities
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8603392002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8603392002
+
+#### 🔄 GTM Motions & Skills Enablement Lead
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8843892002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8843892002
+
+#### 🔄 GTM Product Enablement Lead
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8824179002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8824179002
+
+#### 🔄 GTM Recruiter (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937106002
+
+#### 🔄 GTM Talent Sourcer (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937105002
+
+#### 🔄 GTM Talent Sourcer (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8200547002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8200547002
+
+#### 🔄 GTM Talent Sourcer (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8546786002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8546786002
+
+#### 🔄 Head of Marketing - Japan
+**Greenhouse** · databricks · Marketing
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8493722002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8493722002
+
+#### 🔄 Hunter Account Executive - Indonesia
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8878066002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8878066002
+
+#### 🔄 Hunter Account Executive - Philippines
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7856268002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7856268002
+
+#### 🔄 Incident Manager
+**Greenhouse** · databricks · Support
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8407869002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8407869002
+
+#### 🔄 Industry Executive, Intel Community (AI Transformation)
+**Greenhouse** · databricks · Public Sector Sales
+📍 Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8948986002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8948986002
+
+#### 🔄 International Accounts Payable Manager
+**Greenhouse** · databricks · Finance
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8717004002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8717004002
+
+#### 🔄 Lakebase Associate Director, Financial Services
+**Greenhouse** · databricks · HQ Management
+📍 Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569483002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569483002
+
+#### 🔄 Lakebase Associate Director Specialist-Manufacturing
+**Greenhouse** · databricks · HQ Management
+📍 Atlanta, Georgia; Chicago, Illinois; Florida, United States; Kansas; New York City, New York; Remote - Illinois; Remote - Michigan; Remote - Ohio; Remote - Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569498002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569498002
+
+#### 🔄 Lakebase Associate Director Specialist-MFG
+**Greenhouse** · databricks · HQ Management
+📍 Remote - Georgia; Remote - Texas; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569506002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569506002
+
+#### 🔄 Lakebase Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569574002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569574002
+
+#### 🔄 Lakebase Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569403002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569403002
+
+#### 🔄 Lakebase Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569594002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569594002
+
+#### 🔄 Lakebase Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569533002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569533002
+
+#### 🔄 Lakebase Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 Herzliya, Israel | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569558002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569558002
+
+#### 🔄 Lakebase Sales Specialist
+**Greenhouse** · databricks · HQ Management
+📍 Milan, Italy | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569554002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569554002
+
+#### 🔄 Lakebase Sales Specialist, Associate Director (Germany)
+**Greenhouse** · databricks · HQ Management
+📍 Hesse, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569510002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569510002
+
+#### 🔄 Lakebase Sales Specialist, Associate Director (Switzerland, Austria, Eastern Europe)
+**Greenhouse** · databricks · HQ Management
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569514002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569514002
+
+#### 🔄 Lakebase Sales Specialist, Benelux
+**Greenhouse** · databricks · HQ Management
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569528002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569528002
+
+#### 🔄 Lakebase Sales Specialist (Enterprise UKI)
+**Greenhouse** · databricks · HQ Management
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569535002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569535002
+
+#### 🔄 Lakebase Sales Specialist (Greater China Region)
+**Greenhouse** · databricks · HQ Management
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569578002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569578002
+
+#### 🔄 Lakebase Sales Specialist (Greater China Region)
+**Greenhouse** · databricks · HQ Management
+📍 China | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8924844002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8924844002
+
+#### 🔄 Lakebase Sales Specialist - MEA
+**Greenhouse** · databricks · HQ Management
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569562002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569562002
+
+#### 🔄 Lakebase Sales Specialist, Nordics
+**Greenhouse** · databricks · HQ Management
+📍 Remote - Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569526002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569526002
+
+#### 🔄 Lakebase Specialist Sales
+**Greenhouse** · databricks · HQ Management
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569566002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569566002
+
+#### 🔄 Lead Counsel,  Strategic Alliances
+**Greenhouse** · databricks · Legal
+📍 Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922115002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922115002
+
+#### 🔄 Lead Engagement Manager, FDE - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Central - United States; Northeast - United States; Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8438803002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8438803002
+
+#### 🔄 Lead Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8768956002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8768956002
+
+#### 🔄 Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8892970002
+
+#### 🔄 Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8892971002
+
+#### 🔄 Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8403943002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8403943002
+
+#### 🔄 Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8892965002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8892965002
+
+#### 🔄 Lead Solutions Architect - Generative AI (EMEA Emerging DNB)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8892968002
+
+#### 🔄 Lead Solutions Architect – MedTech (Strategic Account)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885043002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885043002
+
+#### 🔄 Lead Technical Enablement Specialist, Field Capability & Readiness
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8548502002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8548502002
+
+#### 🔄 Legal Counsel, EMEA Commercial
+**Greenhouse** · databricks · Legal
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8564394002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8564394002
+
+#### 🔄 Manager, Delivery Solutions Architect - Financial Services
+**Greenhouse** · databricks · Field Engineering - FE Invested DSA
+📍 Illinois; Massachusetts; New York; Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8934249002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8934249002
+
+#### 🔄 Manager, Delivery Solutions Architects
+**Greenhouse** · databricks · Field Engineering - FE Invested DSA
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8963506002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8963506002
+
+#### 🔄 Manager, Delivery Solutions Architects
+**Greenhouse** · databricks · Field Engineering - FE Invested DSA
+📍 Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8801844002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8801844002
+
+#### 🔄 Manager, Delivery Solutions Architects - Healthcare & Life Sciences (HLS)
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8896139002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8896139002
+
+#### 🔄 Manager, Delivery Solutions Architects - Public Sector
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Central - United States; Northeast - United States; Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8926037002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8926037002
+
+#### 🔄 Manager, Delivery Solutions Architects - Toronto, ON
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8563185002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8563185002
+
+#### 🔄 Manager, Developer Relations - Open Source
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8716713002
+
+#### 🔄 Manager, Developer Relations - Open Source
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8716189002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8716189002
+
+#### 🔄 Manager, Engineering - AI/BI
+**Greenhouse** · databricks · Engineering
+📍 Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8176503002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8176503002
+
+#### 🔄 Manager, Field Engineering - Financial Services Industry
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8557075002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8557075002
+
+#### 🔄 Manager, Field Engineering France
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8491126002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8491126002
+
+#### 🔄 Manager, Field Engineering France  - Specialist Solutions Architects
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8517065002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8517065002
+
+#### 🔄 Manager, Field Engineering - Global Telecommunications
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - Georgia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8476403002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8476403002
+
+#### 🔄 Manager, Field Engineering - Global Telecommunications
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8755470002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8755470002
+
+#### 🔄 Manager, Field Engineering Italy
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Milan, Italy | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8374096002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8374096002
+
+#### 🔄 Manager, Field Engineering (Launchpad Program)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8857696002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8857696002
+
+#### 🔄 Manager, Field Engineering - MFG
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8612964002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8612964002
+
+#### 🔄 Manager, Field Engineering (Specialist) - HCLS
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Northeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8614656002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8614656002
+
+#### 🔄 Manager, Field Engineering - Strategic Digital Native Business
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8859577002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8859577002
+
+#### 🔄 Manager, Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8445817002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8445817002
+
+#### 🔄 Manager, Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899736002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899736002
+
+#### 🔄 Manager, Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8503068002
+
+#### 🔄 Manager, Global Pipeline Strategy & Sales Development Planning
+**Greenhouse** · databricks · Sales Operations
+📍 San Francisco, California; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8855539002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8855539002
+
+#### 🔄 Manager, Marketing Insights & Operations — EMEA
+**Greenhouse** · databricks · Marketing
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8735547002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8735547002
+
+#### 🔄 Manager/Sr. Manager, AI Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8630019002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8630019002
+
+#### 🔄 Named Account Executive, Health Insurance
+**Greenhouse** · databricks · Enterprise Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8883465002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8883465002
+
+#### 🔄 Named Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8766584002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8766584002
+
+#### 🔄 Named Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Arizona; California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8906055002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8906055002
+
+#### 🔄 Named Core Account Executive-Automotive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Atlanta, Georgia; Detroit, Michigan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899912002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899912002
+
+#### 🔄 Named Core Account Executive, Finland
+**Greenhouse** · databricks · Enterprise Sales
+📍 Finland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8536434002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8536434002
+
+#### 🔄 Named Core Account Executive, Gaming
+**Greenhouse** · databricks · Enterprise Sales
+📍 Los Angeles, California; Remote - California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8933257002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8933257002
+
+#### 🔄 Named Core Account Executive- Media
+**Greenhouse** · databricks · Enterprise Sales
+📍 Los Angeles, California; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937973002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937973002
+
+#### 🔄 Named Core Account Executive- Oil & Gas
+**Greenhouse** · databricks · Enterprise Sales
+📍 Austin, Texas; Dallas, Texas; Denver, Colorado; Houston, Texas; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929384002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8929384002
+
+#### 🔄 Named Core Account Executive-Oil & Gas
+**Greenhouse** · databricks · Enterprise Sales
+📍 Houston, Texas; Oklahoma | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8925470002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8925470002
+
+#### 🔄 Named Core Account Executive - Retail
+**Greenhouse** · databricks · Enterprise Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8700402002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8700402002
+
+#### 🔄 Named Core Account Executive - Thailand
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8783602002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8783602002
+
+#### 🔄 Named Enterprise Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8968292002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8968292002
+
+#### 🔄 Named Enterprise Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8536436002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8536436002
+
+#### 🔄 Named Hunter Account Executive - Digital Natives
+**Greenhouse** · databricks · Enterprise Sales
+📍 Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Denver, Colorado; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8871486002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8871486002
+
+#### 🔄 Named Hunter Account Executive - Singapore
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8916466002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8916466002
+
+#### 🔄 Named Hunter Enterprise Account Executive, Healthcare
+**Greenhouse** · databricks · Enterprise Sales
+📍 Northeast - United States; Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829296002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829296002
+
+#### 🔄 New Business Enterprise Account Executive (Public Sector)
+**Greenhouse** · databricks · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899931002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899931002
+
+#### 🔄 P2P Data & Automation Lead
+**Greenhouse** · databricks · Finance
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8633071002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8633071002
+
+#### 🔄 Partner Enablement Operations Manager
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 Bengaluru, India; Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8644000002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8644000002
+
+#### 🔄 Partner Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Indirect
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8895479002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8895479002
+
+#### 🔄 PhD GenAI Research Scientist Intern
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7011263002
+
+#### 🔄 Pre-sales Field Engineering Manager (Retail & CPG)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8936411002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8936411002
+
+#### 🔄 Principal Brand Content & AI Search Visibility
+**Greenhouse** · databricks · Marketing
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860653002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860653002
+
+#### 🔄 Principal Campaign Marketing Manager, Integrated Campaigns
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8943066002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8943066002
+
+#### 🔄 Principal Demand Generation Manager, Campaign Development
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8407917002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8407917002
+
+#### 🔄 Principal Engineer, Compute Fleet Management
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8334738002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8334738002
+
+#### 🔄 Principal Product Marketing Manager, Application Development
+**Greenhouse** · databricks · Marketing
+📍 West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8487145002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8487145002
+
+#### 🔄 Principal Security Field Engineer
+**Greenhouse** · databricks · Security
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8612863002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8612863002
+
+#### 🔄 Product Design Intern (2027 Start)
+**Greenhouse** · databricks · University Recruiting - Product
+📍 San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8787352002
+
+#### 🔄 Product Design New Grad (2027 Start)
+**Greenhouse** · databricks · University Recruiting - Product
+📍 San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8843577002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8843577002
+
+#### 🔄 Product Finance Director, AI Products & GPU Investment Strategy
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8823189002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8823189002
+
+#### 🔄 Product Finance Director, R&D Capital Allocation & Engineering Operations
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8823193002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8823193002
+
+#### 🔄 Product Finance Senior Manager, Cloud Platform Costs & Operations
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8823191002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8823191002
+
+#### 🔄 Product Management Intern (2027) - Amsterdam
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8133715002
+
+#### 🔄 Product Management Intern (2027) - Belgrade
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8863328002
+
+#### 🔄 Product Management Intern (2027) - Berlin
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8145776002
+
+#### 🔄 Product Management Intern (Summer 2027)
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Bellevue, Washington; Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6883068002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6883068002
+
+#### 🔄 Product Manager, New Grad (2027) - Amsterdam
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8133727002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8133727002
+
+#### 🔄 Product Manager, New Grad (2027) - Belgrade
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8863326002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8863326002
+
+#### 🔄 Product Manager, New Grad (2027) - Berlin
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8145800002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8145800002
+
+#### 🔄 Program Manager, Public Sector (Commercial Legal)
+**Greenhouse** · databricks · Legal
+📍 Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8802705002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8802705002
+
+#### 🔄 Public Sector Field Enablement Manager
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 Northeast - United States; Southeast - United States; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8824166002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8824166002
+
+#### 🔄 Recruiter (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8771702002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8771702002
+
+#### 🔄 Retail & Consumer Goods APAC Leader
+**Greenhouse** · databricks · Go To Market
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8495067002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8495067002
+
+#### 🔄 Revenue Operations Manager
+**Greenhouse** · databricks · Finance
+📍 West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922724002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922724002
+
+#### 🔄 Sales Specialist - Lakebase
+**Greenhouse** · databricks · HQ Management
+📍 Bengaluru, India; Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8477547002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8477547002
+
+#### 🔄 SAP Functional SME
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8679970002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8679970002
+
+#### 🔄 SAP Functional SME
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8688851002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8688851002
+
+#### 🔄 SAP Technical Lead
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8679972002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8679972002
+
+#### 🔄 Scale Solution Engineer
+**Greenhouse** · databricks · Customer Success Operations
+📍 Heredia, Costa Rica | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8779018002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8779018002
+
+#### 🔄 Senior AI Engineer - FDE (Forward Deployed Engineer)
+**Greenhouse** · databricks · Field Engineering - Indirect
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569392002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569392002
+
+#### 🔄 Senior Compensation Manager, GTM
+**Greenhouse** · databricks · People
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8627549002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8627549002
+
+#### 🔄 Senior Customer Enablement AI Programs Manager
+**Greenhouse** · databricks · Education & Training
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8194599002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8194599002
+
+#### 🔄 Senior Delivery Partner Manager, Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8933236002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8933236002
+
+#### 🔄 Senior Delivery Partner Manager, Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8931716002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8931716002
+
+#### 🔄 Senior Designated Support Engineer
+**Greenhouse** · databricks · Support
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8740680002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8740680002
+
+#### 🔄 Senior Engagement Manager, Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910866002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910866002
+
+#### 🔄 Senior Engagement Manager, Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8884904002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8884904002
+
+#### 🔄 Senior Engineering Manager - Backend
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7495457002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7495457002
+
+#### 🔄 Senior Engineering Manager for Self-Serve (Learning)
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7987657002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7987657002
+
+#### 🔄 Senior Engineering Manager for Workspace Platform
+**Greenhouse** · databricks · Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7987658002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7987658002
+
+#### 🔄 Senior Engineering Manager - Notebook Dataplane
+**Greenhouse** · databricks · Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8190108002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8190108002
+
+#### 🔄 Senior Field Technical Program Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8554840002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8554840002
+
+#### 🔄 Senior Financial Analyst - Strategic GTM Finance
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8414474002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8414474002
+
+#### 🔄 Senior Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927390002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927390002
+
+#### 🔄 Senior Forward Deployed Engineer (Full Stack Engineer)
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8916552002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8916552002
+
+#### 🔄 Senior Manager, AI Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937360002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937360002
+
+#### 🔄 Senior Manager, AI Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8948868002
+
+#### 🔄 Senior Manager, AI Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8948870002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8948870002
+
+#### 🔄 Senior Manager, AI Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8948900002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8948900002
+
+#### 🔄 Senior Manager, AI Forward Deployed Engineering - London
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8793863002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8793863002
+
+#### 🔄 Senior Manager, Capability Engineering & Customer Training, EMEA
+**Greenhouse** · databricks · Education & Training
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8964086002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8964086002
+
+#### 🔄 Senior Manager, Capability Engineering & Customer Training, EMEA
+**Greenhouse** · databricks · Education & Training
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8964093002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8964093002
+
+#### 🔄 Senior Manager, Capability Engineering & Customer Training, EMEA
+**Greenhouse** · databricks · Education & Training
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8963388002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8963388002
+
+#### 🔄 Senior Manager, Capability Engineering & Customer Training, EMEA
+**Greenhouse** · databricks · Education & Training
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8964095002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8964095002
+
+#### 🔄 Senior Manager Compensation R&D
+**Greenhouse** · databricks · People
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8384388002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8384388002
+
+#### 🔄 Senior Manager, Field Engineering Enablement – Scaled Programs and Field Capability
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8843888002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8843888002
+
+#### 🔄 Senior Manager, Global Delivery Excellence
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8644002002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8644002002
+
+#### 🔄 Senior Manager, Global Premier Support
+**Greenhouse** · databricks · Engineering
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8583146002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8583146002
+
+#### 🔄 Senior Manager, Global Premier Support
+**Greenhouse** · databricks · Support
+📍 Mountain View, California; Plano, Texas; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8422798002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8422798002
+
+#### 🔄 Senior Manager, Infrastructure Data Science
+**Greenhouse** · databricks · Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7734812002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7734812002
+
+#### 🔄 Senior Manager, Infrastructure Data Science
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7641390002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7641390002
+
+#### 🔄 Senior Manager, Real Estate & Workplace Services - India
+**Greenhouse** · databricks · Administration
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8930436002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8930436002
+
+#### 🔄 Senior ML & AI Technical Solutions Engineer
+**Greenhouse** · databricks · Support
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7845325002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7845325002
+
+#### 🔄 Senior Production Engineer - Realtime Products
+**Greenhouse** · databricks · Support
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8407875002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8407875002
+
+#### 🔄 Senior Product Specialist Partner Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Indirect
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8895472002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8895472002
+
+#### 🔄 Senior Sales Compensation Manager - Systems
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922726002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922726002
+
+#### 🔄 Senior Scale Solution Engineer (Korean-speaking; English required)
+**Greenhouse** · databricks · Customer Success Operations
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8779026002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8779026002
+
+#### 🔄 Senior Software Engineer - Access Management
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8931033002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8931033002
+
+#### 🔄 Senior Software Engineer, AI Native Web Platform
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8635216002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8635216002
+
+#### 🔄 Senior Software Engineer  - Application Traffic team
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8183195002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8183195002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7477087002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7477087002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544435002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544435002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012803002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012803002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8029671002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8029671002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=4799387002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 4799387002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6779084002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6779084002
+
+#### 🔄 Senior Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8093295002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8093295002
+
+#### 🔄 Senior Software Engineer (Backend) - AI/ML Environments
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8233899002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8233899002
+
+#### 🔄 Senior Software Engineer - Backend Infrastructure
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7647294002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7647294002
+
+#### 🔄 Senior Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012809002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012809002
+
+#### 🔄 Senior Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544383002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544383002
+
+#### 🔄 Senior Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=5048461002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 5048461002
+
+#### 🔄 Senior Software Engineer, Digital Employee Experience
+**Greenhouse** · databricks · Infrastructure
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829053002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829053002
+
+#### 🔄 Senior Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012800002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012800002
+
+#### 🔄 Senior Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=4513122002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 4513122002
+
+#### 🔄 Senior Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544325002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544325002
+
+#### 🔄 Senior Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6936994002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6936994002
+
+#### 🔄 Senior Software Engineer - Fullstack
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544403002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544403002
+
+#### 🔄 Senior Software Engineer - Fullstack
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7898766002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7898766002
+
+#### 🔄 Senior Software Engineer - Fullstack
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8099342002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8099342002
+
+#### 🔄 Senior Software Engineer - Fullstack
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=5445641002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 5445641002
+
+#### 🔄 Senior Software Engineer - Infrastructure and Tools
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6318503002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6318503002
+
+#### 🔄 Senior Software Frontend Engineer – Dashboards
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8230883002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8230883002
+
+#### 🔄 Senior Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Austin, Texas; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8819053002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8819053002
+
+#### 🔄 Senior Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8652984002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8652984002
+
+#### 🔄 Senior Solutions Architect (Banking, Financial Services)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8682362002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8682362002
+
+#### 🔄 Senior Solutions Architect - Digital Natives
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885049002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885049002
+
+#### 🔄 Senior Solutions Architect - Digital Natives
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Finland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8905967002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8905967002
+
+#### 🔄 Senior Solutions Architect - DNB Named B2B accounts
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Central - United States; Northeast - United States; Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893776002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893776002
+
+#### 🔄 Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8720251002
+
+#### 🔄 Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Milan, Italy | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8720254002
+
+#### 🔄 Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Berlin, Germany; Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8720253002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8720253002
+
+#### 🔄 Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8720252002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8720252002
+
+#### 🔄 Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8704938002
+
+#### 🔄 Senior Solutions Architect (Growth Accounts - All sectors) x 2 New Roles
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8939557002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8939557002
+
+#### 🔄 Senior Solutions Architect - Lakebase
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8567991002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8567991002
+
+#### 🔄 Senior Solutions Architect - Lakebase
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8932964002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8932964002
+
+#### 🔄 Senior Solutions Architect (Lakebase)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8568023002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8568023002
+
+#### 🔄 Senior Solutions Architect (Pre-sales) - Life Sciences
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8867686002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8867686002
+
+#### 🔄 Senior Solutions Architect - Retail / CPG x3 new roles
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8936408002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8936408002
+
+#### 🔄 Senior Solutions Architect (Transport)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7642125002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7642125002
+
+#### 🔄 Senior Specialist Solutions Architect (AI/ML)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8615245002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8615245002
+
+#### 🔄 Senior Specialist Solutions Engineer (Security, Networking, Cloud Platform)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8657553002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8657553002
+
+#### 🔄 Senior Staff Security Assurance Engineer - Public Sector
+**Greenhouse** · databricks · Security
+📍 Remote - Virginia; Remote - Washington D.C.; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8811715002
+
+#### 🔄 Senior Staff Software Engineer, AI Runtime
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8909305002
+
+#### 🔄 Senior Staff Software Engineer - App and Partner Ecosystem
+**Greenhouse** · databricks · Engineering
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7807722002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7807722002
+
+#### 🔄 Senior Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8421894002
+
+#### 🔄 Senior Staff Software Engineer (Backend)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7651345002
+
+#### 🔄 Senior Staff Software Engineer (Backend)
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7651326002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7651326002
+
+#### 🔄 Senior Staff Software Engineer - Delta
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8303020002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8303020002
+
+#### 🔄 Senior Staff Software Engineer - Delta
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7319791002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7319791002
+
+#### 🔄 Senior Staff Software Engineer - Delta
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8303017002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8303017002
+
+#### 🔄 Senior Staff Software Engineer - Delta
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8303015002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8303015002
+
+#### 🔄 Senior Staff Software Engineer - Delta
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Aarhus, Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8303014002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8303014002
+
+#### 🔄 Senior Staff Software Engineer - Enzyme
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7934466002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7934466002
+
+#### 🔄 Senior Staff Software Engineer - IAM
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7274563002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7274563002
+
+#### 🔄 Senior Staff Software Engineer - IAM
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7274557002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7274557002
+
+#### 🔄 Senior Staff Software Engineer - Lakeflow Pipelines Datasets
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8493002002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8493002002
+
+#### 🔄 Senior Staff Software Engineer- Networking
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8433583002
+
+#### 🔄 Senior Staff Software Engineer- Search Quality
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8439350002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8439350002
+
+#### 🔄 Senior Staff Software Engineer - Security Infrastructure
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7274902002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7274902002
+
+#### 🔄 Senior Staff Software Engineer - Security Infrastructure
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7274908002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7274908002
+
+#### 🔄 Senior Strategy & Execution Manager, India GTM
+**Greenhouse** · databricks · Sales Operations
+📍 Bengaluru, India; Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8928346002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8928346002
+
+#### 🔄 Senior Support Engineer (GovOps)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 McLean, Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8798215002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8798215002
+
+#### 🔄 Senior Technical Solutions Engineer (Platform)
+**Greenhouse** · databricks · Support
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7845320002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7845320002
+
+#### 🔄 Senior Technical Solutions Engineer (Platform)
+**Greenhouse** · databricks · Support
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8041698002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8041698002
+
+#### 🔄 Skills Systems Architect
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8824173002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8824173002
+
+#### 🔄 Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Aarhus, Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7737233002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7737233002
+
+#### 🔄 Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012650002
+
+#### 🔄 Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012658002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012658002
+
+#### 🔄 Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012691002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012691002
+
+#### 🔄 Software Engineer (Infrastructure)
+**Greenhouse** · databricks · Infrastructure
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829029002
+
+#### 🔄 Software Engineer, Infrastructure
+**Greenhouse** · databricks · Infrastructure
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829039002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829039002
+
+#### 🔄 Software Engineering Intern (2027)
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6865687002
+
+#### 🔄 Software Engineering Intern (2027 Start) - Aarhus
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Aarhus, Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8133710002
+
+#### 🔄 Software Engineering Intern (2027 Start) - Amsterdam
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6866534002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6866534002
+
+#### 🔄 Software Engineering Intern (2027 Start) - Belgrade
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7640764002
+
+#### 🔄 Software Engineering Intern (2027 Start) - Berlin
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6866531002
+
+#### 🔄 Software Engineering Intern (2027 Start) - London
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8847738002
+
+#### 🔄 Software Engineer - New Grad (2027 Start) - Aarhus
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 Aarhus, Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8133691002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8133691002
+
+#### 🔄 Software Engineer - New Grad (2027 Start) - London
+**Greenhouse** · databricks · University Recruiting - Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8847747002
+
+#### 🔄 Software Engineer, Web Products
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8635225002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8635225002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Arizona; California; Utah | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8605160002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8605160002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=5898477002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 5898477002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Auckland, New Zealand | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8603684002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8603684002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8607718002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8607718002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8608603002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8608603002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937362002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937350002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937350002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937340002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937340002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8934786002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8934786002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering
+📍 Melbourne, Australia; Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7606848002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7606848002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering
+📍 Mexico City | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7896350002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7896350002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Germany; Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8919008002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8919008002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 British Columbia, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910860002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910860002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885069002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885069002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885035002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885035002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8877962002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8877962002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8874892002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8874892002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8783421002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8783421002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Queensland, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8437008002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8437008002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8795446002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8795446002
+
+#### 🔄 Solutions Architect
+**Greenhouse** · databricks · Field Engineering
+📍 Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6356702002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6356702002
+
+#### 🔄 Solutions Architect - Adtech
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893716002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893716002
+
+#### 🔄 Solutions Architect - Agencies
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Northeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8909208002
+
+#### 🔄 Solutions Architect - Agencies
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8970734002
+
+#### 🔄 Solutions Architect - Banking and Capital Markets (FINS)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 New Jersey; New York City, New York; Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885039002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8755482002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8755482002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Philadelphia, Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8487768002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8487768002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - Colorado | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8569633002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Northeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8755474002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8755474002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 New Jersey | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8755492002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8755492002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8755476002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8755476002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment and Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Denver, Colorado | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8900134002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8900134002
+
+#### 🔄 Solutions Architect - Communications, Media, Entertainment & Gaming
+**Greenhouse** · databricks · Field Engineering
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6117756002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6117756002
+
+#### 🔄 Solutions Architect - Consumer Packaged Goods (CPG)
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Connecticut; Delaware; Florida; Maryland; New Jersey; Northeast - United States; Remote - Georgia; Remote - New York; Remote - North Carolina; Remote - Pennsylvania; Remote - Virginia; Remote - Washington D.C.; South Carolina; Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8780675002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8780675002
+
+#### 🔄 Solutions Architect - Core FSI
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8637781002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8637781002
+
+#### 🔄 Solutions Architect - CPG and Manufacturing
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8755662002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8755662002
+
+#### 🔄 Solutions Architect, CustomerLake
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927851002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927851002
+
+#### 🔄 Solutions Architect, CustomerLake
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8967226002
+
+#### 🔄 Solutions Architect, CustomerLake
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 Berlin, Germany; Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8967232002
+
+#### 🔄 Solutions Architect, CustomerLake
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8967229002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8967229002
+
+#### 🔄 Solutions Architect - Digital Native Business (DNB)
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8938652002
+
+#### 🔄 Solutions Architect - Digital Native Business (Geo)
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8904745002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8904745002
+
+#### 🔄 Solutions Architect - Digital Native Business (Healthtech)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8782711002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8782711002
+
+#### 🔄 Solutions Architect - Digital Natives and Startups
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Berlin, Germany; Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8917711002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8917711002
+
+#### 🔄 Solutions Architect Digital Natives & Scaleups Italy
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Milan, Italy | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8921583002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8921583002
+
+#### 🔄 Solutions Architect – Digital Sovereignty
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8932117002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8932117002
+
+#### 🔄 Solutions Architect - Emerging Enterprise
+**Greenhouse** · databricks · Field Engineering
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6328361002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6328361002
+
+#### 🔄 Solutions Architect - Emerging Enterprise (Startups)
+**Greenhouse** · databricks · Field Engineering
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6328388002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6328388002
+
+#### 🔄 Solutions Architect - Financial Services (Banking and Payments)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Atlanta, Georgia; Chicago, Illinois; Dallas, Texas; Denver, Colorado; New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8637768002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8637768002
+
+#### 🔄 Solutions Architect - Financial Services (Hunter)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Georgia; Illinois; Massachusetts; New Jersey; New York; North Carolina; Texas; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8884587002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8884587002
+
+#### 🔄 Solutions Architect - Financial Services (Insurance)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Illinois; Massachusetts; New Jersey; New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8928995002
+
+#### 🔄 Solutions Architect - Financial Services & Insurance
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8771056002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8771056002
+
+#### 🔄 Solutions Architect - FSI
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8876388002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8876388002
+
+#### 🔄 Solutions Architect - Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8951434002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8951434002
+
+#### 🔄 Solutions Architect - Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8502991002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8502991002
+
+#### 🔄 Solutions Architect - Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8951419002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8951419002
+
+#### 🔄 Solutions Architect - Games
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Arizona | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8951414002
+
+#### 🔄 Solutions Architect (Genie)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Bengaluru, India; Delhi, India; India; Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8657549002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8657549002
+
+#### 🔄 Solutions Architect Greenfield Enterprise France
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885047002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885047002
+
+#### 🔄 Solutions Architect (Growth Accounts - All sectors) x 2 New Roles
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8952359002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8952359002
+
+#### 🔄 Solutions Architect - Healthcare/Life Sciences Team (HLS)
+**Greenhouse** · databricks · Field Engineering
+📍 Remote - Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8085877002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8085877002
+
+#### 🔄 Solutions Architect - Healthcare/Life Sciences Team (HLS)
+**Greenhouse** · databricks · Field Engineering
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8231231002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8231231002
+
+#### 🔄 Solutions Architect Israel
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Israel | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8921585002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8921585002
+
+#### 🔄 Solutions Architect - Lakebase
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8567993002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8567993002
+
+#### 🔄 Solutions Architect - Lakebase, OLTP
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8568015002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8568015002
+
+#### 🔄 Solutions Architect - Manufacturing
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Remote - Illinois; Remote - Michigan; Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8661758002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8661758002
+
+#### 🔄 Solutions Architect - Manufacturing
+**Greenhouse** · databricks · Field Engineering
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6545547002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6545547002
+
+#### 🔄 Solutions Architect (Media, Entertainment and Agencies) x2 New roles
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8733726002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8733726002
+
+#### 🔄 Solutions Architect (Portuguese Speaking) Madrid Spain
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Madrid | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8653583002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8653583002
+
+#### 🔄 Solutions Architect (Pre-sales) -  FSI (Financial Services Industry)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937342002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937342002
+
+#### 🔄 Solutions Architect (Pre-sales) - Kansai Region
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Remote - Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8937336002
+
+#### 🔄 Solutions Architect (Pre-sales) – Manufacturing & Automotive
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8785053002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8785053002
+
+#### 🔄 Solutions Architect (Pre-sales) - Public Sector
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929593002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8929593002
+
+#### 🔄 Solutions Architect (Pre-sales) - Retail & Consumer Goods
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8785059002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8785059002
+
+#### 🔄 Solutions Architect (Pre-sales) - Utilities/ Energy
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8874896002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8874896002
+
+#### 🔄 Solutions Architect - Public Sector (DoW - 4th Estate)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Maryland; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8415025002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8415025002
+
+#### 🔄 Solutions Architect - Public Sector (Federal Civilian)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Maryland; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893778002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893778002
+
+#### 🔄 Solutions Architect- Public Sector (Federal Healthcare)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Maryland; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893782002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893782002
+
+#### 🔄 Solutions Architect - Retail
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Chicago, Illinois; Florida; Northeast - United States; Remote - Georgia; Remote - Massachusetts; Remote - New York; Southeast - United States; Tennessee | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893728002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893728002
+
+#### 🔄 Solutions Architect - Retail, Travel & Hospitality
+**Greenhouse** · databricks · Field Engineering
+📍 Atlanta, Georgia; Central - United States; Remote - North Carolina; West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6049142002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6049142002
+
+#### 🔄 Solutions Architect Spain
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Madrid | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8921587002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8921587002
+
+#### 🔄 Solutions Architect - Strategic High Tech
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 Remote - California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8563159002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8563159002
+
+#### 🔄 Solutions Architect - Travel, Transport, Hospitality & Logistics
+**Greenhouse** · databricks · Field Engineering - Other
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8936413002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8936413002
+
+#### 🔄 Solutions Engineer
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8886944002
+
+#### 🔄 Specialist Solutions Architect - AI/ML
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8593505002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8593505002
+
+#### 🔄 Specialist Solutions Architect - AI/ML
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8585164002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8585164002
+
+#### 🔄 Specialist Solutions Architect - AI/ML (Healthcare & Life Sciences)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8717331002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8717331002
+
+#### 🔄 Specialist Solutions Architect - AWS Infrastructure & AI Platform
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8957103002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8957103002
+
+#### 🔄 Specialist Solutions Architect - Azure Infrastructure & AI Platform
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8952028002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8952028002
+
+#### 🔄 Specialist Solutions Architect - Data Engineering
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870159002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870159002
+
+#### 🔄 Specialist Solutions Architect - Data Engineering & Warehousing (Financial Services)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8692962002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8692962002
+
+#### 🔄 Specialist Solutions Architect (Data Warehousing)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8855171002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8855171002
+
+#### 🔄 Specialist Solutions Architect (Security)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8785055002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8785055002
+
+#### 🔄 Sr. Automation Engineer - IT Asset Management
+**Greenhouse** · databricks · Infrastructure
+📍 Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829047002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829047002
+
+#### 🔄 Sr Compensation Manager, International
+**Greenhouse** · databricks · People
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8627551002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8627551002
+
+#### 🔄 Sr. Counsel, Channel & Partners
+**Greenhouse** · databricks · Legal
+📍 Bellevue, Washington; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8802708002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8802708002
+
+#### 🔄 Sr. Counsel, Commercial (Healthcare & Life Sciences)
+**Greenhouse** · databricks · Legal
+📍 Chicago, Illinois; Denver, Colorado; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8570009002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8570009002
+
+#### 🔄 Sr. Counsel, Competition
+**Greenhouse** · databricks · Legal
+📍 Bellevue, Washington; Seattle, Washington; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8459031002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8459031002
+
+#### 🔄 Sr. Counsel, Employment
+**Greenhouse** · databricks · Legal
+📍 Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Denver, Colorado; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922120002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922120002
+
+#### 🔄 Sr. Counsel, Privacy Compliance
+**Greenhouse** · databricks · Legal
+📍 Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Denver, Colorado; Seattle, Washington; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8645429002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8645429002
+
+#### 🔄 Sr. Counsel, Product
+**Greenhouse** · databricks · Legal
+📍 Bellevue, Washington; Mountain View, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922118002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922118002
+
+#### 🔄 Sr. Delivery Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Invested DSA
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870714002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870714002
+
+#### 🔄 Sr. Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8583353002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8583353002
+
+#### 🔄 Sr. Delivery Solutions Architect
+**Greenhouse** · databricks · Delivery Solutions Architects
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8849858002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8849858002
+
+#### 🔄 Sr. Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922941002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922941002
+
+#### 🔄 Sr. Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922951002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922951002
+
+#### 🔄 Sr. Designated Support Engineer
+**Greenhouse** · databricks · Support
+📍 Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8817828002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8817828002
+
+#### 🔄 Sr Designated Support Engineer
+**Greenhouse** · databricks · Engineering
+📍 New York; Plano, Texas; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7839474002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7839474002
+
+#### 🔄 Sr. Designated Support Engineer
+**Greenhouse** · databricks · Support
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8125173002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8125173002
+
+#### 🔄 Sr. Designated Support Engineer - Spark
+**Greenhouse** · databricks · Support
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8661520002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8661520002
+
+#### 🔄 Sr. Designated Support Engineer - Spark
+**Greenhouse** · databricks · Support
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8907735002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8907735002
+
+#### 🔄 Sr. Director, Americas Field Marketing
+**Greenhouse** · databricks · Exec Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8636157002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8636157002
+
+#### 🔄 Sr. Engagement Manager
+**Greenhouse** · databricks · Professional Services Operations
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8469396002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8469396002
+
+#### 🔄 Sr. Engagement Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 Munich, Germany; Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885045002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885045002
+
+#### 🔄 Sr. Engagement Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8829903002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8829903002
+
+#### 🔄 Sr. Engagement Manager, Forward Deployed Engineering - Public Sector
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - Virginia; Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8490644002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8490644002
+
+#### 🔄 Sr. Engagement Manager (Service Sales Executive)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922943002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922943002
+
+#### 🔄 Sr. Engineering Manager - Agentic Service Platform
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8510921002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8510921002
+
+#### 🔄 Sr. Engineering Manager - Notebook Foundations
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8961261002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8961261002
+
+#### 🔄 Sr. Engineering Manager - Pipelines Engine
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8467083002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8467083002
+
+#### 🔄 Sr. Field Technical Program Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8586857002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8586857002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8739462002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8739462002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Austin, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8657065002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8657065002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8739458002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8739458002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Western Australia, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8514430002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8514430002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8739474002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8739474002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8739484002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8739484002
+
+#### 🔄 Sr. Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8739465002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8739465002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Philadelphia, Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494153002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494153002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461163002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Austin, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461219002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461219002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Dallas, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461218002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461218002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Los Angeles, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461168002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461168002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461251002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461251002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Raleigh, North Carolina | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461258002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461258002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461241002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461241002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Atlanta, Georgia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461239002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461239002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461226002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461226002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Denver, Colorado | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461243002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461243002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461193002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461193002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Boston, Massachusetts | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461222002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461222002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games
+**Greenhouse** · databricks · Professional Services Operations
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8461220002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8461220002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Digital Native Business
+**Greenhouse** · databricks · Professional Services Operations
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8647743002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8647743002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Digital Native Business
+**Greenhouse** · databricks · Professional Services Operations
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8488399002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8488399002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Digital Native Business
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8807033002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8807033002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Digital Native Business
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8807049002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8807049002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Digital Native Business
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8807063002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8807063002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Digital Native Business
+**Greenhouse** · databricks · Professional Services Operations
+📍 West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8807081002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8807081002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592952002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592952002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592938002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592938002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Philadelphia, Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592939002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592939002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Dallas, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592928002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592928002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Atlanta, Georgia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592908002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592908002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592942002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592942002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Boston, Massachusetts | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592937002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592937002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Central - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8438791002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8438791002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Financial Services
+**Greenhouse** · databricks · Professional Services Operations
+📍 Charlotte, North Carolina | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8592951002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8592951002
+
+#### 🔄 Sr. Forward Deployed Engineer - FDE (Fullstack)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Belgrade, Serbia; Munich, Germany; Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8782216002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8782216002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Austin, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494145002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494145002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Dallas, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494144002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494144002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Atlanta, Georgia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494146002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494146002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Chicago, Illinois | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494143002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494143002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Philadelphia, Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494148002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494148002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 Boston, Massachusetts | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494142002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494142002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences
+**Greenhouse** · databricks · Professional Services Operations
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8371312002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8371312002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Manufacturing
+**Greenhouse** · databricks · Professional Services Operations
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494156002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494156002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Manufacturing
+**Greenhouse** · databricks · Professional Services Operations
+📍 Philadelphia, Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494155002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494155002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Manufacturing
+**Greenhouse** · databricks · Professional Services Operations
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8341313002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8341313002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Manufacturing
+**Greenhouse** · databricks · Professional Services Operations
+📍 Boston, Massachusetts | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8494154002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8494154002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Public Sector
+**Greenhouse** · databricks · Professional Services Operations
+📍 Alabama; Chicago, Illinois; Columbus, Ohio; Connecticut; Florida; Indiana; Maryland; New Jersey; Remote - Arizona; Remote - California; Remote - Colorado; Remote - Georgia; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - North Carolina; Remote - Ohio; Remote - Pennsylvania; Remote - Texas; Remote - Virginia; Remote - Washington D.C.; San Diego, California; South Carolina | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8657488002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8657488002
+
+#### 🔄 Sr. Forward Deployed Engineer (FDE) - Public Sector/National Security
+**Greenhouse** · databricks · Professional Services Operations
+📍 Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8657478002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8657478002
+
+#### 🔄 Sr. Forward Deployed Engineer (Full-stack)
+**Greenhouse** · databricks · Professional Services Operations
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8741925002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8741925002
+
+#### 🔄 Sr. Forward Deployed Engineer - Public Sector
+**Greenhouse** · databricks · Professional Services Operations
+📍 Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8823788002
+
+#### 🔄 Sr. Industry Marketing Manager, Manufacturing & Supply Chain
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8702736002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8702736002
+
+#### 🔄 Sr. Industry Marketing Manager, Startups
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8638650002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8638650002
+
+#### 🔄 Sr. IT Site Reliability Software Engineer
+**Greenhouse** · databricks · Infrastructure
+📍 Costa Rica | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8493168002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8493168002
+
+#### 🔄 Sr. Legal Counsel, International Public Sector Compliance
+**Greenhouse** · databricks · Legal
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8959902002
+
+#### 🔄 Sr. Legal Counsel, International Public Sector Compliance
+**Greenhouse** · databricks · Legal
+📍 Ireland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8750820002
+
+#### 🔄 Sr. Manager – Data & AI Support Engineering
+**Greenhouse** · databricks · Support
+📍 Plano, Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7914730002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7914730002
+
+#### 🔄 Sr. Manager, Engineering - AI/BI
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8862144002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8862144002
+
+#### 🔄 Sr. Manager, Engineering - Search
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7959180002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7959180002
+
+#### 🔄 Sr. Manager, Field Engineering
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 Chicago, Illinois; Connecticut; New Jersey; Remote - New York; Remote - Washington D.C.; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8732052002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8732052002
+
+#### 🔄 Sr.Manager Field Engineering, Digital Natives & Emerging Enterprise France
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8693190002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8693190002
+
+#### 🔄 Sr. Manager, Field Engineering - Emerging Enterprise
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8682223002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8682223002
+
+#### 🔄 Sr. Manager, Field Engineering - Enterprise
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8397554002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8397554002
+
+#### 🔄 Sr. Manager, Field Engineering - Financial Services (Hunter)
+**Greenhouse** · databricks · Field Engineering
+📍 Georgia; Illinois; New York; North Carolina; Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7762173002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7762173002
+
+#### 🔄 Sr. Manager, Field Engineering - Real Money Games
+**Greenhouse** · databricks · Field Engineering - Other
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8586534002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8586534002
+
+#### 🔄 Sr. Manager, Field Engineering - Telco
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8612968002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8612968002
+
+#### 🔄 Sr. Manager, Order to Revenue IT Compliance
+**Greenhouse** · databricks · Finance
+📍 Central - United States; West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8756136002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8756136002
+
+#### 🔄 Sr. Manager, Order to Revenue Process Compliance
+**Greenhouse** · databricks · Finance
+📍 Central - United States; West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8756150002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8756150002
+
+#### 🔄 Sr. Manager, Sales Development
+**Greenhouse** · databricks · Sales Development
+📍 Seoul, South Korea | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8839016002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8839016002
+
+#### 🔄 Sr. Manager, Sales Development
+**Greenhouse** · databricks · Sales Development
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8741927002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8741927002
+
+#### 🔄 Sr. Manager, Security — Continuous Monitoring v 2.0
+**Greenhouse** · databricks · Security
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8470847002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8470847002
+
+#### 🔄 Sr. Partner Marketing Manager, AWS & AI Partners
+**Greenhouse** · databricks · Marketing
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860665002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860665002
+
+#### 🔄 Sr. Partner Solutions Architect - Customer Lake & Lakewatch
+**Greenhouse** · databricks · Field Engineering - Other
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8807797002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8807797002
+
+#### 🔄 Sr. Payroll Analyst
+**Greenhouse** · databricks · Finance
+📍 Remote - California; Remote - New York; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922732002
+
+#### 🔄 Sr Platform Monitoring Engineer
+**Greenhouse** · databricks · Support
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8407913002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8407913002
+
+#### 🔄 Sr Production Engineer- Public Sector
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8517577002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8517577002
+
+#### 🔄 Sr. Product Manager, Compute Platform
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8200284002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8200284002
+
+#### 🔄 Sr. Product Manager, Compute Platform
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8200462002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8200462002
+
+#### 🔄 Sr. Product Manager, Databricks AI
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8136071002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8136071002
+
+#### 🔄 Sr. Product Manager, Databricks AI
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8136204002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8136204002
+
+#### 🔄 Sr. Product Manager, Databricks Free Edition
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7680573002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7680573002
+
+#### 🔄 Sr. Product Manager, Databricks Free Edition
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8235785002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8235785002
+
+#### 🔄 Sr. Product Manager, Databricks Repos
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8326570002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8326570002
+
+#### 🔄 Sr. Product Manager, Databricks Repos
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8326513002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8326513002
+
+#### 🔄 Sr. Product Manager, Data Engineering
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6322654002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6322654002
+
+#### 🔄 Sr. Product Manager, Data Governance
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7863522002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7863522002
+
+#### 🔄 Sr. Product Manager, Data Governance
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7863365002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7863365002
+
+#### 🔄 Sr Product Manager, Employee Experience
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8203285002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8203285002
+
+#### 🔄 Sr. Product Manager, Lakebase/Lakehouse
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8876675002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8876675002
+
+#### 🔄 Sr. Product Manager, Lakebase/Lakehouse
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8811265002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8811265002
+
+#### 🔄 Sr. Product Manager, Lakeflow
+**Greenhouse** · databricks · Product
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8186386002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8186386002
+
+#### 🔄 Sr. Product Marketing Manager, Lakewatch & Agentic Apps
+**Greenhouse** · databricks · Marketing
+📍 West Coast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8493857002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8493857002
+
+#### 🔄 Sr. Public Relations Manager
+**Greenhouse** · databricks · Marketing
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8860657002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8860657002
+
+#### 🔄 Sr. Recruiter
+**Greenhouse** · databricks · Recruiting
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8872760002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8872760002
+
+#### 🔄 Sr. Recruiter, GTM – Field Engineering (Contract)
+**Greenhouse** · databricks · Recruiting
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8587088002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8587088002
+
+#### 🔄 Sr. Regional Marketing Manager - UKI
+**Greenhouse** · databricks · Marketing
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8943064002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8943064002
+
+#### 🔄 Sr. Research Scientist - Agent Flywheel
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8940421002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8940421002
+
+#### 🔄 Sr. Security Engineer, Enterprise Security
+**Greenhouse** · databricks · Security
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8841962002
+
+#### 🔄 Sr Software Engineer, Agentic Applications
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8220814002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8220814002
+
+#### 🔄 Sr Software Engineer - Agentic Applications (Full Stack)
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8679982002
+
+#### 🔄 Sr. Software Engineer - AI Gateway
+**Greenhouse** · databricks · Engineering
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8379331002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8379331002
+
+#### 🔄 Sr. Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Aarhus, Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7643201002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7643201002
+
+#### 🔄 Sr Software Engineer- Customer Experience Intelligence (CXI)
+**Greenhouse** · databricks · Support
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8416951002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8416951002
+
+#### 🔄 Sr Software Engineer- CXI
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8617901002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8617901002
+
+#### 🔄 Sr. Software Engineer- Databricks AI
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8924868002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8924868002
+
+#### 🔄 Sr Software Engineer, Infrastructure
+**Greenhouse** · databricks · Infrastructure
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8493170002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8493170002
+
+#### 🔄 Sr. Software Engineer - Ingestion Core team
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8815669002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8815669002
+
+#### 🔄 Sr. Software Engineer - Observability
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7925560002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7925560002
+
+#### 🔄 Sr Software Engineer -Public Sector
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 McLean, Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8512856002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8512856002
+
+#### 🔄 Sr. Software Engineer - Storage I/O
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7477627002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7477627002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8789428002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8789428002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Queensland, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8537033002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8537033002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Auckland, New Zealand | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8785045002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8785045002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8476064002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8476064002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Northeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8632383002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8632383002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8753679002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8753679002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8859538002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8859538002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8874902002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8874902002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Milan, Italy | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8675570002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8675570002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8720995002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8720995002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927839002
+
+#### 🔄 Sr. Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Melbourne, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8959562002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8959562002
+
+#### 🔄 Sr. Solutions Architect - AI Natives Business
+**Greenhouse** · databricks · Field Engineering - FE Direct Emerging
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893720002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893720002
+
+#### 🔄 Sr. Solutions Architect - Automotive
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8721003002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8721003002
+
+#### 🔄 Sr. Solutions Architect (CustomerLake)
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8762366002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8762366002
+
+#### 🔄 Sr. Solutions Architect - Digital Native Business (Strategic Accounts)
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Remote - California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8567963002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8567963002
+
+#### 🔄 Sr. Solutions Architect (Energy)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Melbourne, Australia; Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8926307002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8926307002
+
+#### 🔄 Sr. Solutions Architect - Financial Services (Banking and Payments)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Connecticut; Massachusetts; New York; North Carolina; St. Louis, Missouri; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8480642002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8480642002
+
+#### 🔄 Sr. Solutions Architect - Financial Services (Hunter)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Georgia; Illinois; Massachusetts; New York; North Carolina; Texas; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8567961002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8567961002
+
+#### 🔄 Sr. Solutions Architect - Financial Services (Strategic Banking)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Massachusetts; New Jersey; New York; North Carolina; Pennsylvania | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8948988002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8948988002
+
+#### 🔄 Sr. Solutions Architect France
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885041002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885041002
+
+#### 🔄 Sr. Solutions Architect - FSI
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8720999002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8720999002
+
+#### 🔄 Sr. Solutions Architect (Greater China)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8849932002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8849932002
+
+#### 🔄 Sr. Solutions Architect (Lakebase)
+**Greenhouse** · databricks · Field Engineering - Unassigned and Exec
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8568025002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8568025002
+
+#### 🔄 Sr. Solutions Architect - Public Sector (LEAPS)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 Maryland; Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910858002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910858002
+
+#### 🔄 Sr. Solutions Architect - Public Sector (Manufacturing / Supply Chain)
+**Greenhouse** · databricks · Field Engineering - FE Direct Regulated
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893767002
+
+#### 🔄 Sr. Solutions Architect - Retail, Travel & Hospitality
+**Greenhouse** · databricks · Field Engineering
+📍 Atlanta, Georgia; Chicago, Illinois; Dallas, Texas; Phoenix, Arizona; Portland, Oregon; Remote - California; Remote - North Carolina; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8221491002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8221491002
+
+#### 🔄 Sr. Solutions Architect - Teleco
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8747038002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8747038002
+
+#### 🔄 Sr. Solutions Architect - Travel and Hospitality
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Austin, Texas; Chicago, Illinois; Dallas, Texas; Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8886517002
+
+#### 🔄 Sr. Solutions Engineer
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Chicago, Illinois; Remote - California; Remote - New York; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8918565002
+
+#### 🔄 Sr. Solutions Engineer
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8783420002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8783420002
+
+#### 🔄 Sr. Solutions Engineer
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8906869002
+
+#### 🔄 Sr. Solutions Engineer
+**Greenhouse** · databricks · Field Engineering - FE Direct Enterprise
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8925851002
+
+#### 🔄 Sr. Solutions Engineer (Pre-sales) - Digital Native Business (DNB)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8785041002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8785041002
+
+#### 🔄 Sr. Solutions Engineer (Pre-sales) - Hunter (New Logo)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929603002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8929603002
+
+#### 🔄 Sr. Specialist Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927382002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927382002
+
+#### 🔄 Sr. Specialist Solutions Architect
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Melbourne, Australia; Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8625656002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8625656002
+
+#### 🔄 Sr. Specialist Solutions Architect (AI/ML)
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8762362002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8762362002
+
+#### 🔄 Sr. Specialist Solutions Architect -AI&ML Engineer
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Israel | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8784103002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8784103002
+
+#### 🔄 Sr. Specialist Solutions Architect - Platform Security and Cloud Infrastructure
+**Greenhouse** · databricks · Field Engineering - Other
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910988002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910988002
+
+#### 🔄 Sr. Staff Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8555674002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8555674002
+
+#### 🔄 Sr. Staff Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - Washington D.C.; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8951023002
+
+#### 🔄 Sr. Staff Fullstack Engineer, Agentic Applications
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8220902002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8220902002
+
+#### 🔄 Sr. Staff Global Customer Enablement Partnership Lead
+**Greenhouse** · databricks · Education & Training
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8780673002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8780673002
+
+#### 🔄 Sr Staff Production Engineer- Public Sector
+**Greenhouse** · databricks · Engineering
+📍 Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8519396002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8519396002
+
+#### 🔄 Sr. Staff Product Security Engineer
+**Greenhouse** · databricks · Security
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8614587002
+
+#### 🔄 Sr. Staff Security Software Engineer - Agentic Security Engineering
+**Greenhouse** · databricks · Security
+📍 Remote - California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8612865002
+
+#### 🔄 Sr. Staff Software Engineer, Agentic Applications
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8635182002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8635182002
+
+#### 🔄 Sr. Staff Software Engineer, Agentic Applications
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927749002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927749002
+
+#### 🔄 Sr Staff Software Engineer (Backend)
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7630152002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7630152002
+
+#### 🔄 Sr. Staff Software Engineer - Managed Tables
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8555864002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8555864002
+
+#### 🔄 Sr.Staff Software Engineer- Network Platform
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8462811002
+
+#### 🔄 Sr. Staff Software Engineer — Observability, Insights & Governance
+**Greenhouse** · databricks · Engineering
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8575251002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8575251002
+
+#### 🔄 Sr. Staff Software Engineer — Observability, Insights & Governance
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8575248002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8575248002
+
+#### 🔄 Sr. Staff Software Engineer - Unity Catalog Data Governance
+**Greenhouse** · databricks · Exec Engineering
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7993609002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7993609002
+
+#### 🔄 Sr Staff Strategic Product Operations Manager
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8524420002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8524420002
+
+#### 🔄 Sr Staff Strategic Product Operations Manager
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8524422002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8524422002
+
+#### 🔄 Sr. Staff Technical Program Manager - Reliability
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8445428002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8445428002
+
+#### 🔄 Sr. Staff Technical Program Manager - Reliability
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8445423002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8445423002
+
+#### 🔄 Sr Staff Technical Program Manager- Security
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8818577002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8818577002
+
+#### 🔄 Sr Staff Technical Program Manager- Security
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8818416002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8818416002
+
+#### 🔄 Sr. Strategy & Execution Manager, ASEAN & GCR GTM
+**Greenhouse** · databricks · Sales Operations
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8969701002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8969701002
+
+#### 🔄 Sr. Strategy & Operations Program Lead, Accenture Business Group
+**Greenhouse** · databricks · Business Development
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8439170002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8439170002
+
+#### 🔄 Sr. Technical Program Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 USCA | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927394002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927394002
+
+#### 🔄 Sr. Technical Program Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 USCA | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8950952002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8950952002
+
+#### 🔄 Sr. Technical Program Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922954002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922954002
+
+#### 🔄 Sr. Technical Program Manager, FDE
+**Greenhouse** · databricks · Professional Services Operations
+📍 USCA | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8950954002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8950954002
+
+#### 🔄 Sr Technical Solutions Engineering
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 McLean, Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8589172002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8589172002
+
+#### 🔄 Sr. Technical Solutions Engineer - Platform (Support)
+**Greenhouse** · databricks · Support
+📍 Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8337391002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8337391002
+
+#### 🔄 Sr. Technology Partner Director, Product Partnerships
+**Greenhouse** · databricks · Product
+📍 Remote - California; Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8922572002
+
+#### 🔄 Sr. Technology Partner Director, Security & Observability ISV Partnerships
+**Greenhouse** · databricks · Product
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8936511002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8936511002
+
+#### 🔄 Sr Video Producer
+**Greenhouse** · databricks · Infrastructure
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8816442002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8816442002
+
+#### 🔄 Staff Backend Software Engineer- (AI Platform)
+**Greenhouse** · databricks · Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8367021002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8367021002
+
+#### 🔄 Staff Backline Engineer – ML/AI
+**Greenhouse** · databricks · Support
+📍 Bellevue, Washington; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7872746002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7872746002
+
+#### 🔄 Staff Deployment Strategist
+**Greenhouse** · databricks · Professional Services Operations
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8960967002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8960967002
+
+#### 🔄 Staff Designated Support Engineer
+**Greenhouse** · databricks · Support
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8661524002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8661524002
+
+#### 🔄 Staff Developer Advocate, AI and Machine Learning
+**Greenhouse** · databricks · University Recruiting - Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8716192002
+
+#### 🔄 Staff Developer Advocate, Open Source — Omnigent
+**Greenhouse** · databricks · University Recruiting - Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8716730002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8716730002
+
+#### 🔄 Staff Developer Advocate, Open Source — Omnigent
+**Greenhouse** · databricks · University Recruiting - Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8716187002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8716187002
+
+#### 🔄 Staff Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Berlin, Germany; Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8653264002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8653264002
+
+#### 🔄 Staff Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 USCA | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8893780002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8893780002
+
+#### 🔄 Staff Forward Deployed Engineer
+**Greenhouse** · databricks · Professional Services Operations
+📍 Remote - India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8530855002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8530855002
+
+#### 🔄 Staff Fullstack Engineer
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6704975002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6704975002
+
+#### 🔄 Staff Fullstack Engineer, Agentic Applications
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8220840002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8220840002
+
+#### 🔄 Staff Fullstack Engineer, Agentic Applications
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8220836002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8220836002
+
+#### 🔄 Staff Machine Learning Engineer
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8401114002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8401114002
+
+#### 🔄 Staff Machine Learning Engineer, CustomerLake (ML/LLM)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8923831002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8923831002
+
+#### 🔄 Staff Partner Engineer, Azure
+**Greenhouse** · databricks · Product
+📍 New York City, New York; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8508943002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8508943002
+
+#### 🔄 Staff People Partner, Corporate Functions
+**Greenhouse** · databricks · People
+📍 Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8869088002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8869088002
+
+#### 🔄 Staff Product Designer, Agentic Coding
+**Greenhouse** · databricks · Product
+📍 Mountain View, California; San Francisco, California; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8854693002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8854693002
+
+#### 🔄 Staff Product Designer, AI Products
+**Greenhouse** · databricks · Product
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8584704002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8584704002
+
+#### 🔄 Staff Production Engineer- Public Sector
+**Greenhouse** · databricks · Engineering
+📍 Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8519350002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8519350002
+
+#### 🔄 Staff Product Manager
+**Greenhouse** · databricks · Product
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7649411002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7649411002
+
+#### 🔄 Staff Product Manager
+**Greenhouse** · databricks · Product
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7649409002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7649409002
+
+#### 🔄 Staff Product Manager, Agentic AI Applications
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8560772002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8560772002
+
+#### 🔄 Staff Product Manager, SAP
+**Greenhouse** · databricks · Integration, Data, Engineering and Applications
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8679974002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8679974002
+
+#### 🔄 Staff Product Manager, Security
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7110499002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7110499002
+
+#### 🔄 Staff Product Manager, Security
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7110509002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7110509002
+
+#### 🔄 Staff Product Manager, Serverless Workspaces
+**Greenhouse** · databricks · Product
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8427954002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8427954002
+
+#### 🔄 Staff Product Manager, Serverless Workspaces
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8420607002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8420607002
+
+#### 🔄 Staff Product Manager, US Public Sector
+**Greenhouse** · databricks · Product
+📍 Remote - Virginia; Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8831555002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8831555002
+
+#### 🔄 Staff Security Assurance Engineer
+**Greenhouse** · databricks · Security
+📍 Remote - Washington D.C.; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8430837002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8430837002
+
+#### 🔄 Staff Security Detection Engineer
+**Greenhouse** · databricks · Security
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8184634002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8184634002
+
+#### 🔄 Staff Security Engineer, Incident Response
+**Greenhouse** · databricks · Security
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8841960002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8841960002
+
+#### 🔄 Staff Security Engineer, Incident Response
+**Greenhouse** · databricks · Security
+📍 Belgium; Croatia; Finland; Ireland; Israel; Norway; Portugal; Remote - Denmark; Remote - France; Remote - Germany; Remote - Italy; Remote - Netherlands; Remote - Spain; Remote - Sweden; Remote - United Kingdom; Saudi Arabia; Serbia; Sweden; Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8612868002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8612868002
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7651346002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7651346002
+
+#### 🔄 Staff Software Engineer, Ads Measurement & Orchestration
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8760165002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8760165002
+
+#### 🔄 Staff Software Engineer - AI Gateway
+**Greenhouse** · databricks · Engineering
+📍 New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8468436002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8468436002
+
+#### 🔄 Staff Software Engineer - AI Research Infrastructure
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8552484002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8552484002
+
+#### 🔄 Staff Software Engineer, AI Runtime
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8582271002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8582271002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=5408888002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 5408888002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Berlin, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7984907002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7984907002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8029674002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8029674002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012814002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012814002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6779232002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6779232002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6779233002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6779233002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544443002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544443002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8093293002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8093293002
+
+#### 🔄 Staff Software Engineer - Backend
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Aarhus, Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7642799002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7642799002
+
+#### 🔄 Staff Software Engineer - Customer Engagement & Docs Platform
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8032546002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8032546002
+
+#### 🔄 Staff Software Engineer – Customer Experience Intelligence
+**Greenhouse** · databricks · Support
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8416959002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8416959002
+
+#### 🔄 Staff Software Engineer- CXI
+**Greenhouse** · databricks · Support
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8584144002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8584144002
+
+#### 🔄 Staff Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544386002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544386002
+
+#### 🔄 Staff Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=5646866002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 5646866002
+
+#### 🔄 Staff Software Engineer - Database Engine Internals
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012818002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012818002
+
+#### 🔄 Staff Software Engineer - Databases
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7601565002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7601565002
+
+#### 🔄 Staff Software Engineer- Databricks AI
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8926498002
+
+#### 🔄 Staff Software Engineer, Data Collection (Tags & SDKs)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8760176002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8760176002
+
+#### 🔄 Staff Software Engineer - Data Platform
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7601572002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7601572002
+
+#### 🔄 Staff Software Engineer (Data Platform)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7652016002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7652016002
+
+#### 🔄 Staff Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6544364002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6544364002
+
+#### 🔄 Staff Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Belgrade, Serbia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8012831002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8012831002
+
+#### 🔄 Staff Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=6937001002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 6937001002
+
+#### 🔄 Staff Software Engineer - Distributed Data Systems
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=5646855002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 5646855002
+
+#### 🔄 Staff Software Engineer- Foundation Model Inference
+**Greenhouse** · databricks · Engineering
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8649279002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8649279002
+
+#### 🔄 Staff Software Engineer - Frontend (NYC)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8384595002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8384595002
+
+#### 🔄 Staff Software Engineer - Fullstack
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Vancouver, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8099343002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8099343002
+
+#### 🔄 Staff Software Engineer, Fullstack - AI Product (NYC)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8509534002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8509534002
+
+#### 🔄 Staff Software Engineer - GenAI inference
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8202698002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8202698002
+
+#### 🔄 Staff Software Engineer – Genie One Mobile & Desktop
+**Greenhouse** · databricks · Engineering
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8692516002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8692516002
+
+#### 🔄 Staff Software Engineer - IAM
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7994801002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7994801002
+
+#### 🔄 Staff Software Engineer - IAM
+**Greenhouse** · databricks · Executive Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7994790002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7994790002
+
+#### 🔄 Staff Software Engineer - Ingestion
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8201686002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8201686002
+
+#### 🔄 Staff Software Engineer - Ingestion
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8200692002
+
+#### 🔄 Staff Software Engineer, Lakeflow Pipelines DR
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8798198002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8798198002
+
+#### 🔄 Staff Software Engineer - Money Team
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7111068002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7111068002
+
+#### 🔄 Staff Software Engineer- Networking
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7648669002
+
+#### 🔄 Staff Software Engineer- Public Sector
+**Greenhouse** · databricks · Engineering
+📍 Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8517555002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8517555002
+
+#### 🔄 Staff Software Engineer, Sales Data & Agents
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 New York City, New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8760171002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8760171002
+
+#### 🔄 Staff Software Engineer - Search Platform
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7841778002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7841778002
+
+#### 🔄 Staff Software Engineer- Search Quality
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8439348002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8439348002
+
+#### 🔄 Staff Software Engineer, Search Quality
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8295792002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8295792002
+
+#### 🔄 Staff Software Engineer  (Search Ranking)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7958688002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7958688002
+
+#### 🔄 Staff Software Engineer - Security Infrastructure
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7994759002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7994759002
+
+#### 🔄 Staff Software Engineer - Security Infrastructure
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7994770002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7994770002
+
+#### 🔄 Staff Software Engineer - Storage I/O
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7477633002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7477633002
+
+#### 🔄 Staff Software Engineer - Streaming
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8663972002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8663972002
+
+#### 🔄 Staff Software Engineer, Technical Lead, Lakebase Manager (LBM)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8639477002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8639477002
+
+#### 🔄 Staff Software Engineer - Threat and Abuse Defense
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8950673002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8950673002
+
+#### 🔄 Staff Software Engineer - User Activation
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7979523002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7979523002
+
+#### 🔄 Staff Systems Development Engineer (GovOps)
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 McLean, Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8798217002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8798217002
+
+#### 🔄 Staff Technical Program Manager - Cleared/Security
+**Greenhouse** · databricks · Security
+📍 McLean, Virginia; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8493148002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8493148002
+
+#### 🔄 Staff Technical Program Manager- Platform Features
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8521198002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8521198002
+
+#### 🔄 Staff Technical Program Manager- Security
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8864290002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8864290002
+
+#### 🔄 Staff Technical Program Manager- Security
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8864285002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8864285002
+
+#### 🔄 Staff Technical Solution Engineering
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 McLean, Virginia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8589169002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8589169002
+
+#### 🔄 Staff Technical Solutions Engineer, Data & AI
+**Greenhouse** · databricks · Support
+📍 Sao Paulo, Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8920303002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8920303002
+
+#### 🔄 Staff Technical Solutions Engineer (Platform)
+**Greenhouse** · databricks · Support
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=7845334002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 7845334002
+
+#### 🔄 Staff Unified Communications Engineer
+**Greenhouse** · databricks · Infrastructure
+📍 San Francisco, California; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8816437002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8816437002
+
+#### 🔄 Startup Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Chicago, Illinois; Denver, Colorado; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8103500002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8103500002
+
+#### 🔄 Startup Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8927392002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8927392002
+
+#### 🔄 Startup Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899929002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899929002
+
+#### 🔄 Startup Hunter Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Ontario, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8643831002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8643831002
+
+#### 🔄 Startup Hunter Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Stockholm, Sweden | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8899923002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8899923002
+
+#### 🔄 Startup Hunter Account Executive
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8966755002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8966755002
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Melbourne, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929492002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8929492002
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · databricks
+📍 San Francisco, California; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8815165002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8815165002
+
+#### 🔄 Strategic Account Executive - Banking
+**Greenhouse** · databricks · Enterprise Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8845180002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8845180002
+
+#### 🔄 Strategic Account Executive, Energy
+**Greenhouse** · databricks · Enterprise Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8905729002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8905729002
+
+#### 🔄 Strategic Account Executive, FSI/DIB
+**Greenhouse** · databricks · Public Sector Sales
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870722002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870722002
+
+#### 🔄 Strategic Account Executive, Life Science
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8626215002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8626215002
+
+#### 🔄 Strategic Account Executive, Medtech
+**Greenhouse** · databricks · Enterprise Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8905737002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8905737002
+
+#### 🔄 Strategic  Account Executive, Public Sector
+**Greenhouse** · databricks · Enterprise Sales
+📍 Montréal, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8652590002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8652590002
+
+#### 🔄 Strategic Account Executive, Telco
+**Greenhouse** · databricks · Enterprise Sales
+📍 Finland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8931581002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8931581002
+
+#### 🔄 Strategic Account Executive, Transportation and Logistics
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Denmark | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8736883002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8736883002
+
+#### 🔄 Strategic Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Madrid | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8883463002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8883463002
+
+#### 🔄 Strategic Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Los Angeles, California; San Francisco, California; United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8929498002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8929498002
+
+#### 🔄 Strategic Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8628029002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8628029002
+
+#### 🔄 Strategic Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Herzliya, Israel | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8878722002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8878722002
+
+#### 🔄 Strategic Core Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8895633002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8895633002
+
+#### 🔄 Strategic Core Account Executive - Automotive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Baden-Württemberg, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8903089002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8903089002
+
+#### 🔄 Strategic Core Account Executive - Automotive/OEM
+**Greenhouse** · databricks · Enterprise Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8656210002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8656210002
+
+#### 🔄 Strategic Core Account Executive - CMEG - Telco
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Georgia; Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8431459002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8431459002
+
+#### 🔄 Strategic Core Account Executive - Conglomerates
+**Greenhouse** · databricks · Enterprise Sales
+📍 Bengaluru, India; Mumbai, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8826668002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8826668002
+
+#### 🔄 Strategic Core Account Executive - CPG
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Georgia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8871488002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8871488002
+
+#### 🔄 Strategic Core Account Executive - FSI
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910854002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910854002
+
+#### 🔄 Strategic Core Account Executive - Insurance
+**Greenhouse** · databricks · Enterprise Sales
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8903095002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8903095002
+
+#### 🔄 Strategic Core Account Executive - Insurance, m/f/d
+**Greenhouse** · databricks · Commercial & Mid-Market Sales
+📍 Munich, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8353246002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8353246002
+
+#### 🔄 Strategic Core Account Executive - Life Sciences
+**Greenhouse** · databricks · Enterprise Sales
+📍 Zürich, Switzerland | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8888920002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8888920002
+
+#### 🔄 Strategic Core Account Executive, Petrobras (Rio de Janeiro)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Brazil | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8906872002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8906872002
+
+#### 🔄 Strategic Core Account Executive - Public Sector
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910842002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910842002
+
+#### 🔄 Strategic Core Account Executive - Retail
+**Greenhouse** · databricks · Enterprise Sales
+📍 Baden-Württemberg, Germany | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8903091002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8903091002
+
+#### 🔄 Strategic Core Account Executive (Retail)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8895631002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8895631002
+
+#### 🔄 Strategic Core Account Executive - Telco
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8931264002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8931264002
+
+#### 🔄 Strategic Core Account Executive (Telco)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Toronto, Canada | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8912711002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8912711002
+
+#### 🔄 Strategic Core Account Executive - Vietnam (Singapore Based)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8880406002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8880406002
+
+#### 🔄 Strategic DNB Hunter Account Executive (China)
+**Greenhouse** · databricks · Enterprise Sales
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8585188002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8585188002
+
+#### 🔄 Strategic DNB Hunter Account Executive (China)
+**Greenhouse** · databricks · Enterprise Sales
+📍 China | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8644185002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8644185002
+
+#### 🔄 Strategic Enterprise Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Sydney, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8910840002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8910840002
+
+#### 🔄 Strategic Enterprise Account Executive - Airlines
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Texas | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870940002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870940002
+
+#### 🔄 Strategic Enterprise Account Executive, DHS
+**Greenhouse** · databricks · Public Sector Sales
+📍 Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8958602002
+
+#### 🔄 Strategic Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Remote - Virginia; Remote - Washington D.C. | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8902939002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8902939002
+
+#### 🔄 Strategic Enterprise Account Executive - Financial Services
+**Greenhouse** · databricks · Enterprise Sales
+📍 Northeast - United States; Remote - Massachusetts; Remote - New York | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8920452002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8920452002
+
+#### 🔄 Strategic Enterprise Account Executive, Healthcare
+**Greenhouse** · databricks · Enterprise Sales
+📍 Southeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870716002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870716002
+
+#### 🔄 Strategic Enterprise Account Executive, Life Sciences
+**Greenhouse** · databricks · Enterprise Sales
+📍 Northeast - United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8870720002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8870720002
+
+#### 🔄 Strategic Enterprise Account Executive, Media
+**Greenhouse** · databricks · Enterprise Sales
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8905733002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8905733002
+
+#### 🔄 Strategic Hunter Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Australian Capital Territory, Australia | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8880400002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8880400002
+
+#### 🔄 Strategic Hunter Account Executive
+**Greenhouse** · databricks · Enterprise Sales
+📍 Paris, France | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8737167002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8737167002
+
+#### 🔄 Strategy & Execution Manager - Deal Desk Transformation
+**Greenhouse** · databricks · Deal Desk
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8762400002
+
+#### 🔄 Strategy & Operations Manager - Demand Gen Programs (APJ)
+**Greenhouse** · databricks · Sales Development
+📍 Singapore | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8582993002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8582993002
+
+#### 🔄 Systems PhD - Software Engineer
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Bellevue, Washington; Seattle, Washington | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8482086002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8482086002
+
+#### 🔄 Systems PhD - Software Engineer
+**Greenhouse** · databricks · Engineering - Pipeline
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8482037002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8482037002
+
+#### 🔄 Tax Data & Technology Manager
+**Greenhouse** · databricks · Finance
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8679978002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8679978002
+
+#### 🔄 Team Lead, Executive Support
+**Greenhouse** · databricks · Corporate Operations
+📍 Costa Rica | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885966002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885966002
+
+#### 🔄 Team Lead - Platform Monitoring Engineer
+**Greenhouse** · databricks · Support
+📍 Bengaluru, India | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8788176002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8788176002
+
+#### 🔄 Technical Business Development Manager, Startup & VC Ecosystem
+**Greenhouse** · databricks · Product
+📍 San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8885667002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8885667002
+
+#### 🔄 Technical Enablement Specialist  - Field Engineering Onboarding
+**Greenhouse** · databricks · Field Engineering - Enablement
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8824168002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8824168002
+
+#### 🔄 Technical Program Manager
+**Greenhouse** · databricks · Professional Services Operations
+📍 Auckland, New Zealand | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8578144002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8578144002
+
+#### 🔄 Technical Program Manager, Forward Deployed Engineering
+**Greenhouse** · databricks · Professional Services Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8884751002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8884751002
+
+#### 🔄 VP, Enterprise - DoW/IC
+**Greenhouse** · databricks · Exec Sales
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8943772002)
+🕐 Updated: 2026-12-04T04:21:30-05:00 | ID: 8943772002
+
+#### 🔄 Intermediate Backend Engineer, Pipeline Authoring
+**Greenhouse** · gitlab · DevOps Engineering
+📍 Remote, Poland | 🔗 [Apply Here](https://job-boards.greenhouse.io/gitlab/jobs/8773028002)
+🕐 Updated: 2026-12-04T04:17:03-05:00 | ID: 8773028002
+
+#### 🔄 Account Executive - Enterprise Sales
+**Greenhouse** · newrelic · Enterprise
+📍 Tokyo, Japan | 🔗 [Apply Here](https://job-boards.greenhouse.io/newrelic/jobs/5497331008)
+🕐 Updated: 2026-12-04T04:11:53-05:00 | ID: 5497331008
+
+#### 🔄 Head of Marketing, Asia
+**Greenhouse** · klaviyo · Marketing
+📍 Singapore | 🔗 [Apply Here](https://www.klaviyo.com/careers/jobs/8222251003?gh_jid=8222251003)
+🕐 Updated: 2026-12-04T04:08:57-05:00 | ID: 8222251003
+
+#### 🔄 Senior Product Manager - Developer Experience
+**Greenhouse** · adyen · Product Management
+📍 Amsterdam | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/7941728)
+🕐 Updated: 2026-12-04T04:01:56-05:00 | ID: 7941728
+
+#### 🔄 Senior Customs Associate
+**Greenhouse** · flexport · Customs
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/flexport/jobs/8406039)
+🕐 Updated: 2026-12-04T03:58:43-05:00 | ID: 8406039
+
+#### 🔄 Head Of Risk and Financial Manager
+**Greenhouse** · convera · Legal
+📍 Birkirkara | 🔗 [Apply Here](https://job-boards.eu.greenhouse.io/convera/jobs/5019205101)
+🕐 Updated: 2026-12-04T03:41:36-05:00 | ID: 5019205101
+
+#### 🔄 Customer Support Associate (German Speaker)
+**Greenhouse** · convera · Customer Service
+📍 Vilnius | 🔗 [Apply Here](https://job-boards.eu.greenhouse.io/convera/jobs/5028638101)
+🕐 Updated: 2026-12-04T03:40:44-05:00 | ID: 5028638101
+
+#### 🔄 Senior Derivative Accountant
+**Greenhouse** · ripple · Managed Services
+📍 Chicago, Illinois, United States | 🔗 [Apply Here](https://ripple.com/careers/all-jobs/job/8311680?gh_jid=8311680)
+🕐 Updated: 2026-12-04T03:01:04-05:00 | ID: 8311680
+
+#### 🔄 Senior Derivative Accountant
+**Greenhouse** · ripple · Managed Services
+📍 New York, NY, United States | 🔗 [Apply Here](https://ripple.com/careers/all-jobs/job/8311659?gh_jid=8311659)
+🕐 Updated: 2026-12-04T03:01:04-05:00 | ID: 8311659
+
+#### 🔄 Senior Solution Consultant
+**Greenhouse** · newrelic · Technical Solution Sales
+📍 Melbourne, Australia | 🔗 [Apply Here](https://job-boards.greenhouse.io/newrelic/jobs/5448487008)
+🕐 Updated: 2026-12-04T03:00:03-05:00 | ID: 5448487008
+
+#### 🔄 Senior Software Engineer, Distributed Databases
+**Greenhouse** · cloudflare · Emerging Technology and Incubation
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8269100?gh_jid=8269100)
+🕐 Updated: 2026-12-04T02:40:06-05:00 | ID: 8269100
+
+#### 🔄 Director, Customer Partner Success
+**Greenhouse** · ripple · Customer Success
+📍 Singapore | 🔗 [Apply Here](https://ripple.com/careers/all-jobs/job/8345370?gh_jid=8345370)
+🕐 Updated: 2026-12-04T02:31:03-05:00 | ID: 8345370
+
+#### 🔄 Consumer Operations Associate
+**Greenhouse** · stripe · 4199 Consumer Operations - SDC
+📍 Bengaluru | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8420283)
+🕐 Updated: 2026-12-04T02:13:25-05:00 | ID: 8420283
+
+### Ashby
+
+#### 🔄 Community Lead & Talent Acquisition Advisor - AMER
+**Ashby** · Ashby · Marketing
+📍 Remote - US; United States | 🔗 [Apply Here](https://jobs.ashbyhq.com/Ashby/43417a55-d261-4351-9841-7d15551a91b9)
+🕐 Updated: 2026-12-04T08:47:20.331+00:00 | ID: 43417a55-d261-4351-9841-7d15551a91b9
+
+## ATS Summary
+- **Greenhouse**: 0 new, 16265 fetched, 1382 updated, 112 cap-skipped, 0 alerts
+- **Lever**: 0 new, 32 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 73 fetched, 1 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 16370 fetched, 1383 updated, 112 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-12-04 07:12 UTC
 
 ### Greenhouse
