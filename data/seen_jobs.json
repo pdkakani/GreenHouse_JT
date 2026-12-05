@@ -3336,7 +3336,7 @@
     "alerted": true
   },
   "greenhouse:elastic:7723819": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:06:45-05:00",
     "title": "Senior Software Engineer - Query Engine, Database Internals - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -5648,7 +5648,7 @@
     "alerted": true
   },
   "greenhouse:okta:7607491": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Classified Systems Architect, Okta Federal",
     "company": "okta",
     "ats": "greenhouse",
@@ -6064,7 +6064,7 @@
     "alerted": true
   },
   "greenhouse:okta:7575679": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff  Site Reliability Engineer, Networking w/ active TS/SCI",
     "company": "okta",
     "ats": "greenhouse",
@@ -13120,7 +13120,7 @@
     "alerted": true
   },
   "greenhouse:klaviyo:7597868003": {
-    "updated_at": "2026-12-02T03:01:31-05:00",
+    "updated_at": "2026-12-05T04:17:20-05:00",
     "title": "Senior Software Engineer - Profiles, Lists and Segments",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -21512,7 +21512,7 @@
     "alerted": true
   },
   "greenhouse:elastic:7784606": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:06:49-05:00",
     "title": "Principal Software Engineer - Query Engine, Database Internals - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -36432,8 +36432,8 @@
     "alerted": false
   },
   "greenhouse:databricks:8428818002": {
-    "updated_at": "2026-11-18T10:44:34-05:00",
-    "title": "Sr. Developer Advocate - Neon",
+    "updated_at": "2026-12-04T23:15:10-05:00",
+    "title": "Staff Developer Advocate",
     "company": "databricks",
     "ats": "greenhouse",
     "source_slug": "databricks",
@@ -49488,7 +49488,7 @@
     "alerted": false
   },
   "greenhouse:okta:7834352": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Director, Product Communications",
     "company": "okta",
     "ats": "greenhouse",
@@ -69832,7 +69832,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7776121": {
-    "updated_at": "2026-11-16T13:33:38-05:00",
+    "updated_at": "2026-12-05T00:06:49-05:00",
     "title": "Inside Account Executive (Hunter AE) - Central",
     "company": "elastic",
     "ats": "greenhouse",
@@ -76368,7 +76368,7 @@
     "alerted": false
   },
   "greenhouse:mongodb:7113803": {
-    "updated_at": "2026-12-03T16:49:09-05:00",
+    "updated_at": "2026-12-05T00:35:56-05:00",
     "title": "Senior Product Manager",
     "company": "mongodb",
     "ats": "greenhouse",
@@ -80584,7 +80584,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7812397": {
-    "updated_at": "2026-10-14T16:52:55-04:00",
+    "updated_at": "2026-12-05T00:06:51-05:00",
     "title": "Federal Account Executive -  Dept of Commerce",
     "company": "elastic",
     "ats": "greenhouse",
@@ -84760,7 +84760,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7769649": {
-    "updated_at": "2026-10-14T16:55:34-04:00",
+    "updated_at": "2026-12-05T00:06:48-05:00",
     "title": "Federal Account Executive - UN, World Bank, NARA",
     "company": "elastic",
     "ats": "greenhouse",
@@ -86664,7 +86664,7 @@
     "alerted": false
   },
   "greenhouse:okta:7781674": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -90848,7 +90848,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7802531": {
-    "updated_at": "2026-11-10T13:37:59-05:00",
+    "updated_at": "2026-12-05T00:06:51-05:00",
     "title": "Federal Account Executive  - Dept of Treasury",
     "company": "elastic",
     "ats": "greenhouse",
@@ -95816,7 +95816,7 @@
     "alerted": false
   },
   "greenhouse:okta:7741663": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -111416,7 +111416,7 @@
     "alerted": false
   },
   "greenhouse:okta:7418982": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -111616,7 +111616,7 @@
     "alerted": false
   },
   "greenhouse:okta:7593555": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Engineer - Fullstack",
     "company": "okta",
     "ats": "greenhouse",
@@ -111656,7 +111656,7 @@
     "alerted": false
   },
   "greenhouse:okta:6671260": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T14:50:49-05:00",
     "title": "Staff Site Reliability Engineer, Security- GCP",
     "company": "okta",
     "ats": "greenhouse",
@@ -111736,7 +111736,7 @@
     "alerted": false
   },
   "greenhouse:okta:7599312": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -111800,7 +111800,7 @@
     "alerted": false
   },
   "greenhouse:okta:7463779": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Strategic Account Executive, Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -130112,7 +130112,7 @@
     "alerted": false
   },
   "greenhouse:okta:7858260": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Localization Coordinator",
     "company": "okta",
     "ats": "greenhouse",
@@ -140888,7 +140888,7 @@
     "alerted": false
   },
   "greenhouse:okta:7849955": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -143136,7 +143136,7 @@
     "alerted": false
   },
   "greenhouse:okta:7560775": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Delegated Administration (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -143144,7 +143144,7 @@
     "alerted": false
   },
   "greenhouse:okta:7893046": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -144672,7 +144672,7 @@
     "alerted": false
   },
   "greenhouse:okta:7617976": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Database Reliability Engineer (DBRE)",
     "company": "okta",
     "ats": "greenhouse",
@@ -145872,7 +145872,7 @@
     "alerted": false
   },
   "greenhouse:okta:7897264": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Regional Alliance Partnership Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -147712,7 +147712,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7349982": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:06:09-05:00",
     "title": "Senior Solutions Architect (NATO)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -149312,7 +149312,7 @@
     "alerted": false
   },
   "greenhouse:okta:7233187": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T14:50:49-05:00",
     "title": "Staff Software Engineer - Identity and Threat Protection",
     "company": "okta",
     "ats": "greenhouse",
@@ -162120,7 +162120,7 @@
     "alerted": false
   },
   "greenhouse:okta:7936541": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Sales Development Representative - Join Our Talent Community",
     "company": "okta",
     "ats": "greenhouse",
@@ -162344,7 +162344,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7768040": {
-    "updated_at": "2026-10-06T04:36:27-04:00",
+    "updated_at": "2026-12-05T00:06:48-05:00",
     "title": "Account Executive Public Sector",
     "company": "elastic",
     "ats": "greenhouse",
@@ -177048,7 +177048,7 @@
     "alerted": false
   },
   "greenhouse:okta:7960157": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "People Operations Specialist",
     "company": "okta",
     "ats": "greenhouse",
@@ -177784,7 +177784,7 @@
     "alerted": false
   },
   "greenhouse:okta:7963271": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -179128,7 +179128,7 @@
     "alerted": false
   },
   "greenhouse:okta:7247309": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Manager, Site Reliability Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -188360,7 +188360,7 @@
     "alerted": false
   },
   "greenhouse:okta:7982838": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Finance Manager, Products & Technology",
     "company": "okta",
     "ats": "greenhouse",
@@ -189344,7 +189344,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7695230003": {
-    "updated_at": "2026-12-02T03:01:32-05:00",
+    "updated_at": "2026-12-05T04:17:21-05:00",
     "title": "Senior Software Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -196088,7 +196088,7 @@
     "alerted": true
   },
   "greenhouse:okta:7882676": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Software Architect, Java Backend",
     "company": "okta",
     "ats": "greenhouse",
@@ -196976,7 +196976,7 @@
     "alerted": false
   },
   "greenhouse:okta:7988286": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Strategic Account Executive UK/I",
     "company": "okta",
     "ats": "greenhouse",
@@ -200832,7 +200832,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7995039": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:02-05:00",
     "title": "Senior Solutions Architect - Security Specialist",
     "company": "elastic",
     "ats": "greenhouse",
@@ -201424,7 +201424,7 @@
     "alerted": false
   },
   "greenhouse:okta:7821050": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Identity Specialist -OnPremises",
     "company": "okta",
     "ats": "greenhouse",
@@ -208360,7 +208360,7 @@
     "alerted": false
   },
   "greenhouse:okta:8007091": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Windows",
     "company": "okta",
     "ats": "greenhouse",
@@ -208400,7 +208400,7 @@
     "alerted": false
   },
   "greenhouse:okta:8007078": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer - macOS",
     "company": "okta",
     "ats": "greenhouse",
@@ -210576,7 +210576,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8011801": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:05-05:00",
     "title": "Principal Solutions Architect, Security Specialist",
     "company": "elastic",
     "ats": "greenhouse",
@@ -212520,7 +212520,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7777369003": {
-    "updated_at": "2026-12-02T03:01:34-05:00",
+    "updated_at": "2026-12-05T04:17:25-05:00",
     "title": "Senior Software Engineer - Infrastructure Security",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -212864,7 +212864,7 @@
     "alerted": false
   },
   "greenhouse:okta:8021682": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer - UI Platform",
     "company": "okta",
     "ats": "greenhouse",
@@ -215496,7 +215496,7 @@
     "alerted": false
   },
   "greenhouse:okta:8022189": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive",
     "company": "okta",
     "ats": "greenhouse",
@@ -217008,7 +217008,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7780009003": {
-    "updated_at": "2026-12-02T03:01:36-05:00",
+    "updated_at": "2026-12-05T04:17:27-05:00",
     "title": "Senior Software Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -217016,7 +217016,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8026175": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:07-05:00",
     "title": "Public Sector Partner Manager",
     "company": "elastic",
     "ats": "greenhouse",
@@ -219184,7 +219184,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7783904003": {
-    "updated_at": "2026-12-02T03:01:35-05:00",
+    "updated_at": "2026-12-05T04:17:26-05:00",
     "title": "Senior Software Engineer, Platform Engineering",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -224864,7 +224864,7 @@
     "alerted": false
   },
   "greenhouse:okta:8037616": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Engineering Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -226736,7 +226736,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8041209": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -226744,7 +226744,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8041208": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -226752,7 +226752,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8041203": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -226760,7 +226760,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8041202": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -226768,7 +226768,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8028261": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:07-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -226928,7 +226928,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8040943": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Principal Solutions Architect, Security Specialist",
     "company": "elastic",
     "ats": "greenhouse",
@@ -227048,7 +227048,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8041211": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -227056,7 +227056,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8041210": {
-    "updated_at": "2026-12-02T04:31:18-05:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Product Manager - Self service cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -227336,7 +227336,7 @@
     "alerted": false
   },
   "greenhouse:okta:8039368": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Finance Manager, Workplace, Customer Zero, and COO Consolidations",
     "company": "okta",
     "ats": "greenhouse",
@@ -235688,7 +235688,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8045325": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:10-05:00",
     "title": "Public Sector Account Executive (Education)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -239312,7 +239312,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8055111": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:12-05:00",
     "title": "Sales Development Representative - Barcelona (Hybrid)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -240656,7 +240656,7 @@
     "alerted": false
   },
   "greenhouse:okta:8056315": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Manager - Cloud Infrastructure",
     "company": "okta",
     "ats": "greenhouse",
@@ -243560,7 +243560,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8035004": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:08-05:00",
     "title": "Enterprise Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -245216,7 +245216,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8065489": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:12-05:00",
     "title": "Principal AI Ecosystem Architect - OpenAI/Anthropic",
     "company": "elastic",
     "ats": "greenhouse",
@@ -245224,7 +245224,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8047165": {
-    "updated_at": "2026-11-23T19:07:18-05:00",
+    "updated_at": "2026-12-05T00:07:10-05:00",
     "title": "Principal AI Ecosystem Architect - OpenAI/Anthropic",
     "company": "elastic",
     "ats": "greenhouse",
@@ -245616,7 +245616,7 @@
     "alerted": false
   },
   "greenhouse:okta:8059294": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Public Sector Enterprise Account Executive, Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -246560,7 +246560,7 @@
     "alerted": false
   },
   "greenhouse:okta:8041857": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -248808,7 +248808,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8070011": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:14-05:00",
     "title": "Principal Product Manager Agents and Context - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -248824,7 +248824,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7602101": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:06:38-05:00",
     "title": "Principal Product Manager Agents and Context - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -250856,7 +250856,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8068023": {
-    "updated_at": "2026-10-15T12:54:56-04:00",
+    "updated_at": "2026-12-05T00:07:14-05:00",
     "title": "Senior Solutions Architect - Public Sector - (Canberra)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -251384,7 +251384,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7802701003": {
-    "updated_at": "2026-11-21T05:16:55-05:00",
+    "updated_at": "2026-12-05T04:17:28-05:00",
     "title": "Lead Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -251392,7 +251392,7 @@
     "alerted": false
   },
   "greenhouse:okta:8073062": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff TDI Site Reliability Engineer, Okta Federal",
     "company": "okta",
     "ats": "greenhouse",
@@ -252424,7 +252424,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8074819": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:15-05:00",
     "title": "Principal Software Engineer - Storage Engine - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -252592,7 +252592,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8074285": {
-    "updated_at": "2026-12-03T05:05:55-05:00",
+    "updated_at": "2026-12-05T00:07:15-05:00",
     "title": "Senior Java Developer - Core/Infra - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -253040,7 +253040,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8074820": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:15-05:00",
     "title": "Principal Software Developer - Storage Engine - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -253336,7 +253336,7 @@
     "alerted": false
   },
   "greenhouse:okta:8073066": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff TDI Site Reliability Engineer, Okta Federal",
     "company": "okta",
     "ats": "greenhouse",
@@ -253600,7 +253600,7 @@
     "alerted": false
   },
   "greenhouse:okta:8069707": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer in Test, Federal Classified",
     "company": "okta",
     "ats": "greenhouse",
@@ -260592,7 +260592,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8082612": {
-    "updated_at": "2026-12-02T13:00:16-05:00",
+    "updated_at": "2026-12-05T00:07:17-05:00",
     "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -260600,7 +260600,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8082617": {
-    "updated_at": "2026-12-02T13:00:12-05:00",
+    "updated_at": "2026-12-05T00:07:17-05:00",
     "title": "Principal Software Developer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -260824,7 +260824,7 @@
     "alerted": false
   },
   "greenhouse:okta:8081732": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Core Infrastructure",
     "company": "okta",
     "ats": "greenhouse",
@@ -261088,7 +261088,7 @@
     "alerted": false
   },
   "greenhouse:okta:8079016": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Tax Senior Analyst, Foreign Compliance and Reporting",
     "company": "okta",
     "ats": "greenhouse",
@@ -263160,7 +263160,7 @@
     "alerted": false
   },
   "greenhouse:okta:8081048": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Regional Sales Manager - Public Sector",
     "company": "okta",
     "ats": "greenhouse",
@@ -263392,7 +263392,7 @@
     "alerted": false
   },
   "greenhouse:okta:7765038": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer \u2013 Tooling & Platform (Terraform)",
     "company": "okta",
     "ats": "greenhouse",
@@ -265760,7 +265760,7 @@
     "alerted": false
   },
   "greenhouse:okta:8072515": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Manager - Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -266528,7 +266528,7 @@
     "alerted": true
   },
   "greenhouse:okta:8051063": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Solutions Engineer, Okta(Enterprise)",
     "company": "okta",
     "ats": "greenhouse",
@@ -267576,7 +267576,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8092159": {
-    "updated_at": "2026-10-13T08:31:08-04:00",
+    "updated_at": "2026-12-05T00:07:19-05:00",
     "title": "Mid Market Account Executive - Indonesia",
     "company": "elastic",
     "ats": "greenhouse",
@@ -268216,7 +268216,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8079640": {
-    "updated_at": "2026-12-02T10:32:23-05:00",
+    "updated_at": "2026-12-05T00:07:16-05:00",
     "title": "GenAI Security - Principal Security Research Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -269536,7 +269536,7 @@
     "alerted": false
   },
   "greenhouse:okta:8095459": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Regional Sales Manager - Public Sector",
     "company": "okta",
     "ats": "greenhouse",
@@ -270920,7 +270920,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8080862": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:16-05:00",
     "title": "Partner Solution Architect - LATAM (Portuguese/Spanish/English-speaking)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -272408,7 +272408,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8092029": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:18-05:00",
     "title": "Senior Value Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -272912,7 +272912,7 @@
     "alerted": false
   },
   "greenhouse:okta:8097489": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Site Reliability Engineer, Federal (TS/SCI)",
     "company": "okta",
     "ats": "greenhouse",
@@ -274080,7 +274080,7 @@
     "alerted": false
   },
   "greenhouse:okta:8102369": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff SRE for K8s Platform Team (AWS, Kubernetes, Platform Creation, Helm, Karpenter, Istio)",
     "company": "okta",
     "ats": "greenhouse",
@@ -274144,7 +274144,7 @@
     "alerted": false
   },
   "greenhouse:okta:8095974": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Large Enterprise Account Executive Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -276624,7 +276624,7 @@
     "alerted": false
   },
   "greenhouse:okta:8039085": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -277280,7 +277280,7 @@
     "alerted": false
   },
   "greenhouse:okta:8099186": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Global Paid Search Marketing Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -278656,7 +278656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8018328": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:05-05:00",
     "title": "Elastic Consulting Architect - Public Sector",
     "company": "elastic",
     "ats": "greenhouse",
@@ -281448,7 +281448,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8037179": {
-    "updated_at": "2026-11-03T09:35:30-05:00",
+    "updated_at": "2026-12-05T00:07:09-05:00",
     "title": "Senior Director of Product Marketing, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -281472,7 +281472,7 @@
     "alerted": false
   },
   "greenhouse:okta:8107083": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Engineering Manager, Okta Identity Governance",
     "company": "okta",
     "ats": "greenhouse",
@@ -287176,7 +287176,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8119448": {
-    "updated_at": "2026-12-04T09:04:06-05:00",
+    "updated_at": "2026-12-05T00:07:21-05:00",
     "title": "Senior Manager, Endpoint Protections",
     "company": "elastic",
     "ats": "greenhouse",
@@ -287216,7 +287216,7 @@
     "alerted": false
   },
   "greenhouse:okta:8036390": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Documentation Tools Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -289312,7 +289312,7 @@
     "alerted": false
   },
   "greenhouse:okta:8113501": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Customer Dev Tools (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -289568,7 +289568,7 @@
     "alerted": false
   },
   "greenhouse:okta:7471202": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Full-Stack Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -290720,7 +290720,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8125987": {
-    "updated_at": "2026-11-04T15:28:13-05:00",
+    "updated_at": "2026-12-05T00:07:22-05:00",
     "title": "Principal Software Engineer (Networking) - Platform Infra",
     "company": "elastic",
     "ats": "greenhouse",
@@ -290728,7 +290728,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8125983": {
-    "updated_at": "2026-11-04T15:28:13-05:00",
+    "updated_at": "2026-12-05T00:07:22-05:00",
     "title": "Principal Software Engineer (Networking) - Platform Infra",
     "company": "elastic",
     "ats": "greenhouse",
@@ -290736,7 +290736,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8125975": {
-    "updated_at": "2026-11-04T15:28:13-05:00",
+    "updated_at": "2026-12-05T00:07:22-05:00",
     "title": "Principal Software Engineer (Networking) - Platform Infra",
     "company": "elastic",
     "ats": "greenhouse",
@@ -290744,7 +290744,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8053905": {
-    "updated_at": "2026-11-04T15:28:13-05:00",
+    "updated_at": "2026-12-05T00:07:12-05:00",
     "title": "Principal Software Engineer (Networking) - Platform Infra",
     "company": "elastic",
     "ats": "greenhouse",
@@ -291272,7 +291272,7 @@
     "alerted": false
   },
   "greenhouse:okta:8081016": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -293688,7 +293688,7 @@
     "alerted": false
   },
   "greenhouse:okta:8128431": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Analyst - Finance Technology",
     "company": "okta",
     "ats": "greenhouse",
@@ -294624,7 +294624,7 @@
     "alerted": false
   },
   "greenhouse:okta:7905576": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Manager, Auth0 AI and Identity Products (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -295648,7 +295648,7 @@
     "alerted": false
   },
   "greenhouse:okta:8071508": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -297872,7 +297872,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8119450": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:21-05:00",
     "title": "Senior Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297880,7 +297880,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8138559": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:23-05:00",
     "title": "Senior Software Developer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297952,7 +297952,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8119454": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:21-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297960,7 +297960,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8138694": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297968,7 +297968,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138696": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297976,7 +297976,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138699": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:25-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297984,7 +297984,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138692": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -297992,7 +297992,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138690": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -298000,7 +298000,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138687": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -298008,7 +298008,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138683": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -298016,7 +298016,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138661": {
-    "updated_at": "2026-11-24T13:25:33-05:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Principal Software Developer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -299176,7 +299176,7 @@
     "alerted": true
   },
   "greenhouse:okta:8139707": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "ISV Success Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -299288,7 +299288,7 @@
     "alerted": false
   },
   "greenhouse:okta:8139696": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Machine Learning Engineer, Generative AI (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -299552,7 +299552,7 @@
     "alerted": false
   },
   "greenhouse:okta:8137889": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Designer, Login and MFA (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -299960,7 +299960,7 @@
     "alerted": true
   },
   "greenhouse:okta:8139694": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Actions  (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -300960,7 +300960,7 @@
     "alerted": false
   },
   "greenhouse:okta:8074824": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "People Technology Delivery Lead",
     "company": "okta",
     "ats": "greenhouse",
@@ -302744,7 +302744,7 @@
     "alerted": false
   },
   "greenhouse:okta:8127234": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer - PAM",
     "company": "okta",
     "ats": "greenhouse",
@@ -303168,7 +303168,7 @@
     "alerted": false
   },
   "greenhouse:okta:8143733": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Solutions Engineer, Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -303536,7 +303536,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8121962": {
-    "updated_at": "2026-10-26T05:45:33-04:00",
+    "updated_at": "2026-12-05T00:07:22-05:00",
     "title": "Principal Product Manager II, AI/Vectors - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -305216,7 +305216,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8143969": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:25-05:00",
     "title": "Public Sector Account Executive - Defence",
     "company": "elastic",
     "ats": "greenhouse",
@@ -305840,7 +305840,7 @@
     "alerted": false
   },
   "greenhouse:okta:8130056": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior DevSecOps Engineer, Enterprise Technology",
     "company": "okta",
     "ats": "greenhouse",
@@ -307304,7 +307304,7 @@
     "alerted": false
   },
   "greenhouse:okta:7831189": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Identity Administration (Full Stack)",
     "company": "okta",
     "ats": "greenhouse",
@@ -307512,7 +307512,7 @@
     "alerted": false
   },
   "greenhouse:okta:8056218": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Architect, Professional Services R&D",
     "company": "okta",
     "ats": "greenhouse",
@@ -308528,7 +308528,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8140318": {
-    "updated_at": "2026-10-16T15:43:11-04:00",
+    "updated_at": "2026-12-05T00:07:25-05:00",
     "title": "Emerging Enterprise Account Executive, West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -310472,7 +310472,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7712224": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:06:44-05:00",
     "title": "Enterprise Account Executive - West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -310480,7 +310480,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7712221": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:06:44-05:00",
     "title": "Enterprise Account Executive - West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -312864,7 +312864,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8153229": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:25-05:00",
     "title": "Senior Solution Architect (pre-sales)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -313136,7 +313136,7 @@
     "alerted": false
   },
   "greenhouse:okta:8157885": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Director Product Manager - Okta Identity Threat Detection and Response Products",
     "company": "okta",
     "ats": "greenhouse",
@@ -313240,7 +313240,7 @@
     "alerted": true
   },
   "greenhouse:okta:8160475": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Manager, Site Reliability Engineering (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -314112,7 +314112,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8158597": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:27-05:00",
     "title": "Mid Market Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -314512,7 +314512,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8161821": {
-    "updated_at": "2026-12-04T09:04:06-05:00",
+    "updated_at": "2026-12-05T00:07:28-05:00",
     "title": "Senior Manager, Endpoint Protections",
     "company": "elastic",
     "ats": "greenhouse",
@@ -314520,7 +314520,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8161819": {
-    "updated_at": "2026-12-04T09:04:06-05:00",
+    "updated_at": "2026-12-05T00:07:28-05:00",
     "title": "Senior Manager, Endpoint Protections",
     "company": "elastic",
     "ats": "greenhouse",
@@ -314528,7 +314528,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8161837": {
-    "updated_at": "2026-11-02T16:10:58-05:00",
+    "updated_at": "2026-12-05T00:07:28-05:00",
     "title": "Senior Security Research Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -314536,7 +314536,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8161836": {
-    "updated_at": "2026-11-02T16:10:56-05:00",
+    "updated_at": "2026-12-05T00:07:28-05:00",
     "title": "Senior Security Research Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -317072,7 +317072,7 @@
     "alerted": false
   },
   "greenhouse:okta:8159611": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Analyst (Workday Payroll, Absence & Time Tracking)",
     "company": "okta",
     "ats": "greenhouse",
@@ -317680,7 +317680,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8161505": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:28-05:00",
     "title": "Senior Regional Services Partner - EMEA Central",
     "company": "elastic",
     "ats": "greenhouse",
@@ -318840,7 +318840,7 @@
     "alerted": false
   },
   "greenhouse:okta:8162877": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Marketing Manager, Okta Device Access",
     "company": "okta",
     "ats": "greenhouse",
@@ -320440,7 +320440,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8169102": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:29-05:00",
     "title": "Principal Software Developer - Query Engine, Database Internals - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -320512,7 +320512,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8156268": {
-    "updated_at": "2026-11-25T17:25:52-05:00",
+    "updated_at": "2026-12-05T00:07:27-05:00",
     "title": "Senior Security Solutions Architect- SIEM",
     "company": "elastic",
     "ats": "greenhouse",
@@ -323064,7 +323064,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8173332": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:30-05:00",
     "title": "Senior Software Engineer - EDR Workflows - Security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -323216,7 +323216,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8153274": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:26-05:00",
     "title": "Consulting Architect - Security (EMEA / Public Sector eligible )",
     "company": "elastic",
     "ats": "greenhouse",
@@ -323840,7 +323840,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8067193": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:14-05:00",
     "title": "Senior Solution Architect - Enterprise",
     "company": "elastic",
     "ats": "greenhouse",
@@ -324680,7 +324680,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8174948": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:30-05:00",
     "title": "Senior Software Developer - Query Engine, Database Internals - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -326864,7 +326864,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8177123": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:30-05:00",
     "title": "Director, Corporate Development",
     "company": "elastic",
     "ats": "greenhouse",
@@ -327384,7 +327384,7 @@
     "alerted": false
   },
   "greenhouse:coinbase:8154342": {
-    "updated_at": "2026-10-30T10:42:05-04:00",
+    "updated_at": "2026-12-05T05:01:55-05:00",
     "title": "Staff Software Engineer (Institutional, FCM)",
     "company": "coinbase",
     "ats": "greenhouse",
@@ -328616,7 +328616,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8180497": {
-    "updated_at": "2026-10-16T15:43:13-04:00",
+    "updated_at": "2026-12-05T00:07:31-05:00",
     "title": "Emerging Enterprise Account Executive, West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -330096,7 +330096,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8153272": {
-    "updated_at": "2026-12-03T08:45:58-05:00",
+    "updated_at": "2026-12-05T00:07:25-05:00",
     "title": "Solutions Architect - Search Specialist",
     "company": "elastic",
     "ats": "greenhouse",
@@ -330808,7 +330808,7 @@
     "alerted": false
   },
   "greenhouse:okta:6629089": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T14:50:49-05:00",
     "title": "Sales Development Representative - Benelux",
     "company": "okta",
     "ats": "greenhouse",
@@ -330952,7 +330952,7 @@
     "alerted": false
   },
   "greenhouse:okta:7013739": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T14:50:49-05:00",
     "title": "Sales Development Representative, Latin America",
     "company": "okta",
     "ats": "greenhouse",
@@ -334528,7 +334528,7 @@
     "alerted": false
   },
   "greenhouse:okta:8189383": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Regional Sales Manager, SLED",
     "company": "okta",
     "ats": "greenhouse",
@@ -334896,7 +334896,7 @@
     "alerted": false
   },
   "greenhouse:okta:8176095": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Director Channel and Alliances - Emerging Markets",
     "company": "okta",
     "ats": "greenhouse",
@@ -335768,7 +335768,7 @@
     "alerted": false
   },
   "greenhouse:okta:8155202": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Regional Sales Manager, Enterprise Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -336040,7 +336040,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8191731": {
-    "updated_at": "2026-10-16T15:43:15-04:00",
+    "updated_at": "2026-12-05T00:07:31-05:00",
     "title": "Emerging Enterprise Account Executive, West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -337152,7 +337152,7 @@
     "alerted": false
   },
   "greenhouse:okta:7744555": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer in Test",
     "company": "okta",
     "ats": "greenhouse",
@@ -337288,7 +337288,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8186104": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:31-05:00",
     "title": "Enterprise Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -338648,7 +338648,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7993282003": {
-    "updated_at": "2026-11-21T05:16:55-05:00",
+    "updated_at": "2026-12-05T04:17:28-05:00",
     "title": "Staff Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -340656,7 +340656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8188365": {
-    "updated_at": "2026-10-26T11:48:23-04:00",
+    "updated_at": "2026-12-05T00:07:31-05:00",
     "title": "Senior Product Manager - US Public Sector",
     "company": "elastic",
     "ats": "greenhouse",
@@ -341360,7 +341360,7 @@
     "alerted": false
   },
   "greenhouse:anthropic:5424078008": {
-    "updated_at": "2026-12-01T13:29:50-05:00",
+    "updated_at": "2026-12-05T00:35:12-05:00",
     "title": "Product Marketing Manager, Platform",
     "company": "anthropic",
     "ats": "greenhouse",
@@ -341440,7 +341440,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8201974": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:32-05:00",
     "title": "Regional Vice President - Financial Services, Strategic Accounts",
     "company": "elastic",
     "ats": "greenhouse",
@@ -341880,7 +341880,7 @@
     "alerted": false
   },
   "greenhouse:okta:8161278": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -342168,7 +342168,7 @@
     "alerted": false
   },
   "greenhouse:okta:8203481": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer - Fullstack",
     "company": "okta",
     "ats": "greenhouse",
@@ -342312,7 +342312,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7986459003": {
-    "updated_at": "2026-12-02T03:01:38-05:00",
+    "updated_at": "2026-12-05T04:17:30-05:00",
     "title": "Senior Software Engineer - Identity and Access Management",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -345184,7 +345184,7 @@
     "alerted": false
   },
   "greenhouse:okta:8110864": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Network Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -345672,7 +345672,7 @@
     "alerted": false
   },
   "greenhouse:okta:8209123": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Director of Paid Media",
     "company": "okta",
     "ats": "greenhouse",
@@ -345864,7 +345864,7 @@
     "alerted": false
   },
   "greenhouse:okta:8196226": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Director, GTM Recruiting",
     "company": "okta",
     "ats": "greenhouse",
@@ -346824,7 +346824,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8204379": {
-    "updated_at": "2026-10-20T08:56:25-04:00",
+    "updated_at": "2026-12-05T00:07:32-05:00",
     "title": "Enterprise Account Executive - North Central",
     "company": "elastic",
     "ats": "greenhouse",
@@ -346832,7 +346832,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8204380": {
-    "updated_at": "2026-10-20T08:57:03-04:00",
+    "updated_at": "2026-12-05T00:07:32-05:00",
     "title": "Enterprise Account Executive - Northeast",
     "company": "elastic",
     "ats": "greenhouse",
@@ -346840,7 +346840,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8211249": {
-    "updated_at": "2026-10-20T08:59:57-04:00",
+    "updated_at": "2026-12-05T00:07:33-05:00",
     "title": "Enterprise Account Executive - TOLA",
     "company": "elastic",
     "ats": "greenhouse",
@@ -347176,7 +347176,7 @@
     "alerted": false
   },
   "greenhouse:okta:8112913": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Datastores (Auth0)",
     "company": "okta",
     "ats": "greenhouse",
@@ -348504,7 +348504,7 @@
     "alerted": false
   },
   "greenhouse:okta:8156825": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Security Engineer, Reviews",
     "company": "okta",
     "ats": "greenhouse",
@@ -348728,7 +348728,7 @@
     "alerted": false
   },
   "greenhouse:okta:8211380": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - UI Platform",
     "company": "okta",
     "ats": "greenhouse",
@@ -349120,7 +349120,7 @@
     "alerted": false
   },
   "greenhouse:okta:8210784": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer (TS/SCI)",
     "company": "okta",
     "ats": "greenhouse",
@@ -349304,7 +349304,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8156295": {
-    "updated_at": "2026-10-08T10:23:36-04:00",
+    "updated_at": "2026-12-05T00:07:27-05:00",
     "title": "Senior Solution Architect - Public Sector",
     "company": "elastic",
     "ats": "greenhouse",
@@ -349456,7 +349456,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8176627": {
-    "updated_at": "2026-11-04T07:52:59-05:00",
+    "updated_at": "2026-12-05T00:07:30-05:00",
     "title": "Enterprise Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -350056,7 +350056,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8207937": {
-    "updated_at": "2026-11-06T21:33:27-05:00",
+    "updated_at": "2026-12-05T00:07:33-05:00",
     "title": "Manager, Salesforce Revenue Cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -350488,7 +350488,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8214187": {
-    "updated_at": "2026-11-03T09:33:29-05:00",
+    "updated_at": "2026-12-05T00:07:34-05:00",
     "title": "Senior Director of Product Management, Endpoint Security & XDR",
     "company": "elastic",
     "ats": "greenhouse",
@@ -350504,7 +350504,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8214106": {
-    "updated_at": "2026-11-03T09:33:26-05:00",
+    "updated_at": "2026-12-05T00:07:34-05:00",
     "title": "Senior Director of Product Management, Endpoint Security & XDR",
     "company": "elastic",
     "ats": "greenhouse",
@@ -351584,7 +351584,7 @@
     "alerted": false
   },
   "greenhouse:okta:8220634": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -351712,7 +351712,7 @@
     "alerted": false
   },
   "greenhouse:datadog:8197674": {
-    "updated_at": "2026-12-03T06:00:41-05:00",
+    "updated_at": "2026-12-05T06:00:51-05:00",
     "title": "Senior Deal Desk Analyst",
     "company": "datadog",
     "ats": "greenhouse",
@@ -351768,7 +351768,7 @@
     "alerted": false
   },
   "greenhouse:okta:6841832": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T14:50:49-05:00",
     "title": "Sales Development Representative, French",
     "company": "okta",
     "ats": "greenhouse",
@@ -352304,7 +352304,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8209779": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:33-05:00",
     "title": "Senior Customer Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -352568,7 +352568,7 @@
     "alerted": false
   },
   "greenhouse:okta:8210915": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer (TS/SCI)",
     "company": "okta",
     "ats": "greenhouse",
@@ -353696,7 +353696,7 @@
     "alerted": false
   },
   "greenhouse:okta:8222505": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Head of APJ Deal Desk",
     "company": "okta",
     "ats": "greenhouse",
@@ -353776,7 +353776,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8223688": {
-    "updated_at": "2026-10-29T10:39:16-04:00",
+    "updated_at": "2026-12-05T00:07:35-05:00",
     "title": "Principal AI Engineer - Context - Agents and Context",
     "company": "elastic",
     "ats": "greenhouse",
@@ -353808,7 +353808,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8223681": {
-    "updated_at": "2026-12-02T10:38:36-05:00",
+    "updated_at": "2026-12-05T00:07:35-05:00",
     "title": "Principal AI Engineer - Context - Agents and Context",
     "company": "elastic",
     "ats": "greenhouse",
@@ -354320,7 +354320,7 @@
     "alerted": false
   },
   "greenhouse:okta:8090536": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "EMEA Digital Media Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -354376,7 +354376,7 @@
     "alerted": false
   },
   "greenhouse:okta:8220226": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Health & Safety Program Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -356896,7 +356896,7 @@
     "alerted": false
   },
   "greenhouse:okta:8193328": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Systems Engineer, Productivity Engineering",
     "company": "okta",
     "ats": "greenhouse",
@@ -357720,7 +357720,7 @@
     "alerted": false
   },
   "greenhouse:okta:8229326": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff UX Researcher",
     "company": "okta",
     "ats": "greenhouse",
@@ -357872,7 +357872,7 @@
     "alerted": false
   },
   "greenhouse:okta:8229910": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal UI Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -358208,7 +358208,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8156266": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:27-05:00",
     "title": "Senior Solutions Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -358680,7 +358680,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8214345": {
-    "updated_at": "2026-10-14T16:58:33-04:00",
+    "updated_at": "2026-12-05T00:07:34-05:00",
     "title": "Federal Account Executive (HHS/HQ)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -358744,7 +358744,7 @@
     "alerted": false
   },
   "greenhouse:okta:8186804": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Fullstack",
     "company": "okta",
     "ats": "greenhouse",
@@ -359016,7 +359016,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8232131": {
-    "updated_at": "2026-11-30T11:44:53-05:00",
+    "updated_at": "2026-12-05T00:07:37-05:00",
     "title": "Site Reliability Engineer - Platform Reliability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -359112,7 +359112,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8232039": {
-    "updated_at": "2026-11-30T11:44:28-05:00",
+    "updated_at": "2026-12-05T00:07:37-05:00",
     "title": "Site Reliability Engineer - Platform Reliability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -359120,7 +359120,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8232037": {
-    "updated_at": "2026-11-30T11:44:18-05:00",
+    "updated_at": "2026-12-05T00:07:37-05:00",
     "title": "Site Reliability Engineer - Platform Reliability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -359128,7 +359128,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8232033": {
-    "updated_at": "2026-11-30T11:43:58-05:00",
+    "updated_at": "2026-12-05T00:07:37-05:00",
     "title": "Site Reliability Engineer - Platform Reliability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -359136,7 +359136,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8232032": {
-    "updated_at": "2026-11-30T11:43:16-05:00",
+    "updated_at": "2026-12-05T00:07:37-05:00",
     "title": "Site Reliability Engineer - Platform Reliability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -359144,7 +359144,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8176967": {
-    "updated_at": "2026-11-30T11:42:39-05:00",
+    "updated_at": "2026-12-05T00:07:30-05:00",
     "title": "Site Reliability Engineer - Platform Reliability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -359368,7 +359368,7 @@
     "alerted": false
   },
   "greenhouse:okta:8212358": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer - Core Infrastructure",
     "company": "okta",
     "ats": "greenhouse",
@@ -359824,7 +359824,7 @@
     "alerted": false
   },
   "greenhouse:okta:8232605": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff UX Designer",
     "company": "okta",
     "ats": "greenhouse",
@@ -359864,7 +359864,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8226083": {
-    "updated_at": "2026-11-12T09:23:36-05:00",
+    "updated_at": "2026-12-05T00:07:36-05:00",
     "title": "Senior Partner Solutions Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -360112,7 +360112,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8224761": {
-    "updated_at": "2026-10-05T12:37:21-04:00",
+    "updated_at": "2026-12-05T00:07:35-05:00",
     "title": "Sr. Manager, Strategic Events - Third Party",
     "company": "elastic",
     "ats": "greenhouse",
@@ -360208,7 +360208,7 @@
     "alerted": false
   },
   "greenhouse:okta:8223817": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer Salesforce",
     "company": "okta",
     "ats": "greenhouse",
@@ -360840,7 +360840,7 @@
     "alerted": false
   },
   "greenhouse:okta:8213700": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Analyst, Finance Technologies (Source to Pay)",
     "company": "okta",
     "ats": "greenhouse",
@@ -360984,7 +360984,7 @@
     "alerted": false
   },
   "greenhouse:okta:8230852": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Application Development Analyst",
     "company": "okta",
     "ats": "greenhouse",
@@ -362512,7 +362512,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8233841": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:38-05:00",
     "title": "Sales Development Representative - Austin, TX",
     "company": "elastic",
     "ats": "greenhouse",
@@ -363048,7 +363048,7 @@
     "alerted": false
   },
   "greenhouse:okta:8236758": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Solutions Engineer, Okta",
     "company": "okta",
     "ats": "greenhouse",
@@ -363792,7 +363792,7 @@
     "alerted": false
   },
   "greenhouse:okta:8237524": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Engineering Manager, Governance Intelligence",
     "company": "okta",
     "ats": "greenhouse",
@@ -363880,7 +363880,7 @@
     "alerted": false
   },
   "greenhouse:okta:8237681": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, MacOS",
     "company": "okta",
     "ats": "greenhouse",
@@ -363920,7 +363920,7 @@
     "alerted": false
   },
   "greenhouse:okta:8237695": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)",
     "company": "okta",
     "ats": "greenhouse",
@@ -364256,7 +364256,7 @@
     "alerted": false
   },
   "greenhouse:okta:8214073": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Manager, Okta Customer Identity",
     "company": "okta",
     "ats": "greenhouse",
@@ -364328,7 +364328,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8121463": {
-    "updated_at": "2026-11-23T04:53:57-05:00",
+    "updated_at": "2026-12-05T00:07:22-05:00",
     "title": "Sales Development Representative (German speaking)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -364864,7 +364864,7 @@
     "alerted": false
   },
   "greenhouse:okta:8239382": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Data Platform",
     "company": "okta",
     "ats": "greenhouse",
@@ -364912,7 +364912,7 @@
     "alerted": false
   },
   "greenhouse:okta:8240685": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer in Test",
     "company": "okta",
     "ats": "greenhouse",
@@ -364920,7 +364920,7 @@
     "alerted": false
   },
   "greenhouse:okta:8239380": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Data Platform",
     "company": "okta",
     "ats": "greenhouse",
@@ -365632,7 +365632,7 @@
     "alerted": false
   },
   "greenhouse:okta:8236530": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Lifecycle Management",
     "company": "okta",
     "ats": "greenhouse",
@@ -365840,7 +365840,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8240077": {
-    "updated_at": "2026-10-01T12:57:36-04:00",
+    "updated_at": "2026-12-05T00:07:39-05:00",
     "title": "Mid Market Account Executive - Japan",
     "company": "elastic",
     "ats": "greenhouse",
@@ -366896,7 +366896,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242227": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff FullStack Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -366904,7 +366904,7 @@
     "alerted": false
   },
   "greenhouse:okta:8236504": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -367024,7 +367024,7 @@
     "alerted": false
   },
   "greenhouse:okta:8243158": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -367056,7 +367056,7 @@
     "alerted": false
   },
   "greenhouse:okta:8243124": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -367104,7 +367104,7 @@
     "alerted": false
   },
   "greenhouse:okta:8243128": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, OIG",
     "company": "okta",
     "ats": "greenhouse",
@@ -367144,7 +367144,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242975": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Site Reliability Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -367160,7 +367160,7 @@
     "alerted": false
   },
   "greenhouse:okta:7233212": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T14:50:49-05:00",
     "title": "Software Backend Architect",
     "company": "okta",
     "ats": "greenhouse",
@@ -367744,7 +367744,7 @@
     "alerted": false
   },
   "greenhouse:okta:8243997": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -367848,7 +367848,7 @@
     "alerted": false
   },
   "greenhouse:okta:8243981": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, OIG",
     "company": "okta",
     "ats": "greenhouse",
@@ -367936,7 +367936,7 @@
     "alerted": false
   },
   "greenhouse:okta:8240389": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive (Large Enterprise), Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -368576,7 +368576,7 @@
     "alerted": true
   },
   "greenhouse:okta:8242984": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -369392,7 +369392,7 @@
     "alerted": false
   },
   "greenhouse:okta:8247059": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Designer - Okta Identity Governance",
     "company": "okta",
     "ats": "greenhouse",
@@ -369512,7 +369512,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8243234": {
-    "updated_at": "2026-10-16T13:44:55-04:00",
+    "updated_at": "2026-12-05T00:07:40-05:00",
     "title": "Senior Support Engineer - 3rd Shift",
     "company": "elastic",
     "ats": "greenhouse",
@@ -369904,7 +369904,7 @@
     "alerted": false
   },
   "greenhouse:okta:8071448": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer in Test, UI Platform",
     "company": "okta",
     "ats": "greenhouse",
@@ -370704,7 +370704,7 @@
     "alerted": false
   },
   "greenhouse:okta:8213755": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Manager - Okta Identity Governance",
     "company": "okta",
     "ats": "greenhouse",
@@ -371232,7 +371232,7 @@
     "alerted": false
   },
   "greenhouse:okta:8245298": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Partner Program Manager, APJ",
     "company": "okta",
     "ats": "greenhouse",
@@ -371296,7 +371296,7 @@
     "alerted": false
   },
   "greenhouse:okta:8248800": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive, Mumbai",
     "company": "okta",
     "ats": "greenhouse",
@@ -371304,7 +371304,7 @@
     "alerted": false
   },
   "greenhouse:okta:8248830": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive, Delhi",
     "company": "okta",
     "ats": "greenhouse",
@@ -371312,7 +371312,7 @@
     "alerted": false
   },
   "greenhouse:okta:8003027": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive, Bengaluru",
     "company": "okta",
     "ats": "greenhouse",
@@ -371632,7 +371632,7 @@
     "alerted": false
   },
   "greenhouse:okta:8237676": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer - Client SDK Team",
     "company": "okta",
     "ats": "greenhouse",
@@ -372504,7 +372504,7 @@
     "alerted": false
   },
   "greenhouse:chime:8840193002": {
-    "updated_at": "2026-11-30T20:33:09-05:00",
+    "updated_at": "2026-12-05T03:00:20-05:00",
     "title": "Senior Software Engineer, Data Platform",
     "company": "chime",
     "ats": "greenhouse",
@@ -373040,7 +373040,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8229992": {
-    "updated_at": "2026-12-04T08:50:19-05:00",
+    "updated_at": "2026-12-05T00:07:37-05:00",
     "title": "Senior Software Engineer - Streams - Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -373504,7 +373504,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8244449": {
-    "updated_at": "2026-11-18T15:02:22-05:00",
+    "updated_at": "2026-12-05T00:07:40-05:00",
     "title": "Analytics Engineer, HR Analytics",
     "company": "elastic",
     "ats": "greenhouse",
@@ -375424,7 +375424,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242317": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Backend",
     "company": "okta",
     "ats": "greenhouse",
@@ -375568,7 +375568,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242301": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Full Stack",
     "company": "okta",
     "ats": "greenhouse",
@@ -375584,7 +375584,7 @@
     "alerted": false
   },
   "greenhouse:okta:8258402": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Product Acceleration Specialist",
     "company": "okta",
     "ats": "greenhouse",
@@ -376128,7 +376128,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8247144": {
-    "updated_at": "2026-10-06T14:39:27-04:00",
+    "updated_at": "2026-12-05T00:07:41-05:00",
     "title": "Lead Data Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -376872,7 +376872,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8260105": {
-    "updated_at": "2026-10-06T19:22:54-04:00",
+    "updated_at": "2026-12-05T00:07:43-05:00",
     "title": "Sr Accountant",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377272,7 +377272,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8259843": {
-    "updated_at": "2026-10-06T16:36:19-04:00",
+    "updated_at": "2026-12-05T00:07:43-05:00",
     "title": "Strategic Account Executive - Financial Services",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377304,7 +377304,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8258750": {
-    "updated_at": "2026-10-06T16:33:49-04:00",
+    "updated_at": "2026-12-05T00:07:42-05:00",
     "title": "Strategic Account Executive - Financial Services",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377680,7 +377680,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242386": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Advanced Threat Protection",
     "company": "okta",
     "ats": "greenhouse",
@@ -377736,7 +377736,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138565": {
-    "updated_at": "2026-10-07T04:37:11-04:00",
+    "updated_at": "2026-12-05T00:07:23-05:00",
     "title": "Senior Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377744,7 +377744,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138572": {
-    "updated_at": "2026-10-07T04:36:58-04:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Senior Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377752,7 +377752,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8138579": {
-    "updated_at": "2026-10-07T04:36:55-04:00",
+    "updated_at": "2026-12-05T00:07:24-05:00",
     "title": "Senior Software Engineer - Performance Tuning - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377760,7 +377760,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8260870": {
-    "updated_at": "2026-12-02T13:00:18-05:00",
+    "updated_at": "2026-12-05T00:07:43-05:00",
     "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -377872,7 +377872,7 @@
     "alerted": false
   },
   "greenhouse:okta:8258803": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Platform & Infrastructure",
     "company": "okta",
     "ats": "greenhouse",
@@ -378848,7 +378848,7 @@
     "alerted": false
   },
   "greenhouse:okta:8258366": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Solutions Engineer, UK&I",
     "company": "okta",
     "ats": "greenhouse",
@@ -379064,7 +379064,7 @@
     "alerted": false
   },
   "greenhouse:okta:8262963": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Core Identity",
     "company": "okta",
     "ats": "greenhouse",
@@ -379976,7 +379976,7 @@
     "alerted": false
   },
   "greenhouse:okta:8236508": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Full Stack",
     "company": "okta",
     "ats": "greenhouse",
@@ -380336,7 +380336,7 @@
     "alerted": false
   },
   "greenhouse:okta:8249918": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Manager, Okta for AI Agents",
     "company": "okta",
     "ats": "greenhouse",
@@ -380472,7 +380472,7 @@
     "alerted": false
   },
   "greenhouse:okta:8264443": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, OIG",
     "company": "okta",
     "ats": "greenhouse",
@@ -381264,7 +381264,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7997129003": {
-    "updated_at": "2026-11-21T05:16:59-05:00",
+    "updated_at": "2026-12-05T04:17:32-05:00",
     "title": "Lead Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -381304,7 +381304,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:7997130003": {
-    "updated_at": "2026-11-21T05:17:00-05:00",
+    "updated_at": "2026-12-05T04:17:33-05:00",
     "title": "Lead Engineer, Applied AI (Customer Agent)",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -382056,7 +382056,7 @@
     "alerted": false
   },
   "greenhouse:okta:7992071": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "AE, Okta & Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -382480,7 +382480,7 @@
     "alerted": false
   },
   "greenhouse:okta:8266577": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -382888,7 +382888,7 @@
     "alerted": false
   },
   "greenhouse:okta:8267556": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Security",
     "company": "okta",
     "ats": "greenhouse",
@@ -383080,7 +383080,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8244496": {
-    "updated_at": "2026-11-13T16:10:52-05:00",
+    "updated_at": "2026-12-05T00:07:40-05:00",
     "title": "Revenue Manager",
     "company": "elastic",
     "ats": "greenhouse",
@@ -383088,7 +383088,7 @@
     "alerted": false
   },
   "greenhouse:okta:8267278": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Digital Solutions Manager (Recruiting Tech & Learning Platforms)",
     "company": "okta",
     "ats": "greenhouse",
@@ -384968,7 +384968,7 @@
     "alerted": false
   },
   "greenhouse:okta:8154916": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer (NetSuite Developer)",
     "company": "okta",
     "ats": "greenhouse",
@@ -385488,7 +385488,7 @@
     "alerted": false
   },
   "greenhouse:okta:8268917": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer  - EPG",
     "company": "okta",
     "ats": "greenhouse",
@@ -385968,7 +385968,7 @@
     "alerted": false
   },
   "greenhouse:okta:8260224": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Manager, Solutions Engineering, Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -386392,7 +386392,7 @@
     "alerted": false
   },
   "greenhouse:okta:8269057": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive, Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -386600,7 +386600,7 @@
     "alerted": false
   },
   "greenhouse:okta:8278594": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Sr. Category Manager, Technology Sourcing",
     "company": "okta",
     "ats": "greenhouse",
@@ -386616,7 +386616,7 @@
     "alerted": false
   },
   "greenhouse:okta:8234036": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Sr. Category Manager, Technology Sourcing",
     "company": "okta",
     "ats": "greenhouse",
@@ -386688,7 +386688,7 @@
     "alerted": false
   },
   "greenhouse:okta:8248575": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Enterprise Account Executive, Auth0",
     "company": "okta",
     "ats": "greenhouse",
@@ -387096,7 +387096,7 @@
     "alerted": false
   },
   "greenhouse:okta:8239244": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Fullstack Engineer (Java Heavy + Front End)",
     "company": "okta",
     "ats": "greenhouse",
@@ -389552,7 +389552,7 @@
     "alerted": false
   },
   "greenhouse:okta:8175690": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Vice President, Vertical Strategy & Commercialization",
     "company": "okta",
     "ats": "greenhouse",
@@ -389920,7 +389920,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242296": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Manager, Engineering - Identity Threat Protection",
     "company": "okta",
     "ats": "greenhouse",
@@ -390176,7 +390176,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8240000": {
-    "updated_at": "2026-11-13T06:39:06-05:00",
+    "updated_at": "2026-12-05T00:07:39-05:00",
     "title": "Senior Developer Advocate",
     "company": "elastic",
     "ats": "greenhouse",
@@ -390184,7 +390184,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8237783": {
-    "updated_at": "2026-10-15T06:30:10-04:00",
+    "updated_at": "2026-12-05T00:07:38-05:00",
     "title": "Senior Developer Advocate",
     "company": "elastic",
     "ats": "greenhouse",
@@ -390336,7 +390336,7 @@
     "alerted": false
   },
   "greenhouse:okta:8281947": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer, Applied AI",
     "company": "okta",
     "ats": "greenhouse",
@@ -390344,7 +390344,7 @@
     "alerted": false
   },
   "greenhouse:okta:8281941": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer, Applied AI",
     "company": "okta",
     "ats": "greenhouse",
@@ -390352,7 +390352,7 @@
     "alerted": false
   },
   "greenhouse:okta:8282012": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Principal Software Engineer, Applied AI",
     "company": "okta",
     "ats": "greenhouse",
@@ -394592,7 +394592,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8156239": {
-    "updated_at": "2026-10-19T08:43:00-04:00",
+    "updated_at": "2026-12-05T00:07:27-05:00",
     "title": "Senior Solution Architect Security Specialist",
     "company": "elastic",
     "ats": "greenhouse",
@@ -394952,7 +394952,7 @@
     "alerted": false
   },
   "greenhouse:okta:8281124": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Security Engineer, Offensive Security",
     "company": "okta",
     "ats": "greenhouse",
@@ -395336,7 +395336,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8285461": {
-    "updated_at": "2026-10-19T12:02:36-04:00",
+    "updated_at": "2026-12-05T00:07:46-05:00",
     "title": "Manager, Finance Transformation (Quote to Cash)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -395368,7 +395368,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8012938003": {
-    "updated_at": "2026-12-02T03:01:40-05:00",
+    "updated_at": "2026-12-05T04:17:34-05:00",
     "title": "Senior Software Engineer - Data Automation",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -395656,7 +395656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8285463": {
-    "updated_at": "2026-10-19T10:17:00-04:00",
+    "updated_at": "2026-12-05T00:07:46-05:00",
     "title": "Deal Desk Analyst",
     "company": "elastic",
     "ats": "greenhouse",
@@ -396344,7 +396344,7 @@
     "alerted": false
   },
   "greenhouse:okta:8248427": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Product Manager - Okta Identity Governance",
     "company": "okta",
     "ats": "greenhouse",
@@ -396760,7 +396760,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7960047": {
-    "updated_at": "2026-10-20T05:11:23-04:00",
+    "updated_at": "2026-12-05T00:06:58-05:00",
     "title": "Senior Solution Architect - Denmark",
     "company": "elastic",
     "ats": "greenhouse",
@@ -396816,7 +396816,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8285465": {
-    "updated_at": "2026-10-20T13:28:32-04:00",
+    "updated_at": "2026-12-05T00:07:46-05:00",
     "title": "Tech Lead, Web Development - Full Stack",
     "company": "elastic",
     "ats": "greenhouse",
@@ -397560,7 +397560,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303149": {
-    "updated_at": "2026-10-20T08:58:33-04:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Enterprise Account Executive - Mid-Atlantic",
     "company": "elastic",
     "ats": "greenhouse",
@@ -397568,7 +397568,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303147": {
-    "updated_at": "2026-10-20T08:57:42-04:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Enterprise Account Executive - Southeast",
     "company": "elastic",
     "ats": "greenhouse",
@@ -398792,7 +398792,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303806": {
-    "updated_at": "2026-10-20T19:39:30-04:00",
+    "updated_at": "2026-12-05T00:07:48-05:00",
     "title": "Software Engineer II (Networking) - Platform Infra",
     "company": "elastic",
     "ats": "greenhouse",
@@ -398960,7 +398960,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303381": {
-    "updated_at": "2026-11-16T10:48:32-05:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Sales Specialist - Security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -399136,7 +399136,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303384": {
-    "updated_at": "2026-10-21T05:11:56-04:00",
+    "updated_at": "2026-12-05T00:07:48-05:00",
     "title": "Sales Specialist - security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -399648,7 +399648,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8306249": {
-    "updated_at": "2026-10-21T11:16:31-04:00",
+    "updated_at": "2026-12-05T00:07:49-05:00",
     "title": "Principal Product Manager Agents and Context - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -399656,7 +399656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8306248": {
-    "updated_at": "2026-10-21T11:16:29-04:00",
+    "updated_at": "2026-12-05T00:07:49-05:00",
     "title": "Principal Product Manager Agents and Context - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -399664,7 +399664,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8306243": {
-    "updated_at": "2026-10-26T05:43:56-04:00",
+    "updated_at": "2026-12-05T00:07:49-05:00",
     "title": "Principal Product Manager II, AI/Vectors - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -399672,7 +399672,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8306227": {
-    "updated_at": "2026-10-26T05:43:56-04:00",
+    "updated_at": "2026-12-05T00:07:49-05:00",
     "title": "Principal Product Manager II, AI/Vectors - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -399680,7 +399680,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8306238": {
-    "updated_at": "2026-10-26T05:43:56-04:00",
+    "updated_at": "2026-12-05T00:07:49-05:00",
     "title": "Principal Product Manager II, AI/Vectors  Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401096,7 +401096,7 @@
     "alerted": true
   },
   "greenhouse:elastic:8312179": {
-    "updated_at": "2026-11-04T08:30:49-05:00",
+    "updated_at": "2026-12-05T00:07:50-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401104,7 +401104,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8312175": {
-    "updated_at": "2026-11-04T08:30:49-05:00",
+    "updated_at": "2026-12-05T00:07:50-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401112,7 +401112,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8312178": {
-    "updated_at": "2026-11-04T08:30:49-05:00",
+    "updated_at": "2026-12-05T00:07:50-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401120,7 +401120,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8312171": {
-    "updated_at": "2026-11-04T08:30:49-05:00",
+    "updated_at": "2026-12-05T00:07:50-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401128,7 +401128,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8312168": {
-    "updated_at": "2026-11-04T08:30:48-05:00",
+    "updated_at": "2026-12-05T00:07:50-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401136,7 +401136,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8301538": {
-    "updated_at": "2026-11-04T08:30:48-05:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -401656,7 +401656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8312184": {
-    "updated_at": "2026-11-04T08:30:49-05:00",
+    "updated_at": "2026-12-05T00:07:50-05:00",
     "title": "Director of Product Management, Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -402104,7 +402104,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8301329": {
-    "updated_at": "2026-12-04T08:51:35-05:00",
+    "updated_at": "2026-12-05T00:07:46-05:00",
     "title": "Software Engineering Manager - IAM Team - Control Plane - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -402120,7 +402120,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8108689": {
-    "updated_at": "2026-10-22T12:20:20-04:00",
+    "updated_at": "2026-12-05T00:07:20-05:00",
     "title": "Senior Software Engineer - IAM - Control Plane - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -402328,7 +402328,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8035953003": {
-    "updated_at": "2026-12-02T03:01:41-05:00",
+    "updated_at": "2026-12-05T04:17:35-05:00",
     "title": "Senior Machine Learning Platform Engineer",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -402824,7 +402824,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8315564": {
-    "updated_at": "2026-10-22T15:30:05-04:00",
+    "updated_at": "2026-12-05T00:07:51-05:00",
     "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -403944,7 +403944,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8075239": {
-    "updated_at": "2026-12-04T08:53:22-05:00",
+    "updated_at": "2026-12-05T00:07:15-05:00",
     "title": "Principal Software Engineer - Global UX - Application - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -404016,7 +404016,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8301334": {
-    "updated_at": "2026-12-04T08:52:26-05:00",
+    "updated_at": "2026-12-05T00:07:46-05:00",
     "title": "Software Engineering Manager - Global UX - Applications - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -404032,7 +404032,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8267984": {
-    "updated_at": "2026-10-23T14:35:15-04:00",
+    "updated_at": "2026-12-05T00:07:44-05:00",
     "title": "Sr. Solutions Architect - Strategic Central/East (Presales)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -404248,7 +404248,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8318605": {
-    "updated_at": "2026-10-23T12:56:42-04:00",
+    "updated_at": "2026-12-05T00:07:51-05:00",
     "title": "Sales Development Representative - New York",
     "company": "elastic",
     "ats": "greenhouse",
@@ -407232,7 +407232,7 @@
     "alerted": false
   },
   "greenhouse:okta:8250518": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Technical Writer",
     "company": "okta",
     "ats": "greenhouse",
@@ -407376,7 +407376,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8304875": {
-    "updated_at": "2026-10-26T16:00:41-04:00",
+    "updated_at": "2026-12-05T00:07:48-05:00",
     "title": "Sr. Business Systems Analyst, CPQ",
     "company": "elastic",
     "ats": "greenhouse",
@@ -407616,7 +407616,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8314336": {
-    "updated_at": "2026-10-27T09:19:57-04:00",
+    "updated_at": "2026-12-05T00:07:51-05:00",
     "title": "AI Tool Admin",
     "company": "elastic",
     "ats": "greenhouse",
@@ -407840,7 +407840,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8153277": {
-    "updated_at": "2026-10-27T05:58:31-04:00",
+    "updated_at": "2026-12-05T00:07:26-05:00",
     "title": "Mid Market Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -409280,7 +409280,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303379": {
-    "updated_at": "2026-10-27T21:00:05-04:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Sales Specialist - Security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -409960,7 +409960,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303377": {
-    "updated_at": "2026-10-30T12:42:16-04:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Security Enterprise Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -410184,7 +410184,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8324619": {
-    "updated_at": "2026-11-11T13:57:52-05:00",
+    "updated_at": "2026-12-05T00:07:52-05:00",
     "title": "Senior Value Engineer - West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -410536,7 +410536,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8303741": {
-    "updated_at": "2026-11-03T18:20:57-05:00",
+    "updated_at": "2026-12-05T00:07:48-05:00",
     "title": "Principal Analyst, Sales Compensation Systems & Administration",
     "company": "elastic",
     "ats": "greenhouse",
@@ -411112,7 +411112,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8316745": {
-    "updated_at": "2026-10-28T19:23:10-04:00",
+    "updated_at": "2026-12-05T00:07:51-05:00",
     "title": "Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions",
     "company": "elastic",
     "ats": "greenhouse",
@@ -411120,7 +411120,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8332655": {
-    "updated_at": "2026-10-28T19:23:10-04:00",
+    "updated_at": "2026-12-05T00:07:53-05:00",
     "title": "Principal Product Manager, Security Pricing and Packaging (Serverless) - Security Solutions",
     "company": "elastic",
     "ats": "greenhouse",
@@ -411688,7 +411688,7 @@
     "alerted": false
   },
   "greenhouse:okta:8203628": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer - Full Stack",
     "company": "okta",
     "ats": "greenhouse",
@@ -412448,7 +412448,7 @@
     "alerted": false
   },
   "greenhouse:okta:8260950": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -413656,7 +413656,7 @@
     "alerted": false
   },
   "greenhouse:okta:7529446": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer - Java Developer",
     "company": "okta",
     "ats": "greenhouse",
@@ -414776,7 +414776,7 @@
     "alerted": false
   },
   "greenhouse:okta:8260972": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Program Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -416008,7 +416008,7 @@
     "alerted": false
   },
   "greenhouse:flexport:8336471": {
-    "updated_at": "2026-11-07T04:30:20-05:00",
+    "updated_at": "2026-12-05T06:05:18-05:00",
     "title": "Manager, Account Payable",
     "company": "flexport",
     "ats": "greenhouse",
@@ -416160,7 +416160,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8301469": {
-    "updated_at": "2026-11-02T13:42:18-05:00",
+    "updated_at": "2026-12-05T00:07:46-05:00",
     "title": "Federal Account Executive - USPS",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416288,7 +416288,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346541": {
-    "updated_at": "2026-11-02T12:44:18-05:00",
+    "updated_at": "2026-12-05T00:07:55-05:00",
     "title": "Enterprise Account Executive - Overlay - PNW",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416296,7 +416296,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8239296": {
-    "updated_at": "2026-11-02T12:42:50-05:00",
+    "updated_at": "2026-12-05T00:07:39-05:00",
     "title": "Enterprise Account Executive - PNW",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416560,7 +416560,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346209": {
-    "updated_at": "2026-11-02T10:50:19-05:00",
+    "updated_at": "2026-12-05T00:07:54-05:00",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416576,7 +416576,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346201": {
-    "updated_at": "2026-11-02T10:48:46-05:00",
+    "updated_at": "2026-12-05T00:07:54-05:00",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416584,7 +416584,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346196": {
-    "updated_at": "2026-11-02T10:48:43-05:00",
+    "updated_at": "2026-12-05T00:07:54-05:00",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416592,7 +416592,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346195": {
-    "updated_at": "2026-11-02T10:48:41-05:00",
+    "updated_at": "2026-12-05T00:07:54-05:00",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -416600,7 +416600,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8318187": {
-    "updated_at": "2026-11-02T10:48:39-05:00",
+    "updated_at": "2026-12-05T00:07:51-05:00",
     "title": "Senior Engineering Manager - Agents and Context - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -417768,7 +417768,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8347901": {
-    "updated_at": "2026-11-02T16:11:23-05:00",
+    "updated_at": "2026-12-05T00:07:55-05:00",
     "title": "Senior Security Research Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -418912,7 +418912,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346244": {
-    "updated_at": "2026-11-13T11:29:19-05:00",
+    "updated_at": "2026-12-05T00:07:55-05:00",
     "title": "RVP - UK Defence and Inteligence",
     "company": "elastic",
     "ats": "greenhouse",
@@ -419408,7 +419408,7 @@
     "alerted": false
   },
   "greenhouse:okta:8284216": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Nonprofit GTM Strategy Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -420040,7 +420040,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8336443": {
-    "updated_at": "2026-11-27T06:04:40-05:00",
+    "updated_at": "2026-12-05T00:07:53-05:00",
     "title": "Public Sector Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421352,7 +421352,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352585": {
-    "updated_at": "2026-11-04T09:18:45-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421360,7 +421360,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352581": {
-    "updated_at": "2026-11-04T09:17:51-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421368,7 +421368,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352578": {
-    "updated_at": "2026-11-04T09:17:49-05:00",
+    "updated_at": "2026-12-05T00:07:56-05:00",
     "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421408,7 +421408,7 @@
     "alerted": false
   },
   "greenhouse:okta:8184826": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -421456,7 +421456,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352180": {
-    "updated_at": "2026-12-03T05:05:48-05:00",
+    "updated_at": "2026-12-05T00:07:56-05:00",
     "title": "Senior Java Engineer - Core/Infra - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421712,7 +421712,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352187": {
-    "updated_at": "2026-11-19T05:35:20-05:00",
+    "updated_at": "2026-12-05T00:07:56-05:00",
     "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421744,7 +421744,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8126357": {
-    "updated_at": "2026-11-19T05:35:18-05:00",
+    "updated_at": "2026-12-05T00:07:22-05:00",
     "title": "Senior Go/Kubernetes Engineer - Core/Infra -  Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421752,7 +421752,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352185": {
-    "updated_at": "2026-11-19T05:35:14-05:00",
+    "updated_at": "2026-12-05T00:07:56-05:00",
     "title": "Senior Platform Productivity Engineer - Core/Infra - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -421760,7 +421760,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8227060": {
-    "updated_at": "2026-11-19T05:35:11-05:00",
+    "updated_at": "2026-12-05T00:07:36-05:00",
     "title": "Senior Platform Productivity Engineer - Core/Infra - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -423392,7 +423392,7 @@
     "alerted": false
   },
   "greenhouse:okta:7626222": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "AP & Expenses Projects Analyst",
     "company": "okta",
     "ats": "greenhouse",
@@ -423584,7 +423584,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8306224": {
-    "updated_at": "2026-11-05T11:34:55-05:00",
+    "updated_at": "2026-12-05T00:07:48-05:00",
     "title": "Enterprise Account Executive (FSI)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -423888,7 +423888,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346463": {
-    "updated_at": "2026-11-05T09:57:32-05:00",
+    "updated_at": "2026-12-05T00:07:55-05:00",
     "title": "Senior Solutions Architect - Mexico City (Technical Presales)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424040,7 +424040,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8355159": {
-    "updated_at": "2026-11-05T05:49:39-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Senior Java Engineer - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424048,7 +424048,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8355158": {
-    "updated_at": "2026-11-05T05:49:12-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Senior Java Engineer - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424064,7 +424064,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8355157": {
-    "updated_at": "2026-11-05T05:48:45-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Senior Java Engineer - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424072,7 +424072,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8355152": {
-    "updated_at": "2026-11-05T05:47:58-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Senior Java Engineer - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424080,7 +424080,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8355143": {
-    "updated_at": "2026-11-05T05:46:54-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Senior Java Engineer - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424088,7 +424088,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8318197": {
-    "updated_at": "2026-11-05T05:45:11-05:00",
+    "updated_at": "2026-12-05T00:07:51-05:00",
     "title": "Senior Java Engineer - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424424,7 +424424,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8281841": {
-    "updated_at": "2026-11-09T09:23:22-05:00",
+    "updated_at": "2026-12-05T00:07:45-05:00",
     "title": "Full Stack Technical Developer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -424696,7 +424696,7 @@
     "alerted": false
   },
   "greenhouse:okta:7544049": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Growth Manager, Free Trial",
     "company": "okta",
     "ats": "greenhouse",
@@ -426072,7 +426072,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8358973": {
-    "updated_at": "2026-11-06T10:51:54-05:00",
+    "updated_at": "2026-12-05T00:07:58-05:00",
     "title": "Senior Services Sales Executive, Enterprise Accounts",
     "company": "elastic",
     "ats": "greenhouse",
@@ -426080,7 +426080,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8282227": {
-    "updated_at": "2026-11-06T16:15:04-05:00",
+    "updated_at": "2026-12-05T00:07:45-05:00",
     "title": "Senior Services Sales Executive, Strategic Accounts \u2014 Americas West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -426984,7 +426984,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8360384": {
-    "updated_at": "2026-11-06T16:15:43-05:00",
+    "updated_at": "2026-12-05T00:07:58-05:00",
     "title": "Senior Services Sales Executive, Strategic Accounts \u2014 Americas West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -427912,7 +427912,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8362973": {
-    "updated_at": "2026-11-24T10:49:54-05:00",
+    "updated_at": "2026-12-05T00:07:58-05:00",
     "title": "Senior Support Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -428232,7 +428232,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8352728": {
-    "updated_at": "2026-11-11T16:41:52-05:00",
+    "updated_at": "2026-12-05T00:07:57-05:00",
     "title": "Consulting Architect - Search",
     "company": "elastic",
     "ats": "greenhouse",
@@ -429752,7 +429752,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8239998": {
-    "updated_at": "2026-11-09T09:22:21-05:00",
+    "updated_at": "2026-12-05T00:07:39-05:00",
     "title": "Regional Marketing Manager, US National Security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -430200,7 +430200,7 @@
     "alerted": false
   },
   "greenhouse:coinbase:8366842": {
-    "updated_at": "2026-11-09T18:21:06-05:00",
+    "updated_at": "2026-12-05T05:02:26-05:00",
     "title": "Staff Software Engineer, AI Developer Productivity",
     "company": "coinbase",
     "ats": "greenhouse",
@@ -430216,7 +430216,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8348532": {
-    "updated_at": "2026-11-09T18:17:53-05:00",
+    "updated_at": "2026-12-05T00:07:55-05:00",
     "title": "Partner Solutions Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -431008,7 +431008,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8373192": {
-    "updated_at": "2026-11-10T13:07:15-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Strategic Account Executive -  Financial Services",
     "company": "elastic",
     "ats": "greenhouse",
@@ -431016,7 +431016,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8301472": {
-    "updated_at": "2026-11-10T13:07:05-05:00",
+    "updated_at": "2026-12-05T00:07:47-05:00",
     "title": "Strategic Account Executive - Financial Services",
     "company": "elastic",
     "ats": "greenhouse",
@@ -432608,7 +432608,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8337068": {
-    "updated_at": "2026-11-11T00:44:14-05:00",
+    "updated_at": "2026-12-05T00:07:53-05:00",
     "title": "Associate, Marketing Technology",
     "company": "elastic",
     "ats": "greenhouse",
@@ -433288,7 +433288,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8377647": {
-    "updated_at": "2026-11-11T07:16:46-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Enterprise Account Executive",
     "company": "elastic",
     "ats": "greenhouse",
@@ -433448,7 +433448,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8355516": {
-    "updated_at": "2026-12-02T10:47:46-05:00",
+    "updated_at": "2026-12-05T04:19:19-05:00",
     "title": "Technical Support Specialist - German Fluency",
     "company": "samsara",
     "ats": "greenhouse",
@@ -434704,7 +434704,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8372380": {
-    "updated_at": "2026-11-12T04:41:38-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Director of Data and Analytics, Self Service Cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -434760,7 +434760,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8371794": {
-    "updated_at": "2026-11-12T03:50:25-05:00",
+    "updated_at": "2026-12-05T00:07:58-05:00",
     "title": "RVP Enterprise",
     "company": "elastic",
     "ats": "greenhouse",
@@ -434920,7 +434920,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8374090": {
-    "updated_at": "2026-11-12T00:32:35-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Regional Marketing Manager - West Enterprise",
     "company": "elastic",
     "ats": "greenhouse",
@@ -437384,7 +437384,7 @@
     "alerted": false
   },
   "greenhouse:elastic:7673061": {
-    "updated_at": "2026-11-25T11:25:34-05:00",
+    "updated_at": "2026-12-05T00:06:43-05:00",
     "title": "Customer Architect - Barcelona (French Speaking)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -439992,7 +439992,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8392706": {
-    "updated_at": "2026-11-16T11:54:17-05:00",
+    "updated_at": "2026-12-05T00:08:00-05:00",
     "title": "Solutions Architect (Pre Sales) - Defence",
     "company": "elastic",
     "ats": "greenhouse",
@@ -440504,7 +440504,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8382746": {
-    "updated_at": "2026-12-04T23:03:01-05:00",
+    "updated_at": "2026-12-05T05:46:36-05:00",
     "title": "Senior Sales Engineer, France",
     "company": "samsara",
     "ats": "greenhouse",
@@ -440536,7 +440536,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8330343": {
-    "updated_at": "2026-11-25T03:58:48-05:00",
+    "updated_at": "2026-12-05T00:07:53-05:00",
     "title": "Consulting Architect - Observability (Canberra)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -441480,7 +441480,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8266960": {
-    "updated_at": "2026-11-16T15:57:56-05:00",
+    "updated_at": "2026-12-05T00:07:44-05:00",
     "title": "Inside Account Executive (Hunter AE) - NYC Metro",
     "company": "elastic",
     "ats": "greenhouse",
@@ -441512,7 +441512,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8266958": {
-    "updated_at": "2026-11-16T15:53:15-05:00",
+    "updated_at": "2026-12-05T00:07:43-05:00",
     "title": "Inside Account Executive (Hunter AE) - Bay Area",
     "company": "elastic",
     "ats": "greenhouse",
@@ -441928,7 +441928,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8249839": {
-    "updated_at": "2026-11-16T13:37:33-05:00",
+    "updated_at": "2026-12-05T00:07:41-05:00",
     "title": "Inside Account Executive (Hunter AE) - NYC Metro",
     "company": "elastic",
     "ats": "greenhouse",
@@ -441936,7 +441936,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8393700": {
-    "updated_at": "2026-11-16T13:34:12-05:00",
+    "updated_at": "2026-12-05T00:08:00-05:00",
     "title": "Inside Account Executive (Hunter AE) - Central",
     "company": "elastic",
     "ats": "greenhouse",
@@ -442024,7 +442024,7 @@
     "alerted": false
   },
   "greenhouse:okta:8176587": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Director, Solutions Engineering, EMEA CEE",
     "company": "okta",
     "ats": "greenhouse",
@@ -442056,7 +442056,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8344335": {
-    "updated_at": "2026-11-17T00:46:22-05:00",
+    "updated_at": "2026-12-05T00:07:54-05:00",
     "title": "Senior Analyst, Sales Compensation Systems",
     "company": "elastic",
     "ats": "greenhouse",
@@ -444304,7 +444304,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8397002": {
-    "updated_at": "2026-11-17T14:58:20-05:00",
+    "updated_at": "2026-12-05T00:08:00-05:00",
     "title": "Inside Account Executive (Hunter AE) - West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -444328,7 +444328,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8260391": {
-    "updated_at": "2026-11-17T14:57:06-05:00",
+    "updated_at": "2026-12-05T00:07:43-05:00",
     "title": "Inside Account Executive (Hunter AE) - West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -444552,7 +444552,7 @@
     "alerted": false
   },
   "greenhouse:okta:8022979": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Product Designer",
     "company": "okta",
     "ats": "greenhouse",
@@ -444856,7 +444856,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8398678": {
-    "updated_at": "2026-11-18T12:52:24-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Sales Specialist - Security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -445008,7 +445008,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8382870": {
-    "updated_at": "2026-11-18T12:19:40-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Renewals Manager (Individual Contributor)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -445680,7 +445680,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8377597": {
-    "updated_at": "2026-11-18T04:30:48-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Senior Solutions Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -446872,7 +446872,7 @@
     "alerted": false
   },
   "greenhouse:okta:8071442": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Site Reliability Engineer - IDaaS",
     "company": "okta",
     "ats": "greenhouse",
@@ -447232,7 +447232,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8395756": {
-    "updated_at": "2026-11-19T10:41:39-05:00",
+    "updated_at": "2026-12-05T00:08:00-05:00",
     "title": "Lead IT Systems Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -447240,7 +447240,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8402308": {
-    "updated_at": "2026-11-19T10:41:15-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Lead IT Systems Engineer",
     "company": "elastic",
     "ats": "greenhouse",
@@ -447248,7 +447248,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8400853": {
-    "updated_at": "2026-12-01T13:46:49-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Field Marketing Coordinator",
     "company": "elastic",
     "ats": "greenhouse",
@@ -447952,7 +447952,7 @@
     "alerted": false
   },
   "greenhouse:okta:8143141": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer in Test",
     "company": "okta",
     "ats": "greenhouse",
@@ -449240,7 +449240,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8405579": {
-    "updated_at": "2026-12-01T14:54:04-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Senior Software Engineer (TypeScript, Node) - SSC",
     "company": "elastic",
     "ats": "greenhouse",
@@ -449248,7 +449248,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8405578": {
-    "updated_at": "2026-12-01T14:54:02-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Senior Software Engineer (TypeScript, Node) - SSC",
     "company": "elastic",
     "ats": "greenhouse",
@@ -449256,7 +449256,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8372378": {
-    "updated_at": "2026-12-01T14:54:01-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Senior Software Engineer (TypeScript, Node) - SSC",
     "company": "elastic",
     "ats": "greenhouse",
@@ -449280,7 +449280,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8382577": {
-    "updated_at": "2026-11-20T05:53:58-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Principal Solution Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -449288,7 +449288,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8382575": {
-    "updated_at": "2026-11-20T05:51:40-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Principal Solution Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -449304,7 +449304,7 @@
     "alerted": false
   },
   "greenhouse:okta:8242443": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Software Engineer - Advanced Threat Protection",
     "company": "okta",
     "ats": "greenhouse",
@@ -452680,7 +452680,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8393157": {
-    "updated_at": "2026-11-23T04:04:23-05:00",
+    "updated_at": "2026-12-05T00:08:00-05:00",
     "title": "Sales Development Representative UKI (English speaking)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -454456,7 +454456,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8382573": {
-    "updated_at": "2026-11-23T08:03:09-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Senior Partner Sales Manager - ASEAN (Growth Emerging Markets)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -454528,7 +454528,7 @@
     "alerted": false
   },
   "greenhouse:okta:8255907": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
     "company": "okta",
     "ats": "greenhouse",
@@ -455376,7 +455376,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414184": {
-    "updated_at": "2026-11-24T10:35:48-05:00",
+    "updated_at": "2026-12-05T00:08:02-05:00",
     "title": "Mid Market Account Executive - Southeast",
     "company": "elastic",
     "ats": "greenhouse",
@@ -455392,7 +455392,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414179": {
-    "updated_at": "2026-11-24T10:35:11-05:00",
+    "updated_at": "2026-12-05T00:08:02-05:00",
     "title": "Mid Market Account Executive (Expand) - Atlanta",
     "company": "elastic",
     "ats": "greenhouse",
@@ -455400,7 +455400,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414170": {
-    "updated_at": "2026-11-24T10:34:25-05:00",
+    "updated_at": "2026-12-05T00:08:02-05:00",
     "title": "Mid Market Account Executive - Rockies",
     "company": "elastic",
     "ats": "greenhouse",
@@ -455408,7 +455408,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414169": {
-    "updated_at": "2026-11-24T10:33:49-05:00",
+    "updated_at": "2026-12-05T00:08:02-05:00",
     "title": "Mid Market Account Executive - California",
     "company": "elastic",
     "ats": "greenhouse",
@@ -455416,7 +455416,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8381827": {
-    "updated_at": "2026-11-24T10:33:02-05:00",
+    "updated_at": "2026-12-05T00:07:59-05:00",
     "title": "Mid Market Account Executive - West",
     "company": "elastic",
     "ats": "greenhouse",
@@ -455824,7 +455824,7 @@
     "alerted": false
   },
   "greenhouse:samsara:8395112": {
-    "updated_at": "2026-12-04T13:05:22-05:00",
+    "updated_at": "2026-12-05T01:19:15-05:00",
     "title": "Core Account Executive - France",
     "company": "samsara",
     "ats": "greenhouse",
@@ -456224,7 +456224,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8079517": {
-    "updated_at": "2026-11-24T17:18:46-05:00",
+    "updated_at": "2026-12-05T00:07:16-05:00",
     "title": "Sr. Solutions Architect - Mid Market West (Presales)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -456248,7 +456248,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414777": {
-    "updated_at": "2026-11-24T17:15:31-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Sr. Solutions Architect, Enterprise West (Presales)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -456256,7 +456256,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414873": {
-    "updated_at": "2026-11-24T17:15:29-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Sr. Solutions Architect, Enterprise East (Presales)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -456440,7 +456440,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414808": {
-    "updated_at": "2026-11-30T08:14:27-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Manager, Salesforce Revenue Cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -456880,7 +456880,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8416373": {
-    "updated_at": "2026-11-25T02:47:57-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Sales Development Representative",
     "company": "elastic",
     "ats": "greenhouse",
@@ -457544,7 +457544,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8384555": {
-    "updated_at": "2026-11-25T12:52:00-05:00",
+    "updated_at": "2026-12-05T00:08:00-05:00",
     "title": "Sr. Strategic Account Marketing Manager (AI Natives)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -457632,7 +457632,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8414278": {
-    "updated_at": "2026-11-25T12:21:37-05:00",
+    "updated_at": "2026-12-05T00:08:02-05:00",
     "title": "Inside Channel Manager (German speaker)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -457640,7 +457640,7 @@
     "alerted": false
   },
   "greenhouse:klaviyo:8215593003": {
-    "updated_at": "2026-12-02T03:01:45-05:00",
+    "updated_at": "2026-12-05T04:17:37-05:00",
     "title": "Senior Software Engineer, Applied AI",
     "company": "klaviyo",
     "ats": "greenhouse",
@@ -457864,7 +457864,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8416659": {
-    "updated_at": "2026-11-25T11:09:11-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Senior Growth Marketing Manager (Paid Media) - Self Service Cloud",
     "company": "elastic",
     "ats": "greenhouse",
@@ -459752,7 +459752,7 @@
     "alerted": false
   },
   "greenhouse:okta:8147075": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -462808,7 +462808,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8412096": {
-    "updated_at": "2026-11-30T11:50:58-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Site Reliability Engineer - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -462872,7 +462872,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8411319": {
-    "updated_at": "2026-12-04T11:29:24-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Consulting Architect (Public Sector)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -463272,7 +463272,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8429139": {
-    "updated_at": "2026-12-04T14:31:53-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Senior Software Engineer - Node - Search Inference - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -463280,7 +463280,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8429134": {
-    "updated_at": "2026-12-04T14:31:51-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Senior Software Engineer - Node - Search Inference - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -463288,7 +463288,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8419304": {
-    "updated_at": "2026-12-04T14:31:49-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Senior Software Engineer - Node - Search Inference - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -463296,7 +463296,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8412110": {
-    "updated_at": "2026-12-04T14:31:47-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Senior Software Engineer - Node - Search Inference - Platform",
     "company": "elastic",
     "ats": "greenhouse",
@@ -466600,7 +466600,7 @@
     "alerted": false
   },
   "greenhouse:fastly:8431214": {
-    "updated_at": "2026-12-01T15:21:20-05:00",
+    "updated_at": "2026-12-05T04:16:35-05:00",
     "title": "Senior Program Manager, Network Infrastructure",
     "company": "fastly",
     "ats": "greenhouse",
@@ -467760,7 +467760,7 @@
     "alerted": false
   },
   "greenhouse:okta:8433250": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-05T04:02:04-05:00",
     "title": "APJ Senior Sales Strategy & Operations Manager",
     "company": "okta",
     "ats": "greenhouse",
@@ -467792,7 +467792,7 @@
     "alerted": false
   },
   "greenhouse:okta:8236496": {
-    "updated_at": "2026-12-04T11:41:55-05:00",
+    "updated_at": "2026-12-04T11:59:27-05:00",
     "title": "Staff Software Engineer",
     "company": "okta",
     "ats": "greenhouse",
@@ -469384,7 +469384,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8429707": {
-    "updated_at": "2026-12-02T13:38:21-05:00",
+    "updated_at": "2026-12-05T00:08:03-05:00",
     "title": "Area Vice President, SLED",
     "company": "elastic",
     "ats": "greenhouse",
@@ -469512,7 +469512,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8438487": {
-    "updated_at": "2026-12-02T13:00:31-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -469520,7 +469520,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8438486": {
-    "updated_at": "2026-12-02T13:00:28-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -469528,7 +469528,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8438485": {
-    "updated_at": "2026-12-02T13:00:24-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -469536,7 +469536,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8438482": {
-    "updated_at": "2026-12-02T13:00:21-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Principal Software Engineer (Java) - Security - Elasticsearch",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471328,7 +471328,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8441086": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471336,7 +471336,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8444006": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471344,7 +471344,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8444035": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471352,7 +471352,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8444036": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471360,7 +471360,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8444037": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471368,7 +471368,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8444041": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471384,7 +471384,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8444043": {
-    "updated_at": "2026-12-03T16:30:06-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Senior Engineering Manager - Platform Infrastructure",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471656,7 +471656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8436959": {
-    "updated_at": "2026-12-03T15:29:43-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Event Marketing Manager",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471816,7 +471816,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8439174": {
-    "updated_at": "2026-12-03T14:22:27-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Enterprise Account Executive (Calgary Alberta Canada)",
     "company": "elastic",
     "ats": "greenhouse",
@@ -471904,7 +471904,7 @@
     "alerted": false
   },
   "greenhouse:gusto:8301167": {
-    "updated_at": "2026-12-04T19:16:14-05:00",
+    "updated_at": "2026-12-05T04:03:43-05:00",
     "title": "Senior Recruiter, Design",
     "company": "gusto",
     "ats": "greenhouse",
@@ -472816,7 +472816,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8405523": {
-    "updated_at": "2026-12-03T08:56:18-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Senior Customer Architect",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473552,7 +473552,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8446448": {
-    "updated_at": "2026-12-04T08:42:51-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Senior Full Stack Engineer - Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473568,7 +473568,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8245848": {
-    "updated_at": "2026-12-04T08:42:21-05:00",
+    "updated_at": "2026-12-05T00:07:41-05:00",
     "title": "Senior Full Stack Engineer - Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473616,7 +473616,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8446124": {
-    "updated_at": "2026-12-04T06:20:32-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Full Stack Engineer II - Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473624,7 +473624,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8446123": {
-    "updated_at": "2026-12-04T06:20:29-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Full Stack Engineer II - Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473632,7 +473632,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8346198": {
-    "updated_at": "2026-12-04T06:20:27-05:00",
+    "updated_at": "2026-12-05T00:07:54-05:00",
     "title": "Full Stack Engineer II - Observability",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473648,7 +473648,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8446116": {
-    "updated_at": "2026-12-04T06:12:45-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Software Engineer II (Go) - Observability - Integrations",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473656,7 +473656,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8446115": {
-    "updated_at": "2026-12-04T06:11:47-05:00",
+    "updated_at": "2026-12-05T00:08:05-05:00",
     "title": "Software Engineer II (Go) - Observability - Integrations",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473672,7 +473672,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8412112": {
-    "updated_at": "2026-12-04T06:09:01-05:00",
+    "updated_at": "2026-12-05T00:08:01-05:00",
     "title": "Software Engineer II (Go) - Observability - Integrations",
     "company": "elastic",
     "ats": "greenhouse",
@@ -473712,7 +473712,7 @@
     "alerted": false
   },
   "greenhouse:elastic:8442528": {
-    "updated_at": "2026-12-04T05:12:27-05:00",
+    "updated_at": "2026-12-05T00:08:04-05:00",
     "title": "Consulting Architect - Security",
     "company": "elastic",
     "ats": "greenhouse",
@@ -475453,6 +475453,14 @@
     "company": "reddit",
     "ats": "greenhouse",
     "source_slug": "reddit",
+    "alerted": false
+  },
+  "greenhouse:spacex:8973441002": {
+    "updated_at": "2026-12-04T21:27:49-05:00",
+    "title": "Mechanical Engineer, Soft Goods Manufacturing",
+    "company": "spacex",
+    "ats": "greenhouse",
+    "source_slug": "spacex",
     "alerted": false
   }
 }
