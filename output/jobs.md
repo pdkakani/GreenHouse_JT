@@ -1,3 +1,257 @@
+## 📅 Run: 2026-12-05 04:07 UTC
+
+### Greenhouse
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-12-04T23:03:01-05:00 | ID: 8382746
+
+#### 🔄 Senior Sales Compensation Manager - Systems
+**Greenhouse** · databricks · Finance
+📍 Mountain View, California; San Francisco, California | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8922726002)
+🕐 Updated: 2026-12-04T21:37:36-05:00 | ID: 8922726002
+
+#### 🔄 Lifecycle Value Manager (Enterprise Customer Success/ Expansion), UK
+**Greenhouse** · purestorage · Sales
+📍 Remote, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8337663)
+🕐 Updated: 2026-12-04T20:55:18-05:00 | ID: 8337663
+
+#### 🔄 Staff Security Engineer, Incident Response
+**Greenhouse** · databricks · Security
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8841960002)
+🕐 Updated: 2026-12-04T20:51:24-05:00 | ID: 8841960002
+
+#### 🔄 Staff+ Software Engineer, Platform Safety
+**Greenhouse** · anthropic · Engineering & Design - Product
+📍 New York City, NY; San Francisco, CA; Seattle, WA | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5458794008)
+🕐 Updated: 2026-12-04T20:42:06-05:00 | ID: 5458794008
+
+#### 🔄 Sr. Buyer (Network Infrastructure)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8971797002?gh_jid=8971797002)
+🕐 Updated: 2026-12-04T20:25:31-05:00 | ID: 8971797002
+
+#### 🔄 Sourcing Specialist (Network Infrastructure)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Austin, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8952164002?gh_jid=8952164002)
+🕐 Updated: 2026-12-04T20:25:04-05:00 | ID: 8952164002
+
+#### 🔄 Sourcing Specialist (Network Infrastructure)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8949135002?gh_jid=8949135002)
+🕐 Updated: 2026-12-04T20:24:03-05:00 | ID: 8949135002
+
+#### 🔄 Buyer (Network Infrastructure)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Austin, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8971796002?gh_jid=8971796002)
+🕐 Updated: 2026-12-04T20:23:43-05:00 | ID: 8971796002
+
+#### 🔄 Network Security Engineer
+**Greenhouse** · spacex · Security Engineering
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8959589002?gh_jid=8959589002)
+🕐 Updated: 2026-12-04T20:23:37-05:00 | ID: 8959589002
+
+#### 🔄 Buyer (Network Infrastructure)
+**Greenhouse** · spacex · Supercompute and Operations
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8971793002?gh_jid=8971793002)
+🕐 Updated: 2026-12-04T20:23:12-05:00 | ID: 8971793002
+
+#### 🔄 Client Account Manager, Startups
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8329278)
+🕐 Updated: 2026-12-04T20:22:02-05:00 | ID: 8329278
+
+#### 🔄 Regional MSP Partner Manager, Nordics
+**Greenhouse** · purestorage · Sales
+📍 Remote, Sweden | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8370849)
+🕐 Updated: 2026-12-04T20:19:47-05:00 | ID: 8370849
+
+#### 🔄 APJ Manufacturing & Automotive Industry GTM Leader
+**Greenhouse** · databricks · Go To Market
+📍 Seoul, South Korea; Singapore; Tokyo, Japan | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8495065002)
+🕐 Updated: 2026-12-04T20:06:34-05:00 | ID: 8495065002
+
+#### 🔄 Lifecycle Value Manager, France
+**Greenhouse** · purestorage · Sales
+📍 Remote, France | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8338899)
+🕐 Updated: 2026-12-04T20:03:26-05:00 | ID: 8338899
+
+#### 🔄 Lifecycle Value Manager, Germany
+**Greenhouse** · purestorage · Sales
+📍 Remote, Germany | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8338915)
+🕐 Updated: 2026-12-04T20:02:58-05:00 | ID: 8338915
+
+#### 🔄 Partner Sales Manager, Beneficial Deployments
+**Greenhouse** · anthropic · Sales
+📍 San Francisco, CA | New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/anthropic/jobs/5494235008)
+🕐 Updated: 2026-12-04T19:57:58-05:00 | ID: 5494235008
+
+#### 🔄 Senior Client Partner, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8293700)
+🕐 Updated: 2026-12-04T19:54:29-05:00 | ID: 8293700
+
+#### 🔄 Senior Software Engineer, Fleet Response Efficiency & Optimization
+**Greenhouse** · waymo · CSI (7LV)
+📍 Mountain View, CA, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8211704)
+🕐 Updated: 2026-12-04T19:52:02-05:00 | ID: 8211704
+
+#### 🔄 Sales Development Representative
+**Greenhouse** · datadog · Sales Development
+📍 Bangalore, India | 🔗 [Apply Here](https://careers.datadoghq.com/detail/7531575/?gh_jid=7531575)
+🕐 Updated: 2026-12-04T19:47:28-05:00 | ID: 7531575
+
+#### 🔄 Senior Backend Engineer, Security
+**Greenhouse** · waymo · CSI (7LV)
+📍 Mountain View, CA, USA; San Francisco, CA, USA | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=7347335)
+🕐 Updated: 2026-12-04T19:41:51-05:00 | ID: 7347335
+
+#### 🔄 Staff Hardware Systems Engineer
+**Greenhouse** · purestorage · Engineering
+📍 Santa Clara, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/purestorage/jobs/8212246)
+🕐 Updated: 2026-12-04T19:28:26-05:00 | ID: 8212246
+
+#### 🔄 Federal Account Executive, FSI
+**Greenhouse** · okta · Public Sector-325
+📍 Washington, DC | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8289819?gh_jid=8289819)
+🕐 Updated: 2026-12-04T19:17:02-05:00 | ID: 8289819
+
+#### 🔄 Staff Product Security Engineer, PSIRT
+**Greenhouse** · okta · Sec - Product Security
+📍 Dublin | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8087739?gh_jid=8087739)
+🕐 Updated: 2026-12-04T19:16:55-05:00 | ID: 8087739
+
+#### 🔄 Senior Recruiter, Design
+**Greenhouse** · gusto · People
+📍 San Francisco, CA - Hybrid | 🔗 [Apply Here](https://job-boards.greenhouse.io/gusto/jobs/8301167)
+🕐 Updated: 2026-12-04T19:16:14-05:00 | ID: 8301167
+
+#### 🔄 Senior Product Marketing Manager (Logs)
+**Greenhouse** · newrelic · Product Marketing
+📍 New York City, New York, USA | 🔗 [Apply Here](https://job-boards.greenhouse.io/newrelic/jobs/5429208008)
+🕐 Updated: 2026-12-04T19:16:01-05:00 | ID: 5429208008
+
+#### 🔄 Staff Technical Program Manager, Inference
+**Greenhouse** · coreweave · Technology
+📍 Livingston, NJ / New York City, NY / Sunnyvale, CA / Bellevue, WA | 🔗 [Apply Here](https://coreweave.com/careers/job?4727743006&board=coreweave&gh_jid=4727743006)
+🕐 Updated: 2026-12-04T19:12:14-05:00 | ID: 4727743006
+
+#### 🔄 Senior Software Engineer II
+**Greenhouse** · samsara · STCE & Maintenance
+📍 Remote - US | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8186910?gh_jid=8186910)
+🕐 Updated: 2026-12-04T19:05:03-05:00 | ID: 8186910
+
+#### 🔄 Senior Software Engineer II
+**Greenhouse** · samsara · STCE & Maintenance
+📍 Remote - Canada | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8231949?gh_jid=8231949)
+🕐 Updated: 2026-12-04T19:05:03-05:00 | ID: 8231949
+
+#### 🔄 Principal Product Marketing Manager - Public Sector
+**Greenhouse** · samsara · Product Marketing
+📍 Remote - DC | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8148044?gh_jid=8148044)
+🕐 Updated: 2026-12-04T19:05:02-05:00 | ID: 8148044
+
+#### 🔄 Operational Incentive Manager
+**Greenhouse** · adyen · Commercial Operations
+📍 San Francisco | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8372789)
+🕐 Updated: 2026-12-04T19:03:04-05:00 | ID: 8372789
+
+#### 🔄 Senior GTM Operations Manager
+**Greenhouse** · adyen · Commercial Operations
+📍 San Francisco | 🔗 [Apply Here](https://job-boards.greenhouse.io/adyen/jobs/8311024)
+🕐 Updated: 2026-12-04T19:03:01-05:00 | ID: 8311024
+
+#### 🔄 Senior Security Engineer, Threat Intelligence (Cyber - Actor Analysis)
+**Greenhouse** · coreweave · Technology
+📍 Sunnyvale, CA / Bellevue, WA / New York, NY / Washington, DC / Livingston, NJ / US - Remote | 🔗 [Apply Here](https://coreweave.com/careers/job?4730010006&board=coreweave&gh_jid=4730010006)
+🕐 Updated: 2026-12-04T19:02:14-05:00 | ID: 4730010006
+
+#### 🔄 Technology Partner Development Director
+**Greenhouse** · braze · Partnerships
+📍 São Paulo | 🔗 [Apply Here](https://job-boards.greenhouse.io/braze/jobs/8411811)
+🕐 Updated: 2026-12-04T19:01:33-05:00 | ID: 8411811
+
+#### 🔄 Staff Client Platform Engineer
+**Greenhouse** · okta · BT Engineering Services
+📍 San Francisco, California | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8332521?gh_jid=8332521)
+🕐 Updated: 2026-12-04T19:00:50-05:00 | ID: 8332521
+
+#### 🔄 Partner Account Manager - Washington, DC
+**Greenhouse** · humaninterest · Sales
+📍 Washington, DC Remote | 🔗 [Apply Here](https://job-boards.greenhouse.io/humaninterest/jobs/8165309)
+🕐 Updated: 2026-12-04T18:44:35-05:00 | ID: 8165309
+
+#### 🔄 Software Engineer, Upstart Bank
+**Greenhouse** · upstart · Engineering Department
+📍 United States | Remote | 🔗 [Apply Here](https://careers.upstart.com/jobs?gh_jid=8060056)
+🕐 Updated: 2026-12-04T18:44:03-05:00 | ID: 8060056
+
+#### 🔄 Sr. Strategy & Operations Program Lead, Accenture Business Group
+**Greenhouse** · databricks · Business Development
+📍 United States | 🔗 [Apply Here](https://databricks.com/company/careers/open-positions/job?gh_jid=8439170002)
+🕐 Updated: 2026-12-04T18:36:58-05:00 | ID: 8439170002
+
+#### 🔄 Developer Software Engineer, P2
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8266975)
+🕐 Updated: 2026-12-04T18:31:32-05:00 | ID: 8266975
+
+#### 🔄 Senior Staff Data Scientist
+**Greenhouse** · ripple · Engineering
+📍 New York, NY, United States | 🔗 [Apply Here](https://ripple.com/careers/all-jobs/job/8430397?gh_jid=8430397)
+🕐 Updated: 2026-12-04T18:30:51-05:00 | ID: 8430397
+
+#### 🔄 Staff Software Engineer, Backend
+**Greenhouse** · twilio · Engineering
+📍 Remote - US | 🔗 [Apply Here](https://job-boards.greenhouse.io/twilio/jobs/8447760)
+🕐 Updated: 2026-12-04T18:30:13-05:00 | ID: 8447760
+
+#### 🔄 Senior Client Account Executive (B2C Services)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8171546)
+🕐 Updated: 2026-12-04T18:25:59-05:00 | ID: 8171546
+
+#### 🔄 Food Services Specialist - Temporary (Cape Canaveral)
+**Greenhouse** · spacex · Food Services - Cape
+📍 Cape Canaveral, FL | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8802237002?gh_jid=8802237002)
+🕐 Updated: 2026-12-04T18:22:02-05:00 | ID: 8802237002
+
+#### 🔄 Market Operations Lead- Spain
+**Greenhouse** · waymo · RHO - Market Mgmt (GWE)
+📍 Madrid, Spain | 🔗 [Apply Here](https://careers.withwaymo.com/jobs?gh_jid=8327904)
+🕐 Updated: 2026-12-04T18:12:14-05:00 | ID: 8327904
+
+#### 🔄 Senior Data Scientist, Safety
+**Greenhouse** · reddit · Safety - Tech & Ops
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8110339)
+🕐 Updated: 2026-12-04T18:04:05-05:00 | ID: 8110339
+
+#### 🔄 Senior Staff Data Scientist - Community Engagement (Inference)
+**Greenhouse** · airbnb · Data Science
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8407159?gh_jid=8407159)
+🕐 Updated: 2026-12-04T18:02:54-05:00 | ID: 8407159
+
+#### 🔄 Solutions Engineer, Okta
+**Greenhouse** · okta · SE Leadership & Shared Services
+📍 Bengaluru, India | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8168822?gh_jid=8168822)
+🕐 Updated: 2026-12-04T11:59:27-05:00 | ID: 8168822
+
+#### 🔄 Strategic Account Executive
+**Greenhouse** · okta · Strategic Accounts
+📍 Texas | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8054427?gh_jid=8054427)
+🕐 Updated: 2026-12-04T11:59:27-05:00 | ID: 8054427
+
+## ATS Summary
+- **Greenhouse**: 0 new, 16212 fetched, 48 updated, 33 cap-skipped, 0 alerts
+- **Lever**: 0 new, 32 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 72 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 16316 fetched, 48 updated, 33 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-12-04 22:58 UTC
 
 ### Greenhouse
