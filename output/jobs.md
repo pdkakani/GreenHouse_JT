@@ -1,3 +1,57 @@
+## 📅 Run: 2026-12-06 10:53 UTC
+
+### Greenhouse
+
+#### 🔄 Product Manager, LATAM (São Paulo, Brazil)
+**Greenhouse** · airbnb · Product Managers
+📍 São Paulo, Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8304183?gh_jid=8304183)
+🕐 Updated: 2026-12-06T04:36:54-05:00 | ID: 8304183
+
+#### 🔄 Product Manager, LATAM (Miami or San Francisco)
+**Greenhouse** · airbnb · Product Managers
+📍 Miami, San Francisco | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303047?gh_jid=8303047)
+🕐 Updated: 2026-12-06T04:36:38-05:00 | ID: 8303047
+
+#### 🔄 Product Manager, LATAM  (Mexico City, Mexico)
+**Greenhouse** · airbnb · Product Managers
+📍 Mexico City, Mexico | 🔗 [Apply Here](https://careers.airbnb.com/positions/8304162?gh_jid=8304162)
+🕐 Updated: 2026-12-06T04:36:14-05:00 | ID: 8304162
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-12-06T04:33:52-05:00 | ID: 8382746
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-12-06T04:17:35-05:00 | ID: 8395112
+
+#### 🔄 Investor Relations, Senior Manager
+**Greenhouse** · robinhood · Investor Relations and Financial Planning
+📍 Menlo Park, CA | 🔗 [Apply Here](https://boards.greenhouse.io/robinhood/jobs/8447883?t=gh_src=&gh_jid=8447883)
+🕐 Updated: 2026-12-06T03:03:01-05:00 | ID: 8447883
+
+#### 🔄 Principal Software Engineer I - CI/CD - Platform Engineering Productivity
+**Greenhouse** · elastic · Engineering Productivity
+📍 United States | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8240105&gh_jid=8240105)
+🕐 Updated: 2026-12-05T22:53:04-05:00 | ID: 8240105
+
+#### 🔄 Senior Platform Engineer - Developer Productivity
+**Greenhouse** · elastic · Engineering Productivity
+📍 United States | 🔗 [Apply Here](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060)
+🕐 Updated: 2026-12-05T22:02:12-05:00 | ID: 8412060
+
+## ATS Summary
+- **Greenhouse**: 0 new, 16199 fetched, 8 updated, 0 cap-skipped, 0 alerts
+- **Lever**: 0 new, 32 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 72 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 16303 fetched, 8 updated, 0 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-12-06 02:30 UTC
 
 ### Greenhouse
