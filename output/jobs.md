@@ -1,3 +1,127 @@
+## 📅 Run: 2026-12-06 18:59 UTC
+
+### Greenhouse
+
+#### 🔄 Software Engineer, New Grad
+**Greenhouse** · stripe · 5112 General University
+📍 Bangalore | 🔗 [Apply Here](https://stripe.com/jobs/search?gh_jid=8130876)
+🕐 Updated: 2026-12-06T13:56:36-05:00 | ID: 8130876
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-12-06T13:47:02-05:00 | ID: 8395112
+
+#### 🔄 Research Scientist - RL Training
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6009496004)
+🕐 Updated: 2026-12-06T13:39:57-05:00 | ID: 6009496004
+
+#### 🔄 Research Scientist, Open Benchmarks Red Team
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6260926004)
+🕐 Updated: 2026-12-06T13:39:30-05:00 | ID: 6260926004
+
+#### 🔄 Research Scientist - Human-AI Systems
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6208895004)
+🕐 Updated: 2026-12-06T13:38:22-05:00 | ID: 6208895004
+
+#### 🔄 Research Scientist - Frontier Benchmarks
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6009489004)
+🕐 Updated: 2026-12-06T13:38:02-05:00 | ID: 6009489004
+
+#### 🔄 Security Operations Engineer
+**Greenhouse** · samsara · IT Security
+📍 London, England, United Kingdom; Remote - London; Remote - UK | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8355097?gh_jid=8355097)
+🕐 Updated: 2026-12-06T13:00:00-05:00 | ID: 8355097
+
+#### 🔄 Partner Account Manager - Colorado
+**Greenhouse** · humaninterest · Sales
+📍 Denver, Colorado | 🔗 [Apply Here](https://job-boards.greenhouse.io/humaninterest/jobs/8396288)
+🕐 Updated: 2026-12-06T12:17:25-05:00 | ID: 8396288
+
+#### 🔄 Partner Account Manager, Eastern Pennsylvania
+**Greenhouse** · humaninterest · Sales
+📍 Harrisburg, Pennsylvania | 🔗 [Apply Here](https://job-boards.greenhouse.io/humaninterest/jobs/8400086)
+🕐 Updated: 2026-12-06T12:13:09-05:00 | ID: 8400086
+
+#### 🔄 Partner Account Manager - Washington, DC
+**Greenhouse** · humaninterest · Sales
+📍 Washington, DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/humaninterest/jobs/8165309)
+🕐 Updated: 2026-12-06T12:12:47-05:00 | ID: 8165309
+
+#### 🔄 Partner Account Manager - Virginia Beach
+**Greenhouse** · humaninterest · Sales
+📍 Virginia Beach, VA | 🔗 [Apply Here](https://job-boards.greenhouse.io/humaninterest/jobs/8439391)
+🕐 Updated: 2026-12-06T12:08:08-05:00 | ID: 8439391
+
+#### 🔄 Select Major Account Executive, UK&I
+**Greenhouse** · samsara · EU Sales
+📍 Remote - UK | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8359153?gh_jid=8359153)
+🕐 Updated: 2026-12-06T11:15:00-05:00 | ID: 8359153
+
+#### 🔄 Senior Partner Account Manager
+**Greenhouse** · samsara · Partner Sales
+📍 London, England, United Kingdom | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8359154?gh_jid=8359154)
+🕐 Updated: 2026-12-06T11:15:00-05:00 | ID: 8359154
+
+#### 🔄 Associate Deployment Engineer - Galaxy Graduate Program
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7627681003?gh_jid=7627681003)
+🕐 Updated: 2026-12-06T11:05:00-05:00 | ID: 7627681003
+
+#### 🔄 Associate Technology Consultant - Galaxy Graduate Program
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8202446003?gh_jid=8202446003)
+🕐 Updated: 2026-12-06T11:04:20-05:00 | ID: 8202446003
+
+#### 🔄 Sales Manager, Mid Market UKI
+**Greenhouse** · samsara · EU Sales
+📍 London, England, United Kingdom | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8359088?gh_jid=8359088)
+🕐 Updated: 2026-12-06T11:00:00-05:00 | ID: 8359088
+
+#### 🔄 Enterprise Core Account Executive, UK
+**Greenhouse** · samsara · EU Sales
+📍 London - UK2; London, England, United Kingdom | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8359070?gh_jid=8359070)
+🕐 Updated: 2026-12-06T10:45:00-05:00 | ID: 8359070
+
+#### 🔄 Installation Manager
+**Greenhouse** · samsara · Customer Success
+📍 Remote - UK | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8359087?gh_jid=8359087)
+🕐 Updated: 2026-12-06T10:45:00-05:00 | ID: 8359087
+
+#### 🔄 Business Development Representative (Cantonese Speaking)
+**Greenhouse** · cloudflare · BDR
+📍 Hybrid | 🔗 [Apply Here](https://boards.greenhouse.io/cloudflare/jobs/8143252?gh_jid=8143252)
+🕐 Updated: 2026-12-06T09:03:12-05:00 | ID: 8143252
+
+#### 🔄 Customer Success Manager - French Speaker
+**Greenhouse** · samsara · Customer Success
+📍 Remote - Canada | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8358712?gh_jid=8358712)
+🕐 Updated: 2026-12-06T08:15:00-05:00 | ID: 8358712
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-12-06T07:46:55-05:00 | ID: 8382746
+
+#### 🔄 Software Developer, Payobrain
+**Greenhouse** · payoneer · Core AI
+📍 Herzliya, Tel Aviv District, Israel | 🔗 [Apply Here](https://www.payoneer.com/careers/position/8392388/?gh_jid=8392388)
+🕐 Updated: 2026-12-06T07:06:11-05:00 | ID: 8392388
+
+## ATS Summary
+- **Greenhouse**: 0 new, 16203 fetched, 22 updated, 2 cap-skipped, 0 alerts
+- **Lever**: 0 new, 32 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 72 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 16307 fetched, 22 updated, 2 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-12-06 10:53 UTC
 
 ### Greenhouse
