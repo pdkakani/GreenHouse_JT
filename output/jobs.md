@@ -1,3 +1,1382 @@
+## 📅 Run: 2026-12-06 02:30 UTC
+
+### Greenhouse
+
+#### 🔄 Account Executive (Hotels)
+**Greenhouse** · airbnb · Geos
+📍 Barcelona, Spain | 🔗 [Apply Here](https://careers.airbnb.com/positions/8365363?gh_jid=8365363)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8365363
+
+#### 🔄 AirCover Specialist, Claims Experience
+**Greenhouse** · airbnb · CS
+📍 Japan | 🔗 [Apply Here](https://careers.airbnb.com/positions/8345532?gh_jid=8345532)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8345532
+
+#### 🔄 Associate Legal Counsel, Japan
+**Greenhouse** · airbnb · Legal
+📍 Tokyo, Japan | 🔗 [Apply Here](https://careers.airbnb.com/positions/7789554?gh_jid=7789554)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7789554
+
+#### 🔄 Brand Marketing Intern, France
+**Greenhouse** · airbnb · Intern
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8376045?gh_jid=8376045)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8376045
+
+#### 🔄 Business Operations and Growth Lead, Asia
+**Greenhouse** · airbnb · Business Operations
+📍 Singapore | 🔗 [Apply Here](https://careers.airbnb.com/positions/8242459?gh_jid=8242459)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8242459
+
+#### 🔄 Business Operations and Growth Lead - DACH & CEE
+**Greenhouse** · airbnb · Business Operations
+📍 Berlin, Germany | 🔗 [Apply Here](https://careers.airbnb.com/positions/8357059?gh_jid=8357059)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8357059
+
+#### 🔄 Campaign Manager, Mexico
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 Mexico City, Mexico | 🔗 [Apply Here](https://careers.airbnb.com/positions/8336590?gh_jid=8336590)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8336590
+
+#### 🔄 Category Lead, Airbnb Services
+**Greenhouse** · airbnb · Geos
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8381807?gh_jid=8381807)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8381807
+
+#### 🔄 Communications Intern, France
+**Greenhouse** · airbnb · Intern
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8376005?gh_jid=8376005)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8376005
+
+#### 🔄 Communications Manager, Trust
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8385577?gh_jid=8385577)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8385577
+
+#### 🔄 Connectivity Partner Manager
+**Greenhouse** · airbnb · Geos
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8316843?gh_jid=8316843)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8316843
+
+#### 🔄 Counsel, Corporate
+**Greenhouse** · airbnb · Legal
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8275370?gh_jid=8275370)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8275370
+
+#### 🔄 Creative Director Copy, Social
+**Greenhouse** · airbnb · Marketing & Creative
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8394407?gh_jid=8394407)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8394407
+
+#### 🔄 Creative Lead, Design
+**Greenhouse** · airbnb · Marketing & Creative
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8360678?gh_jid=8360678)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8360678
+
+#### 🔄 Creative Production Lead
+**Greenhouse** · airbnb · Marketing & Creative
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8367920?gh_jid=8367920)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8367920
+
+#### 🔄 Emergency Response Manager, APAC
+**Greenhouse** · airbnb · Business Operations
+📍 Gurugram, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8327789?gh_jid=8327789)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8327789
+
+#### 🔄 Engineering Manager, External Search & AI Optimization
+**Greenhouse** · airbnb · Engineering
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8394382?gh_jid=8394382)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8394382
+
+#### 🔄 Engineering Manager, Guest & Host
+**Greenhouse** · airbnb · Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/7532824?gh_jid=7532824)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7532824
+
+#### 🔄 Engineering Manager, Guest & Host (Host Listings & Quality)
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8238604?gh_jid=8238604)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8238604
+
+#### 🔄 Engineering Manager, Machine Learning
+**Greenhouse** · airbnb · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8393726?gh_jid=8393726)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8393726
+
+#### 🔄 Engineering Manager, Marketing Technology
+**Greenhouse** · airbnb · Engineering
+📍 United States - Remote | 🔗 [Apply Here](https://careers.airbnb.com/positions/8374941?gh_jid=8374941)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8374941
+
+#### 🔄 Engineering Manager, Payments
+**Greenhouse** · airbnb · Engineering
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8259504?gh_jid=8259504)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8259504
+
+#### 🔄 Engineering Manager, Streaming Infrastructure
+**Greenhouse** · airbnb · Engineering
+📍 USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8330153?gh_jid=8330153)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8330153
+
+#### 🔄 Gestionnaire, Soutien Premium
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/7862110?gh_jid=7862110)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7862110
+
+#### 🔄 Global Initiatives Curator
+**Greenhouse** · airbnb · Design
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8243975?gh_jid=8243975)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8243975
+
+#### 🔄 Hotels Country Lead
+**Greenhouse** · airbnb · Geos
+📍 Milan, Italy | 🔗 [Apply Here](https://careers.airbnb.com/positions/8444243?gh_jid=8444243)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8444243
+
+#### 🔄 Hotels Country Lead
+**Greenhouse** · airbnb · Geos
+📍 Barcelona, Madrid | 🔗 [Apply Here](https://careers.airbnb.com/positions/8444340?gh_jid=8444340)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8444340
+
+#### 🔄 Lead, AML Risk Assessment & Product Governance
+**Greenhouse** · airbnb · Business Operations
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8434756?gh_jid=8434756)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8434756
+
+#### 🔄 Lead Counsel, Litigation
+**Greenhouse** · airbnb · Legal
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8406316?gh_jid=8406316)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8406316
+
+#### 🔄 Lead Platform Manager, Tech Foundations
+**Greenhouse** · airbnb · Product Managers
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8211765?gh_jid=8211765)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8211765
+
+#### 🔄 Lead Program Manager, Design
+**Greenhouse** · airbnb · Design
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8355483?gh_jid=8355483)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8355483
+
+#### 🔄 Lead, Quality, Elevated Support
+**Greenhouse** · airbnb · CS
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8383913?gh_jid=8383913)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8383913
+
+#### 🔄 Legal Intern, General Counsel
+**Greenhouse** · airbnb · Intern
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8431597?gh_jid=8431597)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8431597
+
+#### 🔄 Legal Intern, Privacy
+**Greenhouse** · airbnb · Intern
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8431495?gh_jid=8431495)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8431495
+
+#### 🔄 Legal Intern, Tax
+**Greenhouse** · airbnb · Intern
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8360382?gh_jid=8360382)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8360382
+
+#### 🔄 Machine Learning Engineer, Assistance Engineering
+**Greenhouse** · airbnb · Engineering
+📍 Remote-USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/7826337?gh_jid=7826337)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7826337
+
+#### 🔄 Machine Learning Engineer, Assistance Engineering
+**Greenhouse** · airbnb · Engineering
+📍 China | 🔗 [Apply Here](https://careers.airbnb.com/positions/7716341?gh_jid=7716341)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7716341
+
+#### 🔄 Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)
+**Greenhouse** · airbnb · Data Science
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8393942?gh_jid=8393942)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8393942
+
+#### 🔄 Manager, Engineering, Dev AI
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8316130?gh_jid=8316130)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8316130
+
+#### 🔄 Manager, Homes Supply, Thailand & Vietnam
+**Greenhouse** · airbnb · Geos
+📍 Bangkok, Thailand | 🔗 [Apply Here](https://careers.airbnb.com/positions/8299396?gh_jid=8299396)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8299396
+
+#### 🔄 Manager, Key Accounts - Hotels
+**Greenhouse** · airbnb · Geos
+📍 Berlin, Germany | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303970?gh_jid=8303970)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303970
+
+#### 🔄 Manager, Key Accounts - Hotels
+**Greenhouse** · airbnb · Geos
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303917?gh_jid=8303917)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303917
+
+#### 🔄 Manager, Key Accounts - Hotels
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303963?gh_jid=8303963)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303963
+
+#### 🔄 Manager, Key Accounts - Hotels
+**Greenhouse** · airbnb · Geos
+📍 Barcelona, Spain | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303966?gh_jid=8303966)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303966
+
+#### 🔄 Manager, Key Accounts - Hotels
+**Greenhouse** · airbnb · Geos
+📍 Milan, Italy | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303967?gh_jid=8303967)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303967
+
+#### 🔄 Manager, Key Accounts - Hotels
+**Greenhouse** · airbnb · Geos
+📍 Dublin, Ireland | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303971?gh_jid=8303971)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303971
+
+#### 🔄 Manager, Premium Support
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/7862109?gh_jid=7862109)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7862109
+
+#### 🔄 Manager, Quality ROW
+**Greenhouse** · airbnb · CS
+📍 Ireland | 🔗 [Apply Here](https://careers.airbnb.com/positions/8378197?gh_jid=8378197)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8378197
+
+#### 🔄 Manager - Supply Operations, Gurugram
+**Greenhouse** · airbnb · Business Operations
+📍 Gurgaon, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8418573?gh_jid=8418573)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8418573
+
+#### 🔄 Market Associate
+**Greenhouse** · airbnb · Geos
+📍 Barcelona, Spain | 🔗 [Apply Here](https://careers.airbnb.com/positions/8300839?gh_jid=8300839)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8300839
+
+#### 🔄 Market Associate
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8306218?gh_jid=8306218)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8306218
+
+#### 🔄 Market Coordinator (12 Month Fixed-Term Contract)
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303135?gh_jid=8303135)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303135
+
+#### 🔄 Marketing & CRM Intern, Experiences
+**Greenhouse** · airbnb · Intern
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8376124?gh_jid=8376124)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8376124
+
+#### 🔄 Market Manager
+**Greenhouse** · airbnb · Geos
+📍 South Carolina, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8260010?gh_jid=8260010)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8260010
+
+#### 🔄 Market Manager
+**Greenhouse** · airbnb · Geos
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8336893?gh_jid=8336893)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8336893
+
+#### 🔄 Market Manager
+**Greenhouse** · airbnb · Geos
+📍 Missouri, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8260061?gh_jid=8260061)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8260061
+
+#### 🔄 Market Manager
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303198?gh_jid=8303198)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303198
+
+#### 🔄 Market Manager, DACH (Hotels)
+**Greenhouse** · airbnb · Geos
+📍 Berlin, Germany | 🔗 [Apply Here](https://careers.airbnb.com/positions/8272848?gh_jid=8272848)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8272848
+
+#### 🔄 Market Manager, France (Hotels)
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8272909?gh_jid=8272909)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8272909
+
+#### 🔄 Market Manager, Hotels
+**Greenhouse** · airbnb · Sales & Partnerships
+📍 Singapore | 🔗 [Apply Here](https://careers.airbnb.com/positions/8351513?gh_jid=8351513)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8351513
+
+#### 🔄 Market Manager, Italy (Hotels)
+**Greenhouse** · airbnb · Geos
+📍 Milan, Italy | 🔗 [Apply Here](https://careers.airbnb.com/positions/8272929?gh_jid=8272929)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8272929
+
+#### 🔄 Market Manager, Spain (Hotels)
+**Greenhouse** · airbnb · Geos
+📍 Barcelona, Madrid | 🔗 [Apply Here](https://careers.airbnb.com/positions/8272923?gh_jid=8272923)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8272923
+
+#### 🔄 Market Manager, Spain & Portugal
+**Greenhouse** · airbnb · Geos
+📍 Barcelona, Spain | 🔗 [Apply Here](https://careers.airbnb.com/positions/8350117?gh_jid=8350117)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8350117
+
+#### 🔄 Market Manager, UK (Hotels)
+**Greenhouse** · airbnb · Geos
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8271903?gh_jid=8271903)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8271903
+
+#### 🔄 Operations Engineer, BizTech
+**Greenhouse** · airbnb · Engineering
+📍 Remote- USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8074955?gh_jid=8074955)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8074955
+
+#### 🔄 Partenaire principal de planification, Contenu
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/8334731?gh_jid=8334731)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8334731
+
+#### 🔄 Partnerships Enablement Intern
+**Greenhouse** · airbnb · Intern
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8406333?gh_jid=8406333)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8406333
+
+#### 🔄 Policy Lead, California
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 California, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8412322?gh_jid=8412322)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8412322
+
+#### 🔄 Policy Manager, Consults and Escalations
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 Singapore | 🔗 [Apply Here](https://careers.airbnb.com/positions/8236127?gh_jid=8236127)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8236127
+
+#### 🔄 Principal Machine Learning Engineer- LLM Fine-tuning and Optimization
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/7955579?gh_jid=7955579)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7955579
+
+#### 🔄 Principal, Strategic Finance & Analytics
+**Greenhouse** · airbnb · Finance
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8329612?gh_jid=8329612)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8329612
+
+#### 🔄 Principal, Strategic Finance & Analytics, Incubations
+**Greenhouse** · airbnb · Finance
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8259920?gh_jid=8259920)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8259920
+
+#### 🔄 Principal, Strategic Finance & Analytics, Technology
+**Greenhouse** · airbnb · Finance
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8275416?gh_jid=8275416)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8275416
+
+#### 🔄 Product Manager, AI Trip Planning
+**Greenhouse** · airbnb · Product Managers
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8231431?gh_jid=8231431)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8231431
+
+#### 🔄 Product Manager, API Platform
+**Greenhouse** · airbnb · Product Managers
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8262207?gh_jid=8262207)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8262207
+
+#### 🔄 Product Manager, LATAM  (Mexico City, Mexico)
+**Greenhouse** · airbnb · Product Managers
+📍 Mexico City, Mexico | 🔗 [Apply Here](https://careers.airbnb.com/positions/8304162?gh_jid=8304162)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8304162
+
+#### 🔄 Product Manager, LATAM (Miami or San Francisco)
+**Greenhouse** · airbnb · Product Managers
+📍 Miami, San Francisco | 🔗 [Apply Here](https://careers.airbnb.com/positions/8303047?gh_jid=8303047)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8303047
+
+#### 🔄 Product Manager, LATAM (São Paulo, Brazil)
+**Greenhouse** · airbnb · Product Managers
+📍 São Paulo, Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8304183?gh_jid=8304183)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8304183
+
+#### 🔄 Program Manager, North America Policy
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8393253?gh_jid=8393253)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8393253
+
+#### 🔄 Programs and Business Operations Lead
+**Greenhouse** · airbnb · PMO
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8431335?gh_jid=8431335)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8431335
+
+#### 🔄 Programs and Business Operations Lead
+**Greenhouse** · airbnb · PMO
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8431393?gh_jid=8431393)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8431393
+
+#### 🔄 Quality Assurance & Standards Manager
+**Greenhouse** · airbnb · Trust Ops
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8259224?gh_jid=8259224)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8259224
+
+#### 🔄 Recruiter, Commercial (12-Month Contract)
+**Greenhouse** · airbnb · Recruiting
+📍 Sydney, Australia | 🔗 [Apply Here](https://careers.airbnb.com/positions/8377478?gh_jid=8377478)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8377478
+
+#### 🔄 Recruiter, Commercial (12-Month Contract)
+**Greenhouse** · airbnb · Recruiting
+📍 Tokyo, Japan | 🔗 [Apply Here](https://careers.airbnb.com/positions/8377745?gh_jid=8377745)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8377745
+
+#### 🔄 Regulatory Strategy and Operations Lead, Cities
+**Greenhouse** · airbnb · Business Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8358646?gh_jid=8358646)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8358646
+
+#### 🔄 Regulatory Strategy and Operations Lead, Cities
+**Greenhouse** · airbnb · Business Operations
+📍 Dublin, Ireland | 🔗 [Apply Here](https://careers.airbnb.com/positions/8358671?gh_jid=8358671)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8358671
+
+#### 🔄 Sales Development Intern, Services, France
+**Greenhouse** · airbnb · Intern
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8372325?gh_jid=8372325)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8372325
+
+#### 🔄 Sales Development Intern, Services, Italy
+**Greenhouse** · airbnb · Intern
+📍 Milan, Italy | 🔗 [Apply Here](https://careers.airbnb.com/positions/8372095?gh_jid=8372095)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8372095
+
+#### 🔄 Senior Account Executive, Hotels
+**Greenhouse** · airbnb · Geos
+📍 Tokyo, Japan | 🔗 [Apply Here](https://careers.airbnb.com/positions/8349065?gh_jid=8349065)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8349065
+
+#### 🔄 Senior Account Executive, Hotels - France & Netherlands (12M FTC)
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8367963?gh_jid=8367963)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8367963
+
+#### 🔄 Senior AI Enablement Lead
+**Greenhouse** · airbnb · Business Operations
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8401203?gh_jid=8401203)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8401203
+
+#### 🔄 Senior Communications Lead - Spain & Portugal
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 Spain, Barcelona | 🔗 [Apply Here](https://careers.airbnb.com/positions/8442350?gh_jid=8442350)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8442350
+
+#### 🔄 Senior Communications Manager, Korea
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 Seoul, South Korea | 🔗 [Apply Here](https://careers.airbnb.com/positions/8364499?gh_jid=8364499)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8364499
+
+#### 🔄 Senior Communications Manager, Spanish-Speaking South America
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 São Paulo, Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8287849?gh_jid=8287849)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8287849
+
+#### 🔄 Senior Compliance Lead - Cities, EMEA
+**Greenhouse** · airbnb · Business Operations
+📍 Dublin, Ireland | 🔗 [Apply Here](https://careers.airbnb.com/positions/8318152?gh_jid=8318152)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8318152
+
+#### 🔄 Senior Compliance Lead - Cities, EMEA
+**Greenhouse** · airbnb · Business Operations
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8318103?gh_jid=8318103)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8318103
+
+#### 🔄 Senior Compliance Lead - Cities, EMEA
+**Greenhouse** · airbnb · Business Operations
+📍 Brussels | 🔗 [Apply Here](https://careers.airbnb.com/positions/8318155?gh_jid=8318155)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8318155
+
+#### 🔄 Senior Connectivity Partner Manager
+**Greenhouse** · airbnb · Geos
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8383877?gh_jid=8383877)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8383877
+
+#### 🔄 Senior Counsel, Product Privacy
+**Greenhouse** · airbnb · Legal
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8311558?gh_jid=8311558)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8311558
+
+#### 🔄 Senior Data Scientist, Guest & Host
+**Greenhouse** · airbnb · Data Science
+📍 Remote | 🔗 [Apply Here](https://careers.airbnb.com/positions/7662244?gh_jid=7662244)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7662244
+
+#### 🔄 Senior Data Scientist, People Analytics & Research
+**Greenhouse** · airbnb · Data Science
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8301515?gh_jid=8301515)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8301515
+
+#### 🔄 Senior Enablement Manager - API
+**Greenhouse** · airbnb · Geos
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8325761?gh_jid=8325761)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8325761
+
+#### 🔄 Senior Engineering Manager, Media Foundation
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/7968034?gh_jid=7968034)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7968034
+
+#### 🔄 Senior Engineering Manager - Partner Ecosystem
+**Greenhouse** · airbnb · Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8335541?gh_jid=8335541)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8335541
+
+#### 🔄 Senior Engineering Manager, Storage
+**Greenhouse** · airbnb · Engineering
+📍 USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8374427?gh_jid=8374427)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8374427
+
+#### 🔄 Senior Executive IT Support Engineer, Tech Foundations
+**Greenhouse** · airbnb · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8214375?gh_jid=8214375)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8214375
+
+#### 🔄 Senior Financial Operations Manager, Vendor Operations
+**Greenhouse** · airbnb · Business Operations
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8402949?gh_jid=8402949)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8402949
+
+#### 🔄 Senior Influencer Manager
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8435497?gh_jid=8435497)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8435497
+
+#### 🔄 Senior Integration Engineer
+**Greenhouse** · airbnb · Engineering
+📍 Seattle, WA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8438314?gh_jid=8438314)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8438314
+
+#### 🔄 Senior Key Accounts Manager
+**Greenhouse** · airbnb · Geos
+📍 Paris, France | 🔗 [Apply Here](https://careers.airbnb.com/positions/8383084?gh_jid=8383084)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8383084
+
+#### 🔄 Senior Key Accounts Manager
+**Greenhouse** · airbnb · Geos
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://careers.airbnb.com/positions/8383090?gh_jid=8383090)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8383090
+
+#### 🔄 Senior Key Accounts Manager
+**Greenhouse** · airbnb · Geos
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8383070?gh_jid=8383070)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8383070
+
+#### 🔄 Senior Key Accounts Manager
+**Greenhouse** · airbnb · Geos
+📍 Berlin, Germany | 🔗 [Apply Here](https://careers.airbnb.com/positions/8383026?gh_jid=8383026)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8383026
+
+#### 🔄 Senior Key Accounts Manager
+**Greenhouse** · airbnb · Geos
+📍 Barcelona or Madrid, Spain | 🔗 [Apply Here](https://careers.airbnb.com/positions/8382875?gh_jid=8382875)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8382875
+
+#### 🔄 Senior Machine Learning Engineer, Assistance Engineering
+**Greenhouse** · airbnb · Engineering
+📍 China | 🔗 [Apply Here](https://careers.airbnb.com/positions/7975743?gh_jid=7975743)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7975743
+
+#### 🔄 Senior Machine Learning Engineer, Assistance Foundations
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8411254?gh_jid=8411254)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8411254
+
+#### 🔄 Senior Machine Learning Engineer, Relevance
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8351417?gh_jid=8351417)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8351417
+
+#### 🔄 Senior Machine Learning Engineer, Trust
+**Greenhouse** · airbnb · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8232153?gh_jid=8232153)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8232153
+
+#### 🔄 Senior Machine Learning Engineer, Trust
+**Greenhouse** · airbnb · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8130355?gh_jid=8130355)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8130355
+
+#### 🔄 Senior Manager, Community Policy
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8337229?gh_jid=8337229)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8337229
+
+#### 🔄 Senior Manager, Platform Product Management (Payments)
+**Greenhouse** · airbnb · Product Managers
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8175521?gh_jid=8175521)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8175521
+
+#### 🔄 Senior Manager, Public Policy, Pacific Northwest
+**Greenhouse** · airbnb · Public Policy & Communications
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8346184?gh_jid=8346184)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8346184
+
+#### 🔄 Senior Manager, Quality
+**Greenhouse** · airbnb · CS
+📍 Gurugram, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8220091?gh_jid=8220091)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8220091
+
+#### 🔄 Senior Manager, Safety
+**Greenhouse** · airbnb · CS
+📍 Gurugram, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8275755?gh_jid=8275755)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8275755
+
+#### 🔄 Senior Manager, Supply Tech Platform Management
+**Greenhouse** · airbnb · Product Managers
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8393522?gh_jid=8393522)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8393522
+
+#### 🔄 Senior Manager, Technical Brand & Content
+**Greenhouse** · airbnb · Technical Program Management
+📍 Remote - United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8259671?gh_jid=8259671)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8259671
+
+#### 🔄 Senior Market Manager
+**Greenhouse** · airbnb · Geos
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8336959?gh_jid=8336959)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8336959
+
+#### 🔄 Senior Market Manager, Hotels
+**Greenhouse** · airbnb · Geos
+📍 Sydney, Australia | 🔗 [Apply Here](https://careers.airbnb.com/positions/7587869?gh_jid=7587869)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7587869
+
+#### 🔄 Senior Market Manager, Luxe
+**Greenhouse** · airbnb · Geos
+📍 Japan | 🔗 [Apply Here](https://careers.airbnb.com/positions/8351488?gh_jid=8351488)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8351488
+
+#### 🔄 Senior Market Manager, Luxe
+**Greenhouse** · airbnb · Geos
+📍 Mexico City, Mexico | 🔗 [Apply Here](https://careers.airbnb.com/positions/8381734?gh_jid=8381734)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8381734
+
+#### 🔄 Senior Mobile Software Engineer, Quality Engineering
+**Greenhouse** · airbnb · Engineering
+📍 Brazil - Remote | 🔗 [Apply Here](https://careers.airbnb.com/positions/7453190?gh_jid=7453190)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7453190
+
+#### 🔄 Senior Planning Partner, Content
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/8334730?gh_jid=8334730)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8334730
+
+#### 🔄 Senior Principal, Competitive Intelligence
+**Greenhouse** · airbnb · Finance
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8053756?gh_jid=8053756)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8053756
+
+#### 🔄 Senior Program Manager, Design
+**Greenhouse** · airbnb · Design
+📍 Singapore | 🔗 [Apply Here](https://careers.airbnb.com/positions/8345089?gh_jid=8345089)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8345089
+
+#### 🔄 Senior Program Manager, Design
+**Greenhouse** · airbnb · Design
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8356141?gh_jid=8356141)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8356141
+
+#### 🔄 Senior Program Operations Manager
+**Greenhouse** · airbnb · Strategy & Planning
+📍 Tokyo, Japan | 🔗 [Apply Here](https://careers.airbnb.com/positions/8242793?gh_jid=8242793)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8242793
+
+#### 🔄 Senior Program Operations Manager
+**Greenhouse** · airbnb · Geos
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8412834?gh_jid=8412834)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8412834
+
+#### 🔄 Senior Security Engineer, Threat Detection & Incident Response
+**Greenhouse** · airbnb · Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8374537?gh_jid=8374537)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8374537
+
+#### 🔄 Senior Software Engineer, Analytics Infrastructure
+**Greenhouse** · airbnb · Engineering
+📍 Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8263282?gh_jid=8263282)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8263282
+
+#### 🔄 Senior Software Engineer, Experimentation Interfaces
+**Greenhouse** · airbnb · Engineering
+📍 Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8325603?gh_jid=8325603)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8325603
+
+#### 🔄 Senior Software Engineer, Experimentation Platform
+**Greenhouse** · airbnb · Engineering
+📍 Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8334880?gh_jid=8334880)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8334880
+
+#### 🔄 Senior Software Engineer, iOS Platform
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8262812?gh_jid=8262812)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8262812
+
+#### 🔄 Senior Software Engineer, Marketing Technology
+**Greenhouse** · airbnb · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8347087?gh_jid=8347087)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8347087
+
+#### 🔄 Senior Software Engineer, Service Tools
+**Greenhouse** · airbnb · Engineering
+📍 Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8024057?gh_jid=8024057)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8024057
+
+#### 🔄 Senior Staff Data Scientist - Community Engagement (Inference)
+**Greenhouse** · airbnb · Data Science
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8407159?gh_jid=8407159)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8407159
+
+#### 🔄 Senior Staff Data Scientist, Guest & Host
+**Greenhouse** · airbnb · Data Science
+📍 Remote | 🔗 [Apply Here](https://careers.airbnb.com/positions/7107054?gh_jid=7107054)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7107054
+
+#### 🔄 Senior Staff Engineer, Guest & Host (Host Listings & Quality)
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8238592?gh_jid=8238592)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8238592
+
+#### 🔄 Senior Staff Machine Learning Engineer, Data & Eval
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/6757302?gh_jid=6757302)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 6757302
+
+#### 🔄 Senior Staff Machine Learning Engineer, Post Training
+**Greenhouse** · airbnb · Engineering
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/7858738?gh_jid=7858738)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7858738
+
+#### 🔄 Senior Staff Machine Learning Engineer, Trust
+**Greenhouse** · airbnb · Engineering
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/7592146?gh_jid=7592146)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7592146
+
+#### 🔄 Senior Staff Software Engineer, Marketing Technology
+**Greenhouse** · airbnb · Engineering
+📍 Remote, USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8095365?gh_jid=8095365)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8095365
+
+#### 🔄 Senior Staff Software Engineer, Payments
+**Greenhouse** · airbnb · Engineering
+📍 Remote - Bengaluru, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/7525479?gh_jid=7525479)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7525479
+
+#### 🔄 Senior Support Specialist, Premium
+**Greenhouse** · airbnb · CS
+📍 Gurugram, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8225578?gh_jid=8225578)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8225578
+
+#### 🔄 Senior Support Specialist, Premium Support
+**Greenhouse** · airbnb · CS
+📍 British Columbia | 🔗 [Apply Here](https://careers.airbnb.com/positions/8107160?gh_jid=8107160)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8107160
+
+#### 🔄 Senior Talent Partner, India
+**Greenhouse** · airbnb · Employee Experience
+📍 Gurugram, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8305593?gh_jid=8305593)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8305593
+
+#### 🔄 Senior Vendor Operations Manager
+**Greenhouse** · airbnb · Business Operations
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8403001?gh_jid=8403001)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8403001
+
+#### 🔄 Software Engineer, Analytics Infrastructure
+**Greenhouse** · airbnb · Engineering
+📍 Brazil | 🔗 [Apply Here](https://careers.airbnb.com/positions/8263303?gh_jid=8263303)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8263303
+
+#### 🔄 Spécialiste au Support Premium
+**Greenhouse** · airbnb · CS
+📍 Montreal, Canada, Toronto, Canada, Vancouver, Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/7230257?gh_jid=7230257)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7230257
+
+#### 🔄 Spécialiste au Support Premium
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/8080767?gh_jid=8080767)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8080767
+
+#### 🔄 Spécialiste au Support Premium (Italien)
+**Greenhouse** · airbnb · CS
+📍 Montréal, Canada / Toronto, Canada / Vancouver, Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/8417975?gh_jid=8417975)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8417975
+
+#### 🔄 Spécialiste principal(e), Soutien Premium
+**Greenhouse** · airbnb · CS
+📍 British Columbia | 🔗 [Apply Here](https://careers.airbnb.com/positions/8107161?gh_jid=8107161)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8107161
+
+#### 🔄 Spécialiste, Sécurité
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/7417294?gh_jid=7417294)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7417294
+
+#### 🔄 Sr. Staff Experience Designer
+**Greenhouse** · airbnb · Design
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/7978040?gh_jid=7978040)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7978040
+
+#### 🔄 Staff Advanced Analytics, Community Blueprint Quality
+**Greenhouse** · airbnb · Analytics
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8207095?gh_jid=8207095)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8207095
+
+#### 🔄 Staff Data Scientist, Marketplace Intelligence and Forecasting
+**Greenhouse** · airbnb · Data Science
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/7705262?gh_jid=7705262)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7705262
+
+#### 🔄 Staff Data Scientist - Martech Platform (ML/Algos)
+**Greenhouse** · airbnb · Data Science
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8350696?gh_jid=8350696)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8350696
+
+#### 🔄 Staff Experience Designer, International
+**Greenhouse** · airbnb · Design
+📍 Singapore | 🔗 [Apply Here](https://careers.airbnb.com/positions/8121074?gh_jid=8121074)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8121074
+
+#### 🔄 Staff iOS Engineer, App Foundation
+**Greenhouse** · airbnb · Engineering
+📍 Remote, USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8443252?gh_jid=8443252)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8443252
+
+#### 🔄 Staff Machine Learning Engineer, AI Platform
+**Greenhouse** · airbnb · Engineering & Technology
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8412761?gh_jid=8412761)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8412761
+
+#### 🔄 Staff Machine Learning Engineer, Assistance Engineering
+**Greenhouse** · airbnb · Engineering
+📍 San Francisco, CA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8024316?gh_jid=8024316)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8024316
+
+#### 🔄 Staff Machine Learning Engineer, Traffic Intelligence
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8129371?gh_jid=8129371)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8129371
+
+#### 🔄 Staff Platform Manager - GTM & Ops Tooling
+**Greenhouse** · airbnb · Product Managers
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8163100?gh_jid=8163100)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8163100
+
+#### 🔄 Staff Software Engineer, Cloud Infrastructure
+**Greenhouse** · airbnb · Engineering
+📍 Remote, USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8257909?gh_jid=8257909)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8257909
+
+#### 🔄 Staff Software Engineer, Data Authoring
+**Greenhouse** · airbnb · Engineering
+📍 USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8242248?gh_jid=8242248)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8242248
+
+#### 🔄 Staff Software Engineer, Data Warehouse
+**Greenhouse** · airbnb · Engineering
+📍 USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8197715?gh_jid=8197715)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8197715
+
+#### 🔄 Staff Software Engineer, Guest & Host
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/7528577?gh_jid=7528577)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7528577
+
+#### 🔄 Staff Software Engineer - Hosting Services
+**Greenhouse** · airbnb · Engineering
+📍 London, United Kingdom | 🔗 [Apply Here](https://careers.airbnb.com/positions/8281533?gh_jid=8281533)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8281533
+
+#### 🔄 Staff Software Engineer, iOS Platform
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8262769?gh_jid=8262769)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8262769
+
+#### 🔄 Staff Software Engineer, Payments (AirCover Insurance Platform)
+**Greenhouse** · airbnb · Engineering
+📍 Remote - USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8259526?gh_jid=8259526)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8259526
+
+#### 🔄 Staff Software Engineer, Prototyping Platform (Full Stack)
+**Greenhouse** · airbnb · Engineering
+📍 United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8325753?gh_jid=8325753)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8325753
+
+#### 🔄 Staff Software Engineer, Tech Foundations
+**Greenhouse** · airbnb · Engineering
+📍 USA | 🔗 [Apply Here](https://careers.airbnb.com/positions/8431720?gh_jid=8431720)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8431720
+
+#### 🔄 Support Specialist, Premium
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/8080766?gh_jid=8080766)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8080766
+
+#### 🔄 Support Specialist, Premium
+**Greenhouse** · airbnb · CS
+📍 Montreal, Canada, Toronto, Canada, Vancouver, Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/6852954?gh_jid=6852954)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 6852954
+
+#### 🔄 Support Specialist, Premium (Italian)
+**Greenhouse** · airbnb · CS
+📍 Montréal, Canada / Toronto, Canada / Vancouver, Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/8417974?gh_jid=8417974)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8417974
+
+#### 🔄 Support Specialist, R1
+**Greenhouse** · airbnb · CS
+📍 Gurugram, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8300382?gh_jid=8300382)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8300382
+
+#### 🔄 Support Specialist, Safety
+**Greenhouse** · airbnb · CS
+📍 Korea | 🔗 [Apply Here](https://careers.airbnb.com/positions/7964996?gh_jid=7964996)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7964996
+
+#### 🔄 Support Specialist, Safety
+**Greenhouse** · airbnb · CS
+📍 Canada | 🔗 [Apply Here](https://careers.airbnb.com/positions/7417293?gh_jid=7417293)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 7417293
+
+#### 🔄 Support Specialist, Safety
+**Greenhouse** · airbnb · CS
+📍 Ireland | 🔗 [Apply Here](https://careers.airbnb.com/positions/8428596?gh_jid=8428596)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8428596
+
+#### 🔄 Systems Engineer, Tech Foundations (Jira cloud)
+**Greenhouse** · airbnb · Engineering
+📍 Remote - Bangalore, India | 🔗 [Apply Here](https://careers.airbnb.com/positions/8312713?gh_jid=8312713)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8312713
+
+#### 🔄 Tax Senior Principal, New Business Initiatives
+**Greenhouse** · airbnb · Finance
+📍 San Francisco, United States | 🔗 [Apply Here](https://careers.airbnb.com/positions/8411290?gh_jid=8411290)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8411290
+
+#### 🔄 Vendor Performance Manager, APAC (Sales-Focused)
+**Greenhouse** · airbnb · Business Operations
+📍 Singapore | 🔗 [Apply Here](https://careers.airbnb.com/positions/8349111?gh_jid=8349111)
+🕐 Updated: 2026-12-05T20:40:14-05:00 | ID: 8349111
+
+#### 🔄 Staff Software Engineer
+**Greenhouse** · toast · R & D : Engineering : Payments
+📍 Bangalore, India | 🔗 [Apply Here](https://careers.toasttab.com/jobs?gh_jid=8284248)
+🕐 Updated: 2026-12-05T20:30:08-05:00 | ID: 8284248
+
+#### 🔄 Lead Client Partner, Large Customer Sales (Tech / AI)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8396679)
+🕐 Updated: 2026-12-05T19:16:15-05:00 | ID: 8396679
+
+#### 🔄 Client Account Manager, Large Customer Sales (Big Box Retail)
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8337440)
+🕐 Updated: 2026-12-05T19:16:12-05:00 | ID: 8337440
+
+#### 🔄 Client Account Manager, Large Customer Sales (Tech)
+**Greenhouse** · reddit · Sales
+📍 Los Angeles, CA; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8049518)
+🕐 Updated: 2026-12-05T19:16:12-05:00 | ID: 8049518
+
+#### 🔄 Senior Client Account Manager, Large Customer Sales (Financial Services)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8411910)
+🕐 Updated: 2026-12-05T19:16:12-05:00 | ID: 8411910
+
+#### 🔄 Senior Client Partner, Large Customer Sales (Retail)
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8407605)
+🕐 Updated: 2026-12-05T19:16:12-05:00 | ID: 8407605
+
+#### 🔄 Senior Client Partner, Large Customer Sales (Big Box Retail)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8140121)
+🕐 Updated: 2026-12-05T19:16:11-05:00 | ID: 8140121
+
+#### 🔄 Analytics Engineer
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8282760)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8282760
+
+#### 🔄 Engineering Manager, Ad Formats Foundation
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8444076)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8444076
+
+#### 🔄 Full-Stack Software Engineer, Signals
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8415139)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8415139
+
+#### 🔄 Senior Client Partner, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8293700)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8293700
+
+#### 🔄 Senior Staff Applied Scientist, Science Platform
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8282748)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8282748
+
+#### 🔄 Staff Machine Learning Engineer, Retrieval & Targeting
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8316086)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8316086
+
+#### 🔄 Staff Product Manager, Agentic Ads Buying
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8407162)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8407162
+
+#### 🔄 Staff Product Manager, Agentic Ads Buying
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8400056)
+🕐 Updated: 2026-12-05T19:15:51-05:00 | ID: 8400056
+
+#### 🔄 Associate General Counsel, Ads Product
+**Greenhouse** · reddit · Legal
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8148089)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8148089
+
+#### 🔄 Engineering Manager, Brand Safety & Verification
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8329520)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8329520
+
+#### 🔄 Group Product Manager, Finance Technology
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8075185)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8075185
+
+#### 🔄 Lead Forward Deployed Engineer (AI Enablement)
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8301736)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8301736
+
+#### 🔄 Principal Data Scientist, User Ecosystem
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8289345)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8289345
+
+#### 🔄 Revenue Strategy & Operations Partner
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8289304)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8289304
+
+#### 🔄 Senior Forward Deployed Engineer (AI Enablement)
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8301784)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8301784
+
+#### 🔄 Senior Manager, Growth Marketing Strategy & Analytics
+**Greenhouse** · reddit · Marketing
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8446546)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8446546
+
+#### 🔄 Senior Staff Engineer, Ads Formats, Catalogs and Safety
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8440092)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8440092
+
+#### 🔄 Senior Staff Machine Learning Engineer, Ads Ranking
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8368600)
+🕐 Updated: 2026-12-05T19:15:50-05:00 | ID: 8368600
+
+#### 🔄 Director, Intellectual Property
+**Greenhouse** · reddit · Legal
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8142128)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8142128
+
+#### 🔄 Engineering Manager, Knowledge Graph Platform
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8256326)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8256326
+
+#### 🔄 International Payroll Analyst
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8192369)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8192369
+
+#### 🔄 Lead Product Adoption Strategist, SMB
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL; New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8263435)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8263435
+
+#### 🔄 Senior Frontend Engineer, Ads Creative
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8175520)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8175520
+
+#### 🔄 Senior Product Manager, Finance Technology (Procure-to-Pay & Record-to-Report)
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8359289)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8359289
+
+#### 🔄 Staff Data Scientist - Ads Measurement, Signals, Privacy
+**Greenhouse** · reddit · Data Science
+📍 Remote - British Columbia, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8103609)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8103609
+
+#### 🔄 Staff Data Scientist - Ads Measurement, Signals, Privacy
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8072076)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8072076
+
+#### 🔄 Staff Machine Learning Engineer, Ads Forecasting & Scenarios
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8334138)
+🕐 Updated: 2026-12-05T19:15:49-05:00 | ID: 8334138
+
+#### 🔄 Manager, Business Risk and AI Automation
+**Greenhouse** · reddit · Finance & Accounting
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8395504)
+🕐 Updated: 2026-12-05T19:15:48-05:00 | ID: 8395504
+
+#### 🔄 Senior Machine Learning Engineer, Ads Forecasting & Scenarios
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8029120)
+🕐 Updated: 2026-12-05T19:15:48-05:00 | ID: 8029120
+
+#### 🔄 Senior Program Manager, Business Process Transformation
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8010425)
+🕐 Updated: 2026-12-05T19:15:48-05:00 | ID: 8010425
+
+#### 🔄 Senior Software Engineer, Agentic Ads Experience
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7980795)
+🕐 Updated: 2026-12-05T19:15:48-05:00 | ID: 7980795
+
+#### 🔄 Senior Staff Data Scientist, Consumer Relevance
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7974605)
+🕐 Updated: 2026-12-05T19:15:48-05:00 | ID: 7974605
+
+#### 🔄 Staff Machine Learning Engineer, Ads Creative Effectiveness
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8250389)
+🕐 Updated: 2026-12-05T19:15:48-05:00 | ID: 8250389
+
+#### 🔄 Chief of Staff, Global Sales
+**Greenhouse** · reddit · Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8249259)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8249259
+
+#### 🔄 Chief of Staff, Global Sales
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8187521)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8187521
+
+#### 🔄 Creative Strategist (M&E/Retail)
+**Greenhouse** · reddit · Sales
+📍 Los Angeles, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8191664)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8191664
+
+#### 🔄 Frontend Engineer, Ads
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8194576)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8194576
+
+#### 🔄 Frontend Engineer, Ads Campaign Manager
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8240716)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8240716
+
+#### 🔄 Senior Product Manager, Go-To-Market Systems
+**Greenhouse** · reddit · Sales
+📍 Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8212175)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8212175
+
+#### 🔄 Senior Software Engineer, AI & Science Platform
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8411613)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 8411613
+
+#### 🔄 Staff Data Scientist, Marketing
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7445240)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 7445240
+
+#### 🔄 Staff Data Scientist, Marketing
+**Greenhouse** · reddit · Data Science
+📍 Remote - Ontario, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7931000)
+🕐 Updated: 2026-12-05T19:15:47-05:00 | ID: 7931000
+
+#### 🔄 Senior Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8104403)
+🕐 Updated: 2026-12-05T19:15:46-05:00 | ID: 8104403
+
+#### 🔄 Senior Data Scientist - Consumer
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8126946)
+🕐 Updated: 2026-12-05T19:15:46-05:00 | ID: 8126946
+
+#### 🔄 Senior Staff Machine Learning Systems Engineer, Ads ML Platform
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8157275)
+🕐 Updated: 2026-12-05T19:15:46-05:00 | ID: 8157275
+
+#### 🔄 Staff Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7721787)
+🕐 Updated: 2026-12-05T19:15:46-05:00 | ID: 7721787
+
+#### 🔄 Staff Data Scientist, Ads
+**Greenhouse** · reddit · Data Science
+📍 Remote - Ontario, Canada | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/7721851)
+🕐 Updated: 2026-12-05T19:15:46-05:00 | ID: 7721851
+
+#### 🔄 Staff Machine Learning Engineer, Retrieval
+**Greenhouse** · reddit · Ads Product & Engineering
+📍 Remote - United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8178085)
+🕐 Updated: 2026-12-05T19:15:46-05:00 | ID: 8178085
+
+#### 🔄 Client Account Executive, Mid-Market (B2C Services)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8444116)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8444116
+
+#### 🔄 Client Account Manager, Startups
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8329278)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8329278
+
+#### 🔄 Director, Mid-Market Sales (B2B Services)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8429734)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8429734
+
+#### 🔄 Director, Mid-Market Sales (B2B Services)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8429659)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8429659
+
+#### 🔄 Director, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8429663)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8429663
+
+#### 🔄 Director, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8429757)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8429757
+
+#### 🔄 Senior Client Account Executive, Mid-Market (B2C Services)
+**Greenhouse** · reddit · Sales
+📍 Los Angeles, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8448397)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8448397
+
+#### 🔄 Senior Client Account Executive, Mid-Market (Shopping Goods)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8444505)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8444505
+
+#### 🔄 Senior Client Account Manager App Dev, APAC
+**Greenhouse** · reddit · Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8446492)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8446492
+
+#### 🔄 Senior Client Account Manager, App Dev Enterprise
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8442276)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8442276
+
+#### 🔄 Senior Client Account Manager, Mid-Market (Goods - Shopping)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8351484)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8351484
+
+#### 🔄 Senior Client Partner App Dev, APAC
+**Greenhouse** · reddit · Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8446496)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8446496
+
+#### 🔄 Senior Manager, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8372525)
+🕐 Updated: 2026-12-05T19:14:32-05:00 | ID: 8372525
+
+#### 🔄 Account Executive, Mid-Market (DACH)
+**Greenhouse** · reddit · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8153017)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8153017
+
+#### 🔄 Client Partner, Startups
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8114666)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8114666
+
+#### 🔄 Partner Manager (Customer Growth), Channel Partnerships - UK
+**Greenhouse** · reddit · Sales
+📍 London, United Kingdom | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8441378)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8441378
+
+#### 🔄 Senior Account Executive App Dev, APAC
+**Greenhouse** · reddit · Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8446490)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8446490
+
+#### 🔄 Senior Account Executive, Mid-Market (DACH)
+**Greenhouse** · reddit · Sales
+📍 Amsterdam, Netherlands | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8276095)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8276095
+
+#### 🔄 Senior Client Account Executive (B2C Services)
+**Greenhouse** · reddit · Sales
+📍 New York City, NY | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8171546)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8171546
+
+#### 🔄 Senior Client Account Executive, Mid-Market Sales (Signature Goods)
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8441025)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8441025
+
+#### 🔄 Senior Client Partner, Startups
+**Greenhouse** · reddit · Sales
+📍 San Francisco, CA | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8196990)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8196990
+
+#### 🔄 Senior Manager App Dev, APAC
+**Greenhouse** · reddit · Sales
+📍 Remote - Singapore | 🔗 [Apply Here](https://job-boards.greenhouse.io/reddit/jobs/8446502)
+🕐 Updated: 2026-12-05T19:14:31-05:00 | ID: 8446502
+
+#### 🔄 Collections Analyst I
+**Greenhouse** · samsara · Corporate Accounting
+📍 Remote - Mexico | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8357610?gh_jid=8357610)
+🕐 Updated: 2026-12-05T18:15:00-05:00 | ID: 8357610
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-12-05T17:17:24-05:00 | ID: 8395112
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · intercom · R&D
+📍 San Francisco, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8333690)
+🕐 Updated: 2026-12-05T17:16:28-05:00 | ID: 8333690
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · intercom · R&D
+📍 New York, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8405770)
+🕐 Updated: 2026-12-05T17:16:04-05:00 | ID: 8405770
+
+#### 🔄 Forward Deployed Engineer
+**Greenhouse** · intercom · R&D
+📍 Chicago, Illinois | 🔗 [Apply Here](https://job-boards.greenhouse.io/intercom/jobs/8333679)
+🕐 Updated: 2026-12-05T17:15:23-05:00 | ID: 8333679
+
+## ATS Summary
+- **Greenhouse**: 0 new, 16200 fetched, 273 updated, 0 cap-skipped, 0 alerts
+- **Lever**: 0 new, 32 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 72 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 0 new, 16304 fetched, 273 updated, 0 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-12-05 21:22 UTC
 
 ### Greenhouse
