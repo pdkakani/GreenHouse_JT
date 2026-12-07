@@ -1,3 +1,132 @@
+## 📅 Run: 2026-12-07 01:03 UTC
+
+### Greenhouse
+
+#### 🔄 Core Account Executive - France
+**Greenhouse** · samsara · EU Sales
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112)
+🕐 Updated: 2026-12-06T20:01:54-05:00 | ID: 8395112
+
+#### 🔄 Manager, Business Development
+**Greenhouse** · applovin · Business Development - Consumer
+📍 Los Angeles/Santa Monica, CA | 🔗 [Apply Here](https://boards.greenhouse.io/applovin/jobs/4728117006?gh_jid=4728117006)
+🕐 Updated: 2026-12-06T19:50:59-05:00 | ID: 4728117006
+
+#### 🔄 Manager, Business Development
+**Greenhouse** · applovin · Business Development - Consumer
+📍 New York City, NY | 🔗 [Apply Here](https://boards.greenhouse.io/applovin/jobs/4713751006?gh_jid=4713751006)
+🕐 Updated: 2026-12-06T19:50:40-05:00 | ID: 4713751006
+
+#### 🔄 Operations Engineer, Fleet Reliability
+**Greenhouse** · coreweave · Technology
+📍 Livingston, NJ | 🔗 [Apply Here](https://coreweave.com/careers/job?4733487006&board=coreweave&gh_jid=4733487006)
+🕐 Updated: 2026-12-06T19:48:56-05:00 | ID: 4733487006
+
+#### 🔄 Account Director, K-12 Education
+**Greenhouse** · coursera · Sales
+📍 United States | 🔗 [Apply Here](https://job-boards.greenhouse.io/coursera/jobs/6265143004)
+🕐 Updated: 2026-12-06T19:04:08-05:00 | ID: 6265143004
+
+#### 🔄 Senior Sales Engineer, France
+**Greenhouse** · samsara · Sales Engineering
+📍 Remote - France | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8382746?gh_jid=8382746)
+🕐 Updated: 2026-12-06T18:33:47-05:00 | ID: 8382746
+
+#### 🔄 Lead Technical Recruiter, Federal
+**Greenhouse** · okta · Recruiting
+📍 Washington, District of Columbia, United States | 🔗 [Apply Here](https://www.okta.com/company/careers/opportunity/8447261?gh_jid=8447261)
+🕐 Updated: 2026-12-06T18:03:54-05:00 | ID: 8447261
+
+#### 🔄 GTM Systems Administrator
+**Greenhouse** · alloy · Operations
+📍 New York City | 🔗 [Apply Here](https://www.alloy.com/about/jobs/detail?gh_jid=8783164002&gh_jid=8783164002)
+🕐 Updated: 2026-12-06T17:59:43-05:00 | ID: 8783164002
+
+#### 🔄 Research Scientist - RL Training
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6009496004)
+🕐 Updated: 2026-12-06T17:40:43-05:00 | ID: 6009496004
+
+#### 🔄 Accounts Payable Specialist
+**Greenhouse** · samsara · Corporate Accounting
+📍 Remote - Mexico | 🔗 [Apply Here](https://www.samsara.com/company/careers/roles/8359068?gh_jid=8359068)
+🕐 Updated: 2026-12-06T17:30:00-05:00 | ID: 8359068
+
+#### 🆕 Manager, Gateway Electronics Engineering (Starlink)
+**Greenhouse** · spacex · Starlink Product Engineering · 🎯 40%
+📍 Bastrop, TX | 🔗 [Apply Here](https://boards.greenhouse.io/spacex/jobs/8967878002?gh_jid=8967878002)
+🕐 Updated: 2026-12-06T17:25:06-05:00 | ID: 8967878002
+
+#### 🔄 Research Scientist, Open Benchmarks Red Team
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6260926004)
+🕐 Updated: 2026-12-06T17:21:37-05:00 | ID: 6260926004
+
+#### 🔄 Research Internship — Open Benchmarks Red Team
+**Greenhouse** · snorkelai · 316 - Research
+📍 San Francisco, CA (Hybrid) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004)
+🕐 Updated: 2026-12-06T17:19:44-05:00 | ID: 6275128004
+
+#### 🔄 Research Scientist - Human-AI Systems
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6208895004)
+🕐 Updated: 2026-12-06T17:12:56-05:00 | ID: 6208895004
+
+#### 🔄 Research Scientist - Frontier Benchmarks
+**Greenhouse** · snorkelai · 316 - Research
+📍 New York City, NY (Hybrid); San Francisco, CA (Hybrid) | 🔗 [Apply Here](https://job-boards.greenhouse.io/snorkelai/jobs/6009489004)
+🕐 Updated: 2026-12-06T17:05:24-05:00 | ID: 6009489004
+
+#### 🔄 Lead Project Manager
+**Greenhouse** · celonis · Services
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173263003?gh_jid=8173263003)
+🕐 Updated: 2026-12-06T15:24:09-05:00 | ID: 8173263003
+
+#### 🔄 Lead Project Manager - Supply Chain
+**Greenhouse** · celonis · Services
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8209122003?gh_jid=8209122003)
+🕐 Updated: 2026-12-06T15:24:05-05:00 | ID: 8209122003
+
+#### 🔄 Lead Project Manager - Public Sector
+**Greenhouse** · celonis · Services
+📍 Remote, US, Washington DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8218055003?gh_jid=8218055003)
+🕐 Updated: 2026-12-06T15:24:01-05:00 | ID: 8218055003
+
+#### 🔄 Lead Deployment Engineer
+**Greenhouse** · celonis · Services
+📍 Raleigh, US, North Carolina | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173186003?gh_jid=8173186003)
+🕐 Updated: 2026-12-06T15:23:58-05:00 | ID: 8173186003
+
+#### 🔄 Senior Deployment Engineer - Public Sector
+**Greenhouse** · celonis · Services
+📍 Remote, US, Washington DC | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/7686200003?gh_jid=7686200003)
+🕐 Updated: 2026-12-06T15:23:53-05:00 | ID: 7686200003
+
+#### 🔄 Senior Deployment Engineer - Hi Tech
+**Greenhouse** · celonis · Services
+📍 Redwood City, US, California | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173273003?gh_jid=8173273003)
+🕐 Updated: 2026-12-06T15:23:46-05:00 | ID: 8173273003
+
+#### 🔄 Senior Deployment Engineer - Health and Life Sciences
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173340003?gh_jid=8173340003)
+🕐 Updated: 2026-12-06T15:23:37-05:00 | ID: 8173340003
+
+#### 🔄 Senior Deployment Engineer - Financial Services
+**Greenhouse** · celonis · Services
+📍 New York, US, New York | 🔗 [Apply Here](https://job-boards.greenhouse.io/celonis/jobs/8173282003?gh_jid=8173282003)
+🕐 Updated: 2026-12-06T15:23:34-05:00 | ID: 8173282003
+
+## ATS Summary
+- **Greenhouse**: 1 new, 16197 fetched, 22 updated, 4 cap-skipped, 0 alerts
+- **Lever**: 0 new, 32 fetched, 0 updated, 0 cap-skipped, 0 alerts
+- **Ashby**: 0 new, 72 fetched, 0 updated, 0 cap-skipped, 0 alerts
+
+- **Run total**: 1 new, 16301 fetched, 22 updated, 4 cap-skipped
+
+
+---
+
 ## 📅 Run: 2026-12-06 18:59 UTC
 
 ### Greenhouse
